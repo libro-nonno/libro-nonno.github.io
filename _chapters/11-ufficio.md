@@ -163,7 +163,6 @@ divertente, con situazioni quasi fantozziane. Mi venne così
 spontaneo scrivere un simpatico commento in rima,
 prendendo in giro i protagonisti. La trovata piacque a tutti,
 tanto che mi chiesero di scrivere una rima per ogni “Big Match”.
-
 Si arrivò così all’incontro del capo, del direttore e non poteva
 certo mancare un mio commento. Ecco il racconto, ripreso dai
 documenti storici di allora:
@@ -238,4 +237,3 @@ Va detto che la mia carriera non subì contraccolpi nonostante
 le rime simpaticamente impertinenti e nonostante la vittoria
 del torneo, proprio contro il capo che seppe incassare il tutto
 con grande sportività.
-

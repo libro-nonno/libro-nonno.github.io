@@ -110,6 +110,7 @@ La classe era composta solamente da maschi e la situazione
 rimase circoscritta senza diventare uno scandalo.
 
 ## Attore
+
 Frequentavo la quarta elementare e alcune insegnanti con a capo la
 vice direttrice, maestra Giulia, non ricordo bene in occasione di
 quale festa, decisero di organizzare uno spettacolo teatrale che
@@ -127,7 +128,6 @@ ricordo bene la trama, ma la si può facilmente immaginare: un
 principe, la principessa, un luogo incantato popolato da gnomi
 e così via; un bel finale e… vissero felici e contenti. La storia era
 piuttosto lunga e imparare la parte da recitare fu impegnativo.
-
 Alla fine, lo spettacolo andò in scena ed ebbe un grande
 successo. Il teatro fece il tutto esaurito e, a gran richiesta di chi
 non aveva potuto assistere alla serata, la recita fu replicata la

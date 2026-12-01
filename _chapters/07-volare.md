@@ -30,7 +30,6 @@ di quella malattia. Il pilota dovette effettuare due voli, dato che
 il velivolo poteva ospitare solo quattro passeggeri.
 
 Salimmo a bordo: io accanto al pilota, la famiglia dietro.
-
 Partimmo. Notai un trattore che tagliava l’erba vicino alla pista
 e, per alleggerire la tensione, feci una battuta al pilota sul fatto
 che il trattore sembrava più veloce dell’aereo. Lui mi spiegò che
@@ -70,6 +69,8 @@ sorpresa, il passeggero veniva fatto sedere davanti, mentre il
 pilota stava dietro di lui, invisibile alla vista, cosa che mi mise
 un po’ di apprensione.
 
+![Un piccolo aereo acrobatico bianco e rosso sulla pista](/assets/img/15.png)
+
 Il pilota mi diede alcune indicazioni e informazioni sul volo; Da
 quel momento, saremmo stati collegati solo via radio. Mi
 chiese se fossi pronto e, ottenuta la mia risposta affermativa
@@ -91,5 +92,3 @@ posto ad altri…” Ci volle un po’ di tempo prima che lo stomaco,
 messo sottosopra, tornasse a posto e che potessi tornare a
 sorridere. Se dovessi riassumere quell’esperienza in due parole
 direi: “sono sopravvissuto!”.
-
-![Un piccolo aereo acrobatico bianco e rosso sulla pista](/assets/img/15.png)

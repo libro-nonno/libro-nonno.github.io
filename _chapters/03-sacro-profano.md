@@ -112,8 +112,8 @@ addormentato. Dormivamo tutti nella stessa stanza e, benché
 avessimo cercato di non fare rumore, non riuscimmo ad evitare
 che Angiolino si svegliasse. Si svegliò, si stropicciò gli occhi,
 vide noi tre fratelli, in piedi e vestiti e chiese: “Siete già pronti?”.
-
 Quella domanda segnò la sua condanna a vittima sacrificale.
+
 Noi tre rispondemmo quasi contemporaneamente di sì, anzi, lo
 sollecitammo a sbrigarsi ad alzarsi aggiungendo: “sai che oltre
 una certa ora le trote non abboccano più!”. Angiolino si alzò in
@@ -234,4 +234,3 @@ quando, durante la gita scolastica di fine anno, gli svelammo i
 risvolti dell’accaduto. Il professore dapprima non la prese
 benissimo, poi però anche lui rise divertito. E noi? Ci sentimmo
 più leggeri dopo esserci tolti un bel peso dalla coscienza.
-

@@ -14,8 +14,11 @@ I don’t remember what excuse we used, but in the end we obtained permission. W
 I don’t have a clear memory of how we spent the night, but there are things I haven’t forgotten: a police officer who, seeing us wandering the streets late at night, invited us into the station office to ask why we were out at that hour and where we were headed; the cold; and the relief we felt when we managed to shelter inside the cab of a dark green Piaggio Ape parked along a street. Morning finally came and—tired and a bit dazed—we met Fernando.
 
 Late in the morning we found ourselves in front of the stadium. We were far too early, and the square was completely deserted. Fernando hadn’t exactly explained how we were supposed to get inside, but since we were already there, we followed his instructions: we just had to climb over the gate, and that was it! He showed us how, and we followed. Once inside, we were left speechless at the sight of the stadium — completely empty — and the pitch, bright green and perfect. A marvel.
+We avoided being noticed and waited until people began to arrive: first the ultras hanging up their banners, then all the other spectators. The excitement grew as the stands filled. And when the announcer read the line-ups… “… Maldini (Cesare), Trapattoni, Lodetti, Rivera, Altafini…” A roar exploded. The match itself wasn’t extraordinary, but it ended with Milan winning 1–0 thanks to a goal by the Brazilian striker Amarildo, and that alone made all our efforts worthwhile.
 
-We avoided being noticed and waited until people began to arrive: first the ultras hanging up their banners, then all the other spectators. The excitement grew as the stands filled. And when the announcer read the line-ups… “… Maldini (Cesare), Trapattoni, Lodetti, Rivera, Altafini…” A roar exploded. The match itself wasn’t extraordinary, but it ended with Milan winning 1–0 thanks to a goal by the Brazilian striker Amarildo, and that alone made all our efforts worthwhile. The trip back to Brescia was much easier: Fernando accompanied us to the central station, taking the brand-new M1 metro — inaugurated just a few months earlier — and then we took the train back to our long-awaited destination. A wonderful adventure for two fourteen-year-old boys!
+The trip back to Brescia was much easier: Fernando accompanied us to the central station, taking the brand-new M1 metro — inaugurated just a few months earlier — and then we took the train back to our long-awaited destination. A wonderful adventure for two fourteen-year-old boys!
+
+![Aerial view of the San Siro stadium](/assets/img/12.png)
 
 <div class="note" markdown="1">
 <p class="note-title">Note for my granddaughter Camilla</p>
@@ -23,8 +26,6 @@ We avoided being noticed and waited until people began to arrive: first the ultr
 “Camilla, now that you’ve just turned fourteen — just like your grandfather when he pulled off this little crazy adventure — I want to give you a piece of grandfatherly advice (from a man who has grown a bit wiser… or almost). That mad dash to Milan, with all its excitement and a good dose of recklessness, is something I wouldn’t do again today, even though my passion for AC Milan was real and intense. So, Camillina, enjoy your age, follow your dreams, but be careful and prudent — even though I know very well I hardly need to remind you.”
 
 </div>
-
-![Aerial view of the San Siro stadium](/assets/img/12.png)
 
 ## The Vespa accident
 
@@ -92,5 +93,6 @@ A recommendation is never something flattering to boast about. Those who benefit
 During my military service in Cecchignola, Rome, the moment arrived for assignment postings: everyone hoped to be sent somewhere near home, but usually those from the north were assigned to the centre–south, and vice versa. The lieutenant warned us clearly: no requests or recommendations would be tolerated — anyone who tried would be sent to the farthest possible location.
 
 I didn’t think this concerned me at all… until I received a letter from my mother. On her own initiative, she had written to the commander asking that I be assigned to the Brescia district.
+Immediately, I imagined the worst. When the official announcement of postings began, I waited a long time, anxiously. Finally, I heard my name — and especially the destination: Padua! What a relief!
 
-Immediately, I imagined the worst. When the official announcement of postings began, I waited a long time, anxiously. Finally, I heard my name — and especially the destination: Padua! What a relief! Only later did I find out that my mother’s letter had indeed been taken into consideration; the commander himself had written back to her explaining that he had done what he could to help me. For the first time in my life, a recommendation made me smile and feel grateful. When my fellow soldiers told me how lucky I had been, I would reply with a grin: “Of course — I was recommended by my mother!”
+Only later did I find out that my mother’s letter had indeed been taken into consideration; the commander himself had written back to her explaining that he had done what he could to help me. For the first time in my life, a recommendation made me smile and feel grateful. When my fellow soldiers told me how lucky I had been, I would reply with a grin: “Of course — I was recommended by my mother!”

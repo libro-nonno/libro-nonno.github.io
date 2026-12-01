@@ -36,7 +36,6 @@ Luckily, our class was all boys, so the incident remained contained and never be
 Still in fourth grade, several teachers led by the vice principal decided to put on a school play. Students were chosen from different classes. For reasons still unclear to me, I was selected as the protagonist—the prince. Matilde, from third grade, was chosen as the princess.
 
 She was very pretty, and my classmates were quite envious of my stage partnership with her. The plot was the classic fairy tale: prince, princess, enchanted woods, gnomes, a happy ending. The play was long, and memorizing the lines took effort.
-
 When the big day came, the performance was a huge success. The theatre was packed, and by popular request it was repeated the following week—again sold out. I had a fever and a terrible cold, but as they say: the show must go on.
 
 ![Vintage photo: children in costume on stage during the school play](/assets/img/02.png)

@@ -49,13 +49,13 @@ Meanwhile, rescue crews worked tirelessly to clear the road.
 
 Our cars were buried under two meters of snow or more, and we had to dig them out by hand. Once the cars were freed from the snow, we simply waited for the all-clear to depart.
 
+![A car buried in snow at Gaver](/assets/img/18.png)
+
 At last, we were told we could leave. After heartfelt thanks, handshakes, and promises to return—but only at the end of winter, with the snow safely gone—we set off.
 
 Driving with great caution, we reached the first narrow passage between towering walls of snow, as high as houses. There, Colombo’s snow chain slipped off the wheel. All hell broke loose. But there was no time for complaints. Claudio and I fixed the chain and continued on our way.
 
 The long-awaited ski week had come to an end, and I was satisfied. In fact, since the week had turned into two, I was “doubly” satisfied…
-
-![A car buried in snow at Gaver](/assets/img/18.png)
 
 ## The little Red Cross nurse
 
@@ -82,7 +82,6 @@ In utter embarrassment, the trio finally reached their seats.
 I had been working in Vimercate for about two years. During the first six months, I had rented a room in a boarding house near the tram station for Milan. Later, as my department was moved to Vimodrone, I decided to leave the boarding house and return to Brescia, even though it meant commuting by train every day. After a year, that commute began to wear me down. Three hours on the train when everything went smoothly; but there were also strikes to deal with, and the need to work overtime when deadlines could not be postponed. It became an unbearable situation. That’s when my fiancée—now my wife—and my sister-in-law managed to find a room for rent in Vimercate. I was delighted, but when I moved in, I discovered that the room had to be shared with another person.
 
 Not the nicest surprise. I had already paid a deposit, so I tried to adapt while waiting to find something better. The room was shared with a Neapolitan who had recently moved there and worked as a postman. He was cheerful and pleasant, but I quickly understood it was wise to keep a little distance. We even shared the wardrobe. One day, wanting to visit my fiancée and present myself looking neat, I searched for my dress shirt — the one for special occasions. Nothing. It had disappeared. Clearly, my roommate had taken it. In the wardrobe, however, I noticed a burgundy sweater with white patterns — neatly folded, new, with the price tag still attached. Without giving it a second thought, without hesitation, I put it on. All that was left was to run to Piera’s house and surprise her. Even I, who had no particular sense of style, thought the sweater looked downright kitschy — gaudy, tacky, cheap.
-
 When I arrived at Piera’s house, I stepped out of my Dyane with the confident air of someone who thinks he looks great. Piera welcomed me with her usual lovely smile, but the closer I got, the more that smile faded, giving way to an expression of disbelief — even a slightly threatening seriousness. A barrage of questions followed: “Where did you buy it?” “When did you buy it?” “How much did you pay for it?” And so on… I’m sure the most important question — even if unspoken — was: “How dare you, without my permission?” In the end, she gave a firm, unquestionable order: “Take it back immediately!” I tried explaining that it had been a good opportunity, that the sweater wasn’t so bad; I invented excuses, but she would have none of it. After endless minutes of pretending and exchanging comments, I finally explained what had really happened, and everything was resolved. As for the Neapolitan, when I told him that, not finding my shirt, I had worn his sweater, he replied with amusement: “Va-bbuono, guagliò!” (“All right, kid!”)
 
 ## A beautiful day
@@ -108,7 +107,6 @@ I stopped, fully aware I had made a serious mistake: overtaking where prohibited
 “License and registration, please,” said the officer. I waited as he checked my documents and tried to justify myself: eight kilometres stuck behind a truck, twenty minutes wasted, and a long drive still ahead.
 
 My wife, seeing that things were taking a while, got out of the car and, in a scolding tone, said: “I told you! And what if they test you for alcohol?”
-
 I think I shot her a lethal glance, then turned back toward the officer, hoping he had not heard her comment or, worse, decided to administer the alcohol test.
 
 The officer, incredulous, looked first at my wife, then at me, then lowered his eyes to the documents, shaking his head slightly.
@@ -116,13 +114,11 @@ The officer, incredulous, looked first at my wife, then at me, then lowered his 
 A few moments of pure terror followed. The officer looked at me again and asked: “Did you know your driver’s license has expired?”
 
 “Good grief, just what I needed! Now what do I do?” I thought. The situation was really serious.
-
 After several agonizing minutes, the police officer showed me the report and asked me to sign it if I agreed.
 
 A quick glance was enough: he was citing me only for driving with an expired license. I had gotten off lightly.
 
 I’ve often wondered what moved him to such leniency.
-
 Perhaps the approach of Christmas makes people more forgiving, or perhaps he sensed that I would already have to deal with my wife — a far harsher punishment than the fine itself.
 
 As soon as we sat back in the car, Piera’s first words were: “I told you! Now we’re going to Desenzano, to the Gallo outlet, and I’ll spend the same amount as your fine!”

@@ -6,7 +6,7 @@ order: 9
 
 <div lang="lmo" markdown="1">
 
-Él Concorde, reoplàno supersònek l’é stà ön’emmàgene pèr lä so sveltèsä dé gul e ön sìmbol dé renoàdä e välùr. Lä consäguènsä dèlä coläborasiù trä Franciä e Gran Bretagnä én ön tèp dé fòrte gàrä tènicä; poà sé l’à desmätì dä gulà, èl sequetä ä encantà pèr èsär ünek.
+Él Concorde, reoplàno supersònek l’é stà ön’emmàgene pèr lä so sveltèsä dé gul e ön sìmbol dé renoàdä e välùr. Lä consäguènsä dèlä coläborasiù trä Franciä e Gran Bretagnä én ön tép dé fòrte gàrä tènicä; poà sé l’à desmätì dä gulà, èl sequetä ä encantà pèr èsär ünek.
 
 Trì regòrcc i mé lögä ä chèst reoplàno.
 

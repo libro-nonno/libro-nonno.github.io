@@ -9,9 +9,9 @@ Right now, I want to tell the story of my earlier experience as an author: the b
 
 “Giacomilla” was born from the combination of her name and that of her little brother Giacomo, then one year old. The Playful Witch is a mischievous character who delights in scrambling the fairy tales children already know, creating confusion and surprise.
 
-![Illustration from the book “Giacomilla & the Prankster Witch”: a little girl among the stars](/assets/img/26.png)
-
 The book recounts the adventures of Peppa Pig, Doc McStuffins, Snow White and the Seven Dwarfs, and Merlin the Wizard. For someone like me, whose imagination has never been particularly abundant, inventing those stories was quite an undertaking.
+
+![Illustration from the book “Giacomilla & the Prankster Witch”: a little girl among the stars](/assets/img/26.png)
 
 But in the end, my effort was rewarded by Camilla’s enthusiasm when she found herself holding that beautifully illustrated book in her hands. The illustrations were created by Aunt Linda and the graphic layout prepared by Grandma Piera.
 

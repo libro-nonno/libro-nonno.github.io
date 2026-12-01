@@ -66,7 +66,6 @@ In the mid-Eighties, a new professional opportunity opened up for me in the comp
 My new colleagues, while welcoming me, immediately wanted to know whether I could play tennis. At first, I didn’t understand the meaning of the question, but they explained that they were organizing the annual tennis tournament — a mixed-doubles event pairing one employee from our company with one supplier. The tournament concluded with a dinner and an awards ceremony for the winning pairs.
 
 The format might raise eyebrows among those who see buyers and vendors as having opposing interests, but in reality the idea had been created to strengthen relationships with suppliers and build a climate of mutual benefit. This little preface explains the pleasant atmosphere that reigned in our workplace. I’d always enjoyed tennis, and the tournament was the perfect chance to pick it up again. I joined the organizing committee, eager to contribute to the success of the event. One of our first meetings was hilarious, with scenes worthy of a Fantozzi film. It inspired me to write a playful rhyming commentary poking fun at the protagonists. Everyone loved it so much that they asked me to write a rhyme for every “Big Match.”
-
 Eventually, the turn came for the match involving the boss and the director — and of course my commentary couldn’t be missing. Here is the story, taken from the original 1988 “archives”:
 
 <section class="poesia">

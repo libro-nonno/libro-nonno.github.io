@@ -12,11 +12,11 @@ Flavio èl stàä-dré äi empiànti elétrek dèlä centràl e, ä quàt äl p�
 
 ## Lä spùzä dé Flavio
 
-Quànt èl stàä én Franciä, Flavio l’à cognisìdä Françoise, önä bèlä ’lgiàlä dèl pòst. I du i s’é smorozé e, sénsä pärdì tròp tèp, i-à desisì dä spuzàs.
+Quànt èl stàä én Franciä, Flavio l’à cognisìdä Françoise, önä bèlä ’lgiàlä dèl pòst. I du i s’é smorozé e, sénsä pärdì tròp tép, i-à desisì dä spuzàs.
 
 Lä dàtä l’érä fesàdä én ägóst dèl 1968 (melenöfsentsesantòt) e lä spùzä lä särés stàdä äl päìs dé elè, Bully-les-Mines, àreä dé Calais, äl nord dèlä Franciä. Ä chèl punt, ä noàtre äl rästàä dömè dä fa lé älìs e träsferì tötä lä fämìä én Franciä.
 
-Él bobà e Graziano i s’é fermé äpénä du o tri dé, iöstä él tèp dèlä fonsiù e dèl bänchèt dé spùzä. Mé, Angiolino, Annamaria e lä màmä Ernèstä, envése, sum sté gliò tötä lä sätämànä. Önä ìrä acànsä fräncésä.
+Él bobà e Graziano i s’é fermé äpénä du o tri dé, iöstä él tép dèlä fonsiù e dèl bänchèt dé spùzä. Mé, Angiolino, Annamaria e lä màmä Ernèstä, envése, sum sté gliò tötä lä sätämànä. Önä ìrä acànsä fräncésä.
 
 Lä fonsiù én cézä l’é stàdä plötòst cùrtä. Poà lä prèdöcä dèl prèit, pèr förtünä, l’é stàdä cùrtä säcónt noàtre, sùrä töt pärché óm cäpì gna ’nä paròlä. Ma chèst èl m’à mìä empedì dé entràk cón òä: quànt i àtre i sgregnàä, sgregnàäm poà noàtre; quànt i bätìä lé ma, lé bätìäm poà noàtre. Ensömä és séräm entegré, almànk säcónt noàtre.
 
@@ -66,7 +66,7 @@ E cozétä, dòpo tancc agn, poà lä màmä Ernesta l’àä fenälmènt costat
 
 ## I rèscc dé guèrä dèl sbark én Normändìä
 
-Lä bàsä märéä lä m’à ofrì poà ön’àträ emproezàdä, staòltä pròpe mank romàntekä. L’océano èl dà n’dré én contünio ä lä spiàgiä i rèscc dé önä guèrä che, pèr quàt dälùns ’nd’èl tèp, lä sömäàä gh’èsär amó. Sö lä sàblä bagnàdä dèlä spiàgiä i compärìä tancc conzègn dé guèrä, ärgiü     s-ciopé e àtre amó tälequài, rèscc dèi combäteméncc e dèl sbàrk én Normändìä. Lé äotoretà fräncese lé gà ä che fa degnùrä cón chèstä emergènsä selensiùzä, e lé gà dä äfedàs ä repàrcc speciälezé pèr terài-sö. Mé, l’é nätöràl, gàe mìä edèä dé quàt èl fös päregolùs chèl che gàe denàcc dé mé. Cozétä, entàt che spasazàäm, ò troà önä bómbä dä mortàio. L’érä mìä tròp gròsä e gna tròp gréä e ò pänsà bé ch’èl pögliä èsär ön regòrd entäräsànt dé portà ä cä én Italiä. L’ò töt-sö e m’él su portà-dré, päcìfek comià iü che l’à äpénä troàdä önä conchìgliä ön pò pärtecolàr. Sö lä viè pèr na ä cä, lé nòse do guìde, Flavio e Françoise, lé m’à compagnà ä idì él “Camposànto e monomént ä lä memòriä ämäräcàno én Normändìä”. Chèlä destézä gràndä fés dé crus biànke l’é stàdä ön’emmàgene che lä m’à fat rästà stornì. Él pänsér che sótä chèle crus gh’érä sotré i còrp dé ’lgiài mòrcc quànt i gàä lä miè stèsä età lä m’àä straòlt.
+Lä bàsä märéä lä m’à ofrì poà ön’àträ emproezàdä, staòltä pròpe mank romàntekä. L’océano èl dà n’dré én contünio ä lä spiàgiä i rèscc dé önä guèrä che, pèr quàt dälùns ’nd’èl tép, lä sömäàä gh’èsär amó. Sö lä sàblä bagnàdä dèlä spiàgiä i compärìä tancc conzègn dé guèrä, ärgiü     s-ciopé e àtre amó tälequài, rèscc dèi combäteméncc e dèl sbàrk én Normändìä. Lé äotoretà fräncese lé gà ä che fa degnùrä cón chèstä emergènsä selensiùzä, e lé gà dä äfedàs ä repàrcc speciälezé pèr terài-sö. Mé, l’é nätöràl, gàe mìä edèä dé quàt èl fös päregolùs chèl che gàe denàcc dé mé. Cozétä, entàt che spasazàäm, ò troà önä bómbä dä mortàio. L’érä mìä tròp gròsä e gna tròp gréä e ò pänsà bé ch’èl pögliä èsär ön regòrd entäräsànt dé portà ä cä én Italiä. L’ò töt-sö e m’él su portà-dré, päcìfek comià iü che l’à äpénä troàdä önä conchìgliä ön pò pärtecolàr. Sö lä viè pèr na ä cä, lé nòse do guìde, Flavio e Françoise, lé m’à compagnà ä idì él “Camposànto e monomént ä lä memòriä ämäräcàno én Normändìä”. Chèlä destézä gràndä fés dé crus biànke l’é stàdä ön’emmàgene che lä m’à fat rästà stornì. Él pänsér che sótä chèle crus gh’érä sotré i còrp dé ’lgiài mòrcc quànt i gàä lä miè stèsä età lä m’àä straòlt.
 
 Entàt che scrif chèsti regòrcc, penso amó ä chèle crus, ä chèlä bombä tödä-sö trä säntenèr dé àtre sö lä spiàgiä e pöl mìä fa ä mank dé mätìi äpé ä lé guère che i-é dré ä combätì amó enciö én Rusiä, Ucräinä, Mediorient e domandàm comià èl sìäs posìbel ì mìä emparà gnént däi grancc dezàstri dèl pasà.
 

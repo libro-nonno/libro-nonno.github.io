@@ -121,6 +121,8 @@ Le nostre automobili erano sepolte sotto due metri o più di
 neve e bisognava spalare a mano per liberarle. Ripulite le auto
 dalla neve, non restava che attendere il via libera per il ritorno.
 
+![Un’auto sepolta dalla neve al Gaver](/assets/img/18.png)
+
 Finalmente ci fu detto che potevamo partire. Dopo saluti e
 abbracci, ci congedammo dai maestri di sci e dal personale del
 villaggio, che erano stati molto cortesi con noi, con la promessa
@@ -135,8 +137,6 @@ la catena e riprendemmo la marcia.
 La settimana bianca, tanto attesa, era giunta a conclusione e ne
 ero soddisfatto; anzi, dato che erano state due, ero
 “doppiamente” soddisfatto…
-
-![Un’auto sepolta dalla neve al Gaver](/assets/img/18.png)
 
 ## La crocerossina
 
@@ -218,7 +218,6 @@ Senza pormi troppe domande, senza esitazioni, lo indossai.
 Non mi rimaneva che correre da Piera e farle la bella sorpresa.
 Anche a me che non avevo proprio gusto nel vestire, quel
 maglione appariva davvero kitsch, pacchiano, dozzinale.
-
 Arrivato a casa di Piera, scesi dalla mia Dyane con l’aria sicura
 di chi sa di star bene! Piera mi accolse col suo solito bel sorriso,
 ma più mi avvicinavo a lei e più il sorriso si spegneva per lasciar
@@ -296,7 +295,6 @@ ancora da fare.
 Mia moglie, vedendo che le cose si protraevano, scese dall’auto
 e, con tono di rimprovero, esclamò: “Io te l’avevo detto! E se ti
 fanno il palloncino?”.
-
 Credo di averla fulminata con uno sguardo. Poi rivolsi
 l’attenzione al poliziotto, sperando non avesse udito le sue
 parole o peggio, che decidesse di procedere con l’alcoltest.
@@ -311,7 +309,6 @@ scaduta?”.
 
 “Oddio, ci mancava solo questa! E ora cosa faccio?” pensai. La
 situazione era davvero critica.
-
 Dopo interminabili minuti di attesa, il poliziotto mi mostrò il
 verbale chiedendomi di firmarlo, se d’accordo.
 
@@ -319,7 +316,6 @@ Bastò una rapida occhiata: mi contestava solo la guida con
 patente scaduta. Mi era andata bene!
 
 Mi sono chiesto spesso cosa lo avesse spinto a tanta clemenza.
-
 Forse a ridosso del Natale si diventa più indulgenti, o forse intuì
 che avrei dovuto fare i conti con mia moglie: una punizione ben
 più pesante della multa appena ricevuta.
@@ -340,4 +336,3 @@ confronti, Piera volle appendere il verbale della polizia
 all’albero, come “trofeo-regalo” di quel Natale, per ricordarmi
 che anche il “perfettino” può sbagliare. (Molto raramente,
 aggiungo io.)
-

@@ -59,7 +59,6 @@ trattava “solo” di scavalcare la cancellata ed era fatta! Ci mostrò
 come fare e noi lo seguimmo. Una volta entrati, restammo a
 bocca aperta davanti allo spettacolo dello stadio, vuoto, e del
 campo di gioco, verdissimo e perfetto. Una meraviglia.
-
 Evitammo di farci notare, attendendo fino a quando lo stadio
 cominciò a riempirsi. Dapprima i tifosi ultras che cominciarono
 a sistemare gli striscioni delle due squadre, poi, via via, tutti gli
@@ -68,12 +67,16 @@ Figuriamoci quando lo speaker annunciò le formazioni:
 Maldini (Cesare), Trapattoni, Lodetti, Rivera, Altafini… Un
 boato! La partita non fu un gran che però finì con la vittoria del
 Milan per 1 – 0, con gol dell’attaccante brasiliano Amarildo e
-questo ci ripagò delle nostre fatiche. Il ritorno a Brescia fu
+questo ci ripagò delle nostre fatiche.
+
+Il ritorno a Brescia fu
 decisamente più agevole dell’andata: Fernando ci accompagnò
 alla stazione centrale utilizzando anche la nuovissima
 metropolitana M1 che era stata inaugurata da pochissimi mesi.
 Poi in treno fino alla nostra sospirata destinazione. Una bella
 avventura, per ragazzi di 14 anni!
+
+![Veduta aerea dello stadio di San Siro](/assets/img/12.png)
 
 <div class="note" markdown="1">
 <p class="note-title">Nota per la mia nipotina Camilla</p>
@@ -88,8 +91,6 @@ attenta e prudente, anche se so bene che è superfluo chiederlo a
 te.
 
 </div>
-
-![Veduta aerea dello stadio di San Siro](/assets/img/12.png)
 
 ## Incidente in vespa
 
@@ -320,11 +321,11 @@ pena l’invio nella sede più lontana.
 Non pensavo che il problema mi riguardasse, ma ricevetti una
 lettera da mia madre, che di propria iniziativa aveva scritto al
 comandante per farmi destinare nel distretto di Brescia.
-
 Immaginai subito il peggio. Al momento della comunicazione
 ufficiale delle destinazioni, dovetti attendere a lungo, con ansia.
 Finalmente udii pronunciare il mio nome e soprattutto la
 destinazione: Padova! Fu un vero sollievo!
+
 Solo più tardi scoprii che la lettera della mamma era stata presa
 in considerazione; il comandante stesso le aveva risposto
 spiegando di aver fatto il possibile per venirmi incontro. Per la
@@ -332,4 +333,3 @@ prima volta, una raccomandazione mi fece sorridere e provare
 gratitudine. Ai miei commilitoni, quando mi dicevano che ero
 stato fortunato, rispondevo sorridendo che ero stato
 raccomandato dalla mamma!
-

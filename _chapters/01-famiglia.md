@@ -191,7 +191,6 @@ dicendo”. Era in uno stato di eccitazione tale che la mamma
 Ernesta non riuscì a impedirgli di uscire di casa. Doveva andare
 immediatamente al bar a riportare e condividere la notizia con
 gli amici. Gli amici però erano increduli, scettici, dubbiosi.
-
 Nessuno di loro aveva sentito la notizia e quindi lo
 tempestarono di domande: “Sandro, sei sicuro? Chi ti ha dato la
 notizia? Sembra inverosimile”. E il papà: “Ve lo assicuro! Hanno

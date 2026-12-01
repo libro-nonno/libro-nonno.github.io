@@ -12,6 +12,7 @@
   --bordo-riquadro: #c9b48f;
   --grigio: #a39a8c;
   --barra: #e9dcc2;
+  --titolo: #c64a2a; /* lo stesso rosso dello sfondo della copertina */
   --serif: "Literata", Georgia, "Times New Roman", serif;
   --sans: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
   --colonna: 36em;
@@ -38,6 +39,7 @@ html[data-size="l"] { font-size: 24px; }
     --bordo-riquadro: #7d6a4a;
     --grigio: #7a7266;
     --barra: #3a3024;
+    --titolo: #e8866a;
   }
 }
 
@@ -203,6 +205,7 @@ a.lingua:hover, a.lingua:focus-visible { opacity: 0.9; }
 h1, h2, h3 { line-height: 1.25; }
 
 .capitolo-titolo {
+  color: var(--titolo);
   font-size: 2rem;
   text-align: center;
   margin: 1rem 0 2rem;
@@ -315,7 +318,7 @@ h1, h2, h3 { line-height: 1.25; }
   margin: 1rem 0 2.5rem;
 }
 .copertina-img { border-radius: 6px; box-shadow: 0 4px 20px rgba(0,0,0,0.15); }
-.copertina h1 { font-size: 2.2rem; margin: 0 0 0.5rem; }
+.copertina h1 { font-size: 2.2rem; margin: 0 0 0.5rem; color: var(--titolo); }
 .sottotitolo { font-size: 1.1rem; margin: 0 0 0.5rem; }
 .titolo-bagosso { font-style: italic; color: var(--tenue); margin: 0 0 0.5rem; }
 .autore { font-family: var(--sans); color: var(--tenue); margin: 0 0 1.5rem; }

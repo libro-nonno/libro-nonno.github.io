@@ -3,7 +3,7 @@ layout: home
 lang: it
 ref: home
 title: Ricordi del Nonno
-titolo_bagosso: Regòrcc dèl nòno – Önä étä ordenàriä én tèp sträordenàri
+titolo_bagosso: Regòrcc dèl nòno – Önä étä ordenàriä én tép sträordenàri
 pulsante: Adesso vi racconto…
 alt_copertina: Foto dei nipoti del nonno
 ---

@@ -30,7 +30,6 @@ al nostro paese, Bagolino e ci sarebbero voluti alcuni giorni
 affinché i nostri genitori ce lo potessero recapitare al convitto
 dove soggiornavamo. La professoressa prese nota, e ci disse
 che ci considerava giustificati. Tutto sembrava a posto.
-
 Tuttavia alla lezione successiva, come ci aveva anticipato, iniziò
 ad interrogare e chi chiamò per primo? Quando sentii
 pronunciare il mio cognome, mi sentii completamente
@@ -40,6 +39,7 @@ studiato per niente geografia, sicuro della giustificazione che
 mi era stata accordata e ritenendo quindi più utile dedicare il
 tempo ad altre materie. Risultato: 4! (quattro!). Il secondo
 interrogato fu Gianluigi. Anche a lui una bella insufficienza.
+
 Entrambi fummo profondamente toccati da quella situazione
 così profondamente ingiusta e difficile da accettare. Tuttavia,
 con impegno, riuscimmo comunque a rimediare.

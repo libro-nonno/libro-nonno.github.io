@@ -19,10 +19,10 @@ fratellino Giacomo, di un anno. La Strega Burlona è una strega
 dispettosa che si diverte a stravolgere le favole che i bambini
 già conoscono, creando confusione.
 
-![Illustrazione dal libro “Giacomilla & la Strega Burlona”: una bambina tra le stelline](/assets/img/26.png)
-
 Il libro racconta le avventure di Peppa Pig, Dottoressa Peluche,
 Biancaneve e i sette nani, Mago Merlino.
+
+![Illustrazione dal libro “Giacomilla & la Strega Burlona”: una bambina tra le stelline](/assets/img/26.png)
 
 Per uno come me, che scarseggia di fantasia, inventare quelle
 storie fu un’impresa impegnativa. Ma alla fine, il mio sforzo fu

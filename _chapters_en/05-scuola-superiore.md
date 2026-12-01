@@ -10,8 +10,9 @@ The Istituto Tecnico Industriale Statale in Brescia had a reputation for being v
 ## Geography
 
 Let’s start with geography. At the end of class, the teacher, Prof. S. Mariarosa, told us that she would begin oral examinations in the very next lesson, using the blank maps from the atlas. Gianluigi and I timidly approached her to explain that we didn’t have our atlases with us. Since it hadn’t been requested, we had left them at home in Bagolino, and it would take several days for our parents to send them to the boarding school where we were staying. The teacher made a note of this and told us that we were excused. Everything seemed in order.
+Yet at the next lesson, as expected, she started calling students to the blackboard. And who did she call first? When I heard my name, I felt completely lost — incredulous. My attempts to remind her of what she had told us were useless. There was nothing to be done. I hadn’t studied geography at all because I was counting on the justification she had given, and had used that time to focus on other subjects. Result: 4 (out of 10). Gianluigi was called next, and he too received a glaring insufficient grade.
 
-Yet at the next lesson, as expected, she started calling students to the blackboard. And who did she call first? When I heard my name, I felt completely lost — incredulous. My attempts to remind her of what she had told us were useless. There was nothing to be done. I hadn’t studied geography at all because I was counting on the justification she had given, and had used that time to focus on other subjects. Result: 4 (out of 10). Gianluigi was called next, and he too received a glaring insufficient grade. We were both deeply hurt by what we considered an unfair and difficult-to-accept situation. Nevertheless, with commitment, we eventually managed to recover.
+We were both deeply hurt by what we considered an unfair and difficult-to-accept situation. Nevertheless, with commitment, we eventually managed to recover.
 
 ## Technical drawing
 
