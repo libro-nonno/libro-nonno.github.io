@@ -1,6 +1,6 @@
 ---
 title: "Golf"
-order: 15
+order: 16
 ---
 
 It seemed unthinkable that I would ever take up golf, let alone become fascinated by it. For years I barely knew it existed, and when I finally started hearing people talk about it, I dismissed it as a snobbish sport. I had always been drawn to more active disciplines, the kind that demand effort and sweat. Then, once I retired, an acquaintance invited me to give it a try. He insisted, and I eventually let myself be persuaded to go to the practice range at the Golf Club Borgo di Camuzzago.

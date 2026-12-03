@@ -1,6 +1,6 @@
 ---
 title: "Regòrcc trä Vimercate e Bagolì"
-order: 10
+order: 11
 ---
 
 <div lang="lmo" markdown="1">

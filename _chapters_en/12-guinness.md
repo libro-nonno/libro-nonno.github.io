@@ -1,6 +1,6 @@
 ---
 title: "Into the Guinness World Records"
-order: 13
+order: 14
 ---
 
 One of those things you never imagine could happen to you and yet, here I am telling the story. In 2002 I was working for Cisco Systems, a company founded in 1984 in San Francisco, the city from which it takes its name and which also inspired its logo, a stylized representation of the Golden Gate Bridge. The company is a world leader in internet networking technologies and, at that time, the Italian branch employed around 700 people.

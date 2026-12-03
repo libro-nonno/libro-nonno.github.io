@@ -1,6 +1,6 @@
 ---
 title: "The little shack across the river"
-order: 4
+order: 5
 ---
 
 At about thirteen years old, together with a group of friends, we decided to build a small hut — which we called the “casina” — on the bank of the Càffaro river. I don’t exaggerate if I call it a little masterpiece of imagination, creativity and engineering skill, born from that irrepressible urge for adventure that only a group of youngsters can experience. We were a group of peers, all attending middle school: I, Fernando, Giancarlo, Gianluigi, Gianstefano, Oliviero, Osvaldo, Renzo and Silvano. I don’t remember exactly how the idea began or how the plan was drawn up, but the gang formed quickly, all eager to start building the casina. We conducted surveys, inspections and asked the landowners for permission. In the end we chose a clearing on the opposite bank of the Càffaro river — a spot a little distance from the water yet safe from seasonal floods.

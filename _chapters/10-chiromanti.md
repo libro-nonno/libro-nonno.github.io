@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: "Le chiromanti"
-order: 11
+order: 12
 ---
 
 Non sono un appassionato di cartomanzia, di chiromanzia e

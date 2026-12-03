@@ -1,6 +1,6 @@
 ---
 title: "Gulà"
-order: 8
+order: 9
 ---
 
 <div lang="lmo" markdown="1">

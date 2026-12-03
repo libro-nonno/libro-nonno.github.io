@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: "Ricordi tra Vimercate e Bagolino"
-order: 10
+order: 11
 ---
 
 ## La settimana bianca

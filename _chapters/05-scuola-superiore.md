@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: "Alla scuola media superiore"
-order: 5
+order: 6
 ---
 
 Premetto che ho avuto qualche dubbio sull’inserimento di

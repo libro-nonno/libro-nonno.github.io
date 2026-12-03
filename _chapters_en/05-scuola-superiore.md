@@ -1,6 +1,6 @@
 ---
 title: "At high school"
-order: 5
+order: 6
 ---
 
 I should begin by saying that I hesitated before including this chapter, because some of the episodes I recount drift a bit away from the spirit that inspired this book: recalling pleasant, unusual, and amusing moments in which I was either the protagonist or an amused observer. In the end, however, I thought that real life is not made only of roses, and that even the memories we’d rather not revisit still belong to our story — and therefore deserve a place here.

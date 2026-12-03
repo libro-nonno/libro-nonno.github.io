@@ -1,6 +1,6 @@
 ---
 title: "Flying"
-order: 8
+order: 9
 ---
 
 Am I afraid of flying? I would say no. I’ve travelled many miles by air, and when I board a plane my only concern is finding an overhead space for my carry-on. But flying can mean many different things. Here are two examples.

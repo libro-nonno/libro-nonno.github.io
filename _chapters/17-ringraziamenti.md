@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: "Ringraziamenti"
-order: 18
+order: 19
 ---
 
 Il mio ringraziamento più sentito va a tutti i protagonisti citati

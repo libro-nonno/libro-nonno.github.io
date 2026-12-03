@@ -1,6 +1,6 @@
 ---
 title: "In Paris"
-order: 14
+order: 15
 ---
 
 Paris is undoubtedly one of the most beautiful and fascinating cities in the world, thanks to its history, art, culture and its magical, romantic atmosphere. It deserves a visit, whether you go as a tourist or for work. And if it is your wife who wants to see it, there is nothing left to do but pack your bags and go. If it is cold, let’s not forget to bring a coat. The two anecdotes that follow illustrate my brief introduction well.

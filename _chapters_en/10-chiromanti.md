@@ -1,6 +1,6 @@
 ---
 title: "The fortune tellers"
-order: 11
+order: 12
 ---
 
 I’m Not Much into Fortune-Telling. I’m not particularly fond of card reading, palmistry, or horoscopes. Of course, like many people, I sometimes read or listen to the horoscope, but nothing more. My approach is simple: if the predictions are positive, fine — they can be a nice encouragement for the day; if they’re negative, I simply ignore them.

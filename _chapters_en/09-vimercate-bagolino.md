@@ -1,6 +1,6 @@
 ---
 title: "Memories between Vimercate and Bagolino"
-order: 10
+order: 11
 ---
 
 ## The ski week

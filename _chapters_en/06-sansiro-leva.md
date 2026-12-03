@@ -1,6 +1,6 @@
 ---
 title: "Between San Siro and the draft"
-order: 6
+order: 7
 ---
 
 ## My first time at the San Siro stadium (championship 1964/1965)

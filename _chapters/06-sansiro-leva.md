@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: "Tra San Siro e la leva"
-order: 6
+order: 7
 ---
 
 ## La prima volta allo stadio di San Siro (campionato 1964/1965)

@@ -1,6 +1,6 @@
 ---
 title: "Trä San Siro e lä léä"
-order: 6
+order: 7
 ---
 
 <div lang="lmo" markdown="1">

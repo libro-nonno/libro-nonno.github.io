@@ -1,6 +1,6 @@
 ---
 title: "Ä l’I.T.I.S. dé Brèsä"
-order: 5
+order: 6
 ---
 
 <div lang="lmo" markdown="1">
