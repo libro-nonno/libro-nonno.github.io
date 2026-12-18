@@ -2,8 +2,8 @@
 layout: home
 lang: en
 ref: home
-title: Grandpa’s Memories
-titolo_libro: Grandpa’s Memories
+title: Nonno’s Memories
+titolo_libro: Nonno’s Memories
 pulsante: Now, let me tell you…
 alt_copertina: Photo of Grandpa’s grandchildren
 ---
