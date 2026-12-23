@@ -9,7 +9,7 @@ order: 13
 
 L’ufìcio éndo laoràe, gràsie ä lé pärsùne che gh’érä tré, töte zùäne, l’érä ön sìto särì e gräsiùs. Trä dé noàtre és nàä d’entìs: ognü èl fàä él sò laorà cón empègn, ma ’s troàä poà él tép dä schersà, dä scambià bätìde e consèi. Ön dé Ezio, sénsä önä càözä präcìsä, l’é na-sö én pé ä lä screvänìä che lä ’s troàä pròpe én més ä l’ùficio én “spàsio däèrt” (open space). Én chèlä, l’é reà él nòs càpo ch’èl gà ì gna ’n pò dé reäsiù. Ezio èl s’é pentì defàt dé chèl che l’àä fat, ma orämài lä fretàdä l’érä fàtä. Èl s’é revolgì ä mé, sconsolà, e ’l m’à domandà chèl ch’èl gàä dä fa: fa comià sé ’l fös cäpetà gnént o giöstefecàs cól càpo?
 
-Mé gò conseglià dé parlaghèn, dä sercà él momént giöst, magàre dä dìk ch’èl vögliä controlà l’àriä dèl condesionadùr, che dèle òlte l’érä tròp frèdä e fästödiùsä. Äpé ä noàtre gh’érä poà Maurizio, enzegnér napoletàno, e Ezio l’à ölì domandà poà che él, pèr ìk magàre ön pärér plö estrùs.
+Mé gò conseglià dé parlaghèn, dä sercà él momént giöst, magàre dä dìk ch’èl vögliä controlà l’àriä dèl condesionadùr, che dèle òlte l’érä tròp frèdä e fästödiùsä. Äpé ä noàtre gh’érä poà Maurizio, enzegnér napoletàno, e Ezio l’à ölì domandà poà che èl, pèr ìk magàre ön pärér plö estrùs.
 
 Maurizio l’à sercà dä quetà Ezio e dä mìä dà tròpä emportànsä äl fat e èl gà dét ak che él càpo, ch’èl gàä gròs problémi dé vìstä, fórse èl l’àä gna ìst. Ezio ch’èl gàä pòrä dä pärdì l’aomènt dé pàgä ch’èl spetàä dä tat tép, l’à desidì dä parlà cól càpo. L’é na-tré ’nd’èl sò uficìo e l’óm vìst parlà e fa segnàcole sénsä però säntì  chèl che i sé déziä. Dòpo ärgiü mänücc, Ezio l’é ignì-fó cón àriä plö deständìdä. “Có t’àl dét?” èl gà domandà defàt Maurizio. Ezio cón önä sgregnadìnä, èl gà räspondì: “Speretùs chèsti napoletàni!”, e èl gà dàt d’entèndär ä Maurizio che l’àä confondì lä pärsùnä. Nätöràl, che l’érä mìä ìrä, ma Maurizio èl gà ì töt d’ön cólpo önä reäsiù: ” Eh no! Ék stò mìä! Vò ä dìk defàt che sére mìä mé!”. Maurizio l’é stà fermà én tép e lä stòriä l’é finìdä gliò, trä lé nòse sgregnàde dé deärtemént. Éh sé, ön fat és pöl cäpìl én mänierä defäréntä säcónt che…
 
@@ -43,7 +43,7 @@ Dòpo ön pò, noàtre du góm confäsà él trük e lä comesiù l’à sequet�
 
 Marco l’érä na ä ignì dä önä curtä träsfèrtä én Aràbiä Saudìtä, éndo lä nòsä socetà lä gàä dèi ufìci. L’érä dré ä ciöntà-sö äi sòci dé chèl che l’àä ìst, quànt él descórs l’é na ä finì sö lé sigärète Camel che ön tènico èl fömàä dé sòlet.
 
-Säcónt Marco, söl desègn dèl pächèt gh’érä scriì ärgòt dé scondì, che äpénä öcc spèrcc ì reàä ä lézär.
+Säcónt Marco, söl desègn dèl pächèt gh’érä scriì ärgòt dé scondì, che äpénä öcc spèrcc i reàä ä lézär.
 
 Mé ém regòrdo mìä che ròbä gàä dä èsär scriìdä-sö, ma ä nöàtre lä ’m sömäàä önä stöpedàdä. Marco, ch’èl fömä mìä, èl pögliä mìä ì ìst polìto él pächèt.
 
@@ -65,9 +65,9 @@ Sé ghé önä moràl én ’stä stòriä, l’é che, dä egliùrä, Marco l�
 
 ’Nd’èl més dèi agn 80 (otàntä), ’nd’èlä miè socetà gò ìdä l’ocäziù dé na ä laorà ’nd’èl repàrto che gàä l’encombénsä dä crompà mäteriàl.
 
-I mé nöf sòci dé laorà, ì m’à resiì bé e i-à ölì säì defàt sé sére bu dä zögà ä tènis. Söl momént àe mìä cäpì él sénso dèlä domandä, ma pó ì m’à spiegà che i-érä dré ä orgänezà, comià i fàä töcc i agn, él tornéo dé tènis, önä gàrä dé dóplo cón còpie mes-ciàde fàde dä ön zögädùr dèlä nòsä socetà e ön fornedùr. Él tornéo èl sé conclödìä cón önä sìnä e lä premiäsiù dèle còpie ch’àä ensì.
+I mé nöf sòci dé laorà, i m’à resiì bé e i-à ölì säì defàt sé sére bu dä zögà ä tènis. Söl momént àe mìä cäpì él sénso dèlä domandä, ma pó i m’à spiegà che i-érä dré ä orgänezà, comià i fàä töcc i agn, él tornéo dé tènis, önä gàrä dé dóplo cón còpie mes-ciàde fàde dä ön zögädùr dèlä nòsä socetà e ön fornedùr. Él tornéo èl sé conclödìä cón önä sìnä e lä premiäsiù dèle còpie ch’àä ensì.
 
-Lä fórmulä lä pörés fa ignì quàk embaràs én chèi che i vék chèi che crùmpä e chèi che änt comià parcc che lé gà entärès contràri, ma, ä dì lä äretà, l’edèä l’érä dä fa progredì lé reläsiù cói fornedùr e creà ön clìmä dé conveniénsä pèr töte dò lé parcc. Chèstä cùrtä entrodösiù lä spiégä lä bèlä àriä che sé räsperàä söl pòst dé laorà. Él tènis èl mé pläzìä e él tornéo èl räpräsäntàä l’ocäziù pèr tornà ä zögà. Su na tré ’nd’èl consìglio che orgänezàä él tornéo co’ lä òä dä dà önä ma, pärché lä mänefästasiù lä ignìäs polìto. Iü dèi pröm encóntri l’é stà bèl fés, cón setöäsiù quàzi “fantozziane”. Cozétä èl m’é ignì nätöràl scrìär ön sempàtek comènt én rìmä pèr tö én gìro i personàgi zögädùr. Lä soràdä l’é pläzìdä ä töcc, tat che ì m’à domandà dä scrìär önä rìmä pèr ògne encóntro che gàä plö emportànsä.
+Lä fórmulä lä pörés fa ignì quàk embaràs én chèi che i vék chèi che crùmpä e chèi che änt comià parcc che lé gà entärès contràri, ma, ä dì lä äretà, l’edèä l’érä dä fa progredì lé reläsiù cói fornedùr e creà ön clìmä dé conveniénsä pèr töte dò lé parcc. Chèstä cùrtä entrodösiù lä spiégä lä bèlä àriä che sé räsperàä söl pòst dé laorà. Él tènis èl mé pläzìä e él tornéo èl räpräsäntàä l’ocäziù pèr tornà ä zögà. Su na tré ’nd’èl consìglio che orgänezàä él tornéo co’ lä òä dä dà önä ma, pärché lä mänefästasiù lä ignìäs polìto. Iü dèi pröm encóntri l’é stà bèl fés, cón setöäsiù quàzi “fantozziane”. Cozétä èl m’é ignì nätöràl scrìär ön sempàtek comènt én rìmä pèr tö én gìro i personàgi zögädùr. Lä soràdä l’é pläzìdä ä töcc, tat che i m’à domandà dä scrìär önä rìmä pèr ògne encóntro che gàä plö emportànsä.
 Sum reé cozétä ä l’encóntro dèl càpo, dèl deretùr e èl pögliä mìä mancà dé segiür él mé comènt. Èco lä stòriä, tödä-fó däle càrte d’egliùrä:
 
 <section class="poesia">

@@ -8,7 +8,7 @@ order: 19
 
 Él mé rengräsiämènt plö säntì èl va ä töcc i pärsonàgi nomäné én chèsto löbär che, én mäniérä derétä o enderétä, oläntariämènt o nò, i gà ì önä part ’nd’èi facc ciönté-sö. Sénsä dé èi, tancc regòrcc i särés mài deenté tai.
 
-Ön grasie speciàl ä lä miè fomlä Piera. Chèst’an, 2025 (dumelävintisìk) óm festegià él nòs sinquantésäm encolàn dé spùzä: ön träguàrt che àl fés, fat dé alcc e bas e dé tante sodesfäsiù. Cón elè ò spärtì ì regòrcc plö bèi e che gà tàntä emportansä dé chèsti sinquànt’agn: lä spùzä, i fiöi e i sò träguàrcc ä s-ciölä e ä laorà, i nägùcc che i m’emplenés dé contäntèsä.
+Ön grasie speciàl ä lä miè fomlä Piera. Chèst’an, 2025 (dumeläventesìk) óm festegià él nòs sinquantésäm encolàn dé spùzä: ön träguàrt che àl fés, fat dé alcc e bas e dé tante sodesfäsiù. Cón elè ò spärtì i regòrcc plö bèi e che gà tàntä emportansä dé chèsti sinquànt’agn: lä spùzä, i fiöi e i sò träguàrcc ä s-ciölä e ä laorà, i nägùcc che i m’emplenés dé contäntèsä.
 
 Regòrcc tròp presiùs pèr chèsto löbär, ma insì ’nd’èl mé ciör.
 

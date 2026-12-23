@@ -9,7 +9,7 @@ order: 11
 
 ’Nd’èi agn 70 (setàntä) dä lé nòse bànde, lä nif lä mancàä mài. Mé e Piera séräm sposé dä pòk tép e àäm lagà fenälmènt ä lé spàle i empègn dèlä spùzä e sùrä töt lä resestemasiù dèlä cä éndo àäm desidì dä na ä stà. Àäm mätì-è poà ’nä quàk palàncä e pögliäm pärmätìs ön pò dé botép.
 
-Ä mé èl mé pläzìä scheà; tochè, pärché nó mìä concedìs önä sätämànä biànkä én Gàvre, sìto éndo na ä scheà äpé äl mé päìs, Bagolì? Dét, fat! N’óm parlà poà cón dèi compàgn e sòci dèl laorà, che i-m’à dét che i särés ignì ontérä poà èi. Én pòk tép és sum troé ä èsär ön bèl ròs dé önä dezìnä dé pärsùne.
+Ä mé èl mé pläzìä scheà; tochè, pärché nó mìä concedìs önä sätämànä biànkä én Gàvre, sìto éndo na ä scheà äpé äl mé päìs, Bagolì? Dét, fat! N’óm parlà poà cón dèi compàgn e sòci dèl laorà, che i m’à dét che i särés ignì ontérä poà èi. Én pòk tép és sum troé ä èsär ön bèl ròs dé önä dezìnä dé pärsùne.
 
 Ò troà pòst äl Villaggio dèi Cardi, ön vilàgio fäbrecà dä pòk tép, fat dèl älbèrgo én més cón sàlä restorànt e beäröl, sercondà dä tànte cäzetìne éndo ärésäm lozà noàtre.
 
@@ -21,7 +21,7 @@ Entàt che senàäm, sé sgregnàä, sé schersàä, ma séräm poà pänsärùs
 
 Óm parlà dé empèrte gestì lä setöäsiù, ma sàäm za che l’ünecä ròbä dä fa l’érä spetà che él tép èl dääntàäs plö bèl. Entàt èl sequetàä ä flocà.
 
-Chèi che i érä torné ’ndré däle cäzetìne i ciöntàä che i àä fat fädìgä ä troà él säntér, pärché lä nif lä egnìä-zö sé spèsä dä scänselà lé pés-cie dèi scärpù.
+Chèi che i-érä torné ’ndré däle cäzetìne i ciöntàä che i-àä fat fädìgä ä troà él säntér, pärché lä nif lä egnìä-zö sé spèsä dä scänselà lé pés-cie dèi scärpù.
 
 Dòpo önä mez’ùrä, lä sèrvä l’é ignìdä dä noàtre cón cérä seriä e lä m’à dét che trìe, fórse quàtär ìlde i-érä ignìde-zö däbù trä Gàvre e lä Àl Dóris.
 
