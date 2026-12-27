@@ -8,7 +8,7 @@ order: 5
 
 Quànt che gàe plö o mank trèdäs agn, ensämä ä dèi mé compàgn, óm pänsà dé fäbrecà önä bàitä picinìnä, o compèrte lä ciamàäm noàtre, lä “cäzìnä”, dré äl Càfär. Ezägero mìä ’nd’èl definìlä ön’oràcol dé fäntäzìä, enzègn, bräürä, näsì dèlä òä dé reläsiù e dé rìs-cio che äpènä dèi ’lgiài dé chèlä età i pöl ik. Séräm ön pò dé ’lgiai dèlä stèsä età e fàäm töcc lä s-ciölä mediä. Mé, Fernando, Giancarlo, Gianluigi, Gianstefano, Oliviero, Osvaldo, Renzo e Silvano. Ém regòrdo mìä compèrte l’é näsìdä l’edèä e empèrte l’é stà fegörà él progét, ma noàtre späregolé és sum mätì ensèmä én frèsä; töcc éziäm mìä l’ùrä dé scomänsà ä fa lä cäzìnä. Óm tacà ä fa pasà i sìt, ä fa contròi, ä parlà cói padrù dèi tärì. Ä lä fì, él pòst l’é stà desärnì: önä pläsètä sö lä spóndä dälè dèl Càfär, mìä tròp dälùns dèlä rìä, ma che lä egnìä mìä tócadä dé l’àcquä poà én càzo dèle sòlete plìne én sèrte stägiù.
 
-L’érä giöst poà sé ghérä dä träärsà él Càfär e tochè l’érä mìä lädì réak. Ma chèst l’àäm consedrà ön mèret pärché èl pögliä reàk dömè quàk pascädùr e ’l fàä cresì él nòs spìret dé na cùträ él rìs-cio. Óm tacà ä stäbilì i còmpiti dé ognü e dé töcc dé ma én ma che i vegnìä mätì-zö schis e dezègn, lìste dèi mäteriài che i-ocorìä. Giancarlo, dé segiür, èl gà dàt él plö gròs contribùto pèr lä progetäsiù, vist che él sò bobà èl gàä önä emprézä dé morädür e tochè èl pögliä ìk consèi e èl pögliä ak troà dèl mäteriàl ’nd’èi sò cäntér.
+L’érä giöst poà sé ghérä dä träärsà él Càfär e tochè l’érä mìä lädì réak. Ma chèst l’àäm consedrà ön mèret pärché èl pögliä reàk dömè quàk pascädùr e ’l fàä cresì él nòs spìret dé na cùträ él rìs-cio. Óm tacà ä stäbilì i còmpiti dé ognü e dé töcc dé ma én ma che i vegnìä mätì-zö schis e dezègn, lìste dèi mäteriài che i-ocorìä. Giancarlo, dé segiür, èl l’à dàt él plö gròs contribùto pèr lä progetäsiù, vist che él sò bobà èl gàä önä emprézä dé morädür e tochè èl pögliä ìk consèi e èl pögliä ak troà dèl mäteriàl ’nd’èi sò cäntér.
 
 ![Foto d’epoca: i ragazzi sul tetto della casina in riva al fiume](/assets/img/05.png)
 
@@ -16,7 +16,7 @@ L’érä giöst poà sé ghérä dä träärsà él Càfär e tochè l’érä 
 
 Óm laorà cón tàntä òä tötä ön’està pèr realezà él nòs progèt. Ön pò ä lä òltä lä cäzìnä lä ciapàä fùrmä: ön löcàl dé sèdäs métär quàdär plö o mank, fat-sö cón traf e as dé lègn, cón pòrte, balcù, él päemént dé ceménto e ön cämì pèr fa i móndoi ’nd’èi dé frècc dèl sanmärtì. Lä mobéliä l’érä fàdä dä ön scafàl tacà äl mür, ön tàol e quàk scagnä. Pèr dorvà lä cäzìnä l’érä mìä necesàrio che noàtre ék fodèsäm töcc. Ognü dé noàtre èl pögliä nak poà cón àtre compàgn. Pèr dà él sègn che séräm gliò, ä lä cäzìnä, e fa sé che àtre compàgn èi vegnìäs-zö, alsàäm-sö önä bändérä biànkä che és pögliä idì bé dä pòst dèl päìs che dömè noàtre cognisiäm.
 
-Él pòst l’érä dääntà ön put éndo troàs che èl pläzìä ä tancc, ma poà ciapà dé mìrä dèle ciàcole e lèngue-lùnghe dèlä zét. Én tacc i sé domandàä có fàäm zögliò, che segréti èl scondìäs chèl refùgio. Poà ’l preòst èl gà détä lä sò én önä dèle sò prédöche, e èl l’àä petöràdä lä cäzìnä comià ön pòst dé pecà e, chèi che’g nàä-zö, comià dèi pecädùr, sénsä ì mài parlà cón ärgiü dé noàtre.
+Él pòst l’érä dääntà ön put éndo troàs che èl pläzìä ä tancc, ma poà ciapà dé mìrä dèle ciàcole e lèngue-lùnghe dèlä zét. Én tacc i sé domandàä có fàäm zögliò, che segréti èl scondìäs chèl refùgio. Poà ’l preòst èl l’à détä lä sò én önä dèle sò prédöche, e èl l’àä petöràdä lä cäzìnä comià ön pòst dé pecà e, chèi che’g nàä-zö, comià dèi pecädùr, sénsä ì mài parlà cón ärgiü dé noàtre.
 
 ## Lä tälefèrecä
 
@@ -48,7 +48,7 @@ Lä cäzìnä l’érä mìä plö ön segréto pèr negiü. Él sò nóm èl ge
 
 Él profesùr dé tènicä, fìsek spòrtif, l’é stà él pröm. Äl ghé nà-dré él profesùr dé fräncés, dé äretmétecä, dé dezègn. Lä profesorèsä dé italiàno, che lä gàä önä sèrtä età, l’àä renöncià.
 
-Reé ä lä cäzìnä i profesùr i m’à fat idì totä lä sò märäèä. I-érä resté dé stök. L’érä ciàr che i sé spetàä mìä dä troàs denàcc argótä dé fat sé bé e cörà. Én pòke paròle i l’àä troàdä bèlä fés. I m’à fat ön sak dé domande, compèrte àäm fat ä fàlä e comià pänsàäm dé dorvàlä ecc. Óm empesà él cämì pèr fa él tè, g’óm dat ärgót dä bìär e cón i compleméncc dé töcc l’é finìdä lä ìzetä. Óm träärsà amó él Càfär e óm compagnà i profesùr én päìs. Dòpo ön pò dé tép ghè sté i ezàm dé III médiä e, quànt i-é sté mätì-fó i vóti, noàtre dèlä cäzìnä, góm ì ön bèl DÉS én tènicä. Önä recompènsä che lä gàä él sagùr dé önä vitòriä cùträ chèi che i mé cretecàä.
+Reé ä lä cäzìnä i profesùr i m’à fat idì totä lä sò märäèä. I-érä resté dé stök. L’érä ciàr che i sé spetàä mìä dä troàs denàcc argótä dé fat sé bé e cörà. Én pòke paròle i l’àä troàdä bèlä fés. I m’à fat ön sak dé domande, compèrte àäm fat ä fàlä e comià pänsàäm dé dorvàlä ecc. Óm empesà él cämì pèr fa él tè, g’óm dat ärgót dä bìär e cón i compleméncc dé töcc l’é finìdä lä ìzetä. Óm träärsà amó él Càfär e óm compagnà i profesùr én päìs. Dòpo ön pò dé tép ghé sté i ezàm dé III médiä e, quànt i-é sté mätì-fó i vóti, noàtre dèlä cäzìnä, góm ì ön bèl DÉS én tènicä. Önä recompènsä che lä gàä él sagùr dé önä vitòriä cùträ chèi che i mé cretecàä.
 
 Chèl DÉS l’érä lä  pröä dèl NÖF dé quàt l’érä bù él nòs progét. Gràsie fés, profesùr!
 
@@ -64,7 +64,7 @@ Giorgio ’l à mài fa part dèlä combrìcolä, ma èl m’à dét che èl sé
 
 ![Una maschera da sub](/assets/img/09.png)
 
-L’é ìrä plötòst che, cón él sfòi dèlä Postal Market, óm crompàde dèle màscäre pèr na sót’àquä e àtre ärtìcoi pèr na ä ogà ’nd’èl Càfär. Comià èl càpetä despès, lä fäntäzìä lä sorpàsä chèl che i-é i facc däbù: chèle màscäre, säcónt lé gus, i-érä dääntàde öciài äi ràgi X che, “chèi dèlä cäzìnä” i dorvàä pèr ardà sótä i guärnèi dèle ’lgiàle! Sé poà Giorgio, che ’l fàä mìä part dèlä “bàndä”, èl gà amó ön régort sé vif dé stó fat, èl völ dì che èl gàä ì emportànsä e tochè l’é älì lä penä regordàl.
+L’é ìrä plötòst che, cón él sfòi dèlä Postal Market, óm crompàde dèle màscäre pèr na sót’àquä e àtre ärtìcoi pèr na ä ogà ’nd’èl Càfär. Comià èl càpetä despès, lä fäntäzìä lä sorpàsä chèl che i-é i facc däbù: chèle màscäre, säcónt lé gus, i-érä dääntàde öciài äi ràgi X che, “chèi dèlä cäzìnä” i dorvàä pèr ardà sótä i guärnèi dèle ’lgiàle! Sé poà Giorgio, che ’l fàä mìä part dèlä “bàndä”, èl gà amó ön régort sé vif dé stó fat, èl völ dì che èl gàä ìdä emportànsä e tochè l’é älì lä penä regordàl.
 
 Ä pänsàk bé, quàt séräm ennàcc, noàtre dèlä cäzìnä? Gh’érä mìä INTERNET, gh’érä mìä AMAZON, ma séräm reé ä ìk lä ròbä consegnàdä ’nd’èl nòs päìs, despärdì trä i mucc. Ön meràcol picinì che ’m stémo amó äl dé d’enciö.
 

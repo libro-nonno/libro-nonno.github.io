@@ -9,7 +9,7 @@ Cón chèsto cäpìtol mé fenés él mé löbär, ma l’é mìä dé chèst ch
 
 Pèr ädés öl ciöntà-sö lä miè espäriènsä dä äotùr: él löbär che ò scriì pèr lä miè “stréä picinìnä”, bèlä fés, Camilla, quànt lä gàä tri agn. L’é stàdä elè ä esperà töte lé stòrie dé chèl löbär. Él titól: ”Giacomilla & la Strega Burlona” (Giacomilla e lä Stréä Matòlä”).
 
-“Giacomilla” l’é lä combenäsiù dèl so nóm cón chèl dèl frädelì Giacomo dé ön an. Lä stréä Matòlä l’é önä stréä despetùzä che lä sé deèrt ä sträolgì lé stòrie che i fänzì i cognés za e ä creà confoziù.
+“Giacomilla” l’é lä combenäsiù dèl sò nóm cón chèl dèl frädelì Giacomo dé ön an. Lä stréä Matòlä l’é önä stréä despetùzä che lä sé deèrt ä sträolgì lé stòrie che i fänzì i cognés za e ä creà confoziù.
 
 Él löbär èl ciüntä lé stòrie dé Peppa Pig, Dotorèsä Peluche,Biancaneve e i sèt nani, Mago Merlino.
 

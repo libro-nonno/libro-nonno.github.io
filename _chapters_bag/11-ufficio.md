@@ -11,7 +11,7 @@ L’ufìcio éndo laoràe, gràsie ä lé pärsùne che gh’érä tré, töte z
 
 Mé gò conseglià dé parlaghèn, dä sercà él momént giöst, magàre dä dìk ch’èl vögliä controlà l’àriä dèl condesionadùr, che dèle òlte l’érä tròp frèdä e fästödiùsä. Äpé ä noàtre gh’érä poà Maurizio, enzegnér napoletàno, e Ezio l’à ölì domandà poà che èl, pèr ìk magàre ön pärér plö estrùs.
 
-Maurizio l’à sercà dä quetà Ezio e dä mìä dà tròpä emportànsä äl fat e èl gà dét ak che él càpo, ch’èl gàä gròs problémi dé vìstä, fórse èl l’àä gna ìst. Ezio ch’èl gàä pòrä dä pärdì l’aomènt dé pàgä ch’èl spetàä dä tat tép, l’à desidì dä parlà cól càpo. L’é na-tré ’nd’èl sò uficìo e l’óm vìst parlà e fa segnàcole sénsä però säntì  chèl che i sé déziä. Dòpo ärgiü mänücc, Ezio l’é ignì-fó cón àriä plö deständìdä. “Có t’àl dét?” èl gà domandà defàt Maurizio. Ezio cón önä sgregnadìnä, èl gà räspondì: “Speretùs chèsti napoletàni!”, e èl gà dàt d’entèndär ä Maurizio che l’àä confondì lä pärsùnä. Nätöràl, che l’érä mìä ìrä, ma Maurizio èl gà ì töt d’ön cólpo önä reäsiù: ” Eh no! Ék stò mìä! Vò ä dìk defàt che sére mìä mé!”. Maurizio l’é stà fermà én tép e lä stòriä l’é finìdä gliò, trä lé nòse sgregnàde dé deärtemént. Éh sé, ön fat és pöl cäpìl én mänierä defäréntä säcónt che…
+Maurizio l’à sercà dä quetà Ezio e dä mìä dà tròpä emportànsä äl fat e èl gà dét ak che él càpo, ch’èl gàä gròs problémi dé vìstä, fórse èl l’àä gna ìst. Ezio ch’èl gàä pòrä dä pärdì l’aomènt dé pàgä ch’èl spetàä dä tat tép, l’à desidì dä parlà cól càpo. L’é na-tré ’nd’èl sò uficìo e l’óm vìst parlà e fa segnàcole sénsä però säntì  chèl che i sé déziä. Dòpo ärgiü mänücc, Ezio l’é ignì-fó cón àriä plö deständìdä. “Có t’àl dét?” èl gà domandà defàt Maurizio. Ezio cón önä sgregnadìnä, èl gà räspondì: “Speretùs chèsti napoletàni!”, e èl gà dàt d’entèndär ä Maurizio che l’àä confondìdä lä pärsùnä. Nätöràl, che l’érä mìä ìrä, ma Maurizio èl gà ìdä töt d’ön cólpo önä reäsiù: ” Eh no! Ék stò mìä! Vò ä dìk defàt che sére mìä mé!”. Maurizio l’é stà fermà én tép e lä stòriä l’é finìdä gliò, trä lé nòse sgregnàde dé deärtemént. Éh sé, ön fat és pöl cäpìl én mänierä defäréntä säcónt che…
 
 ## Lä comesiù dèl’ ùrä präcìsä
 
@@ -29,7 +29,7 @@ Marco l’érä sémpär sfazà, dèle òlte l’érä ennàcc, dèle òlte én 
 
 Lä càözä? Mé e Ezio s’éräm mätì d’entìs pèr cambià l’ùrä söi nòs leròi, sée dé ìgäi sémpär ensèmä.
 
-Marco èl dääntàä mat. Noàtre óm sercà dä dà önä spiegäsiù siäntìfecä äl fat: él nòs quadrànt biànk èl riflätìä dé plö él spländùr dèl sul, envése él so, colùr òr e tochè plö s-ciür, l’äsorbìä plö calùr e ’l sfalsàä lä dälatäsiù tèrmekä dèle sfére.
+Marco èl dääntàä mat. Noàtre óm sercà dä dà önä spiegäsiù siäntìfecä äl fat: él nòs quadrànt biànk èl riflätìä dé plö él spländùr dèl sul, envése él sò, colùr òr e tochè plö s-ciür, l’äsorbìä plö calùr e ’l sfalsàä lä dälatäsiù tèrmekä dèle sfére.
 
 É cozétä: “Sé té öl, té pöl cambià él quadrànt e mätìn iü biànk compàgn dèl nòs”, óm embocà.
 

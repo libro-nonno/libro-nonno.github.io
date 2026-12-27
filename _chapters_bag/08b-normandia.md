@@ -18,13 +18,13 @@ Lä dàtä l’érä fesàdä én ägóst dèl 1968 (melenöfsentsesantòt) e l�
 
 Él bobà e Graziano i s’é fermé äpénä du o tri dé, iöstä él tép dèlä fonsiù e dèl bänchèt dé spùzä. Mé, Angiolino, Annamaria e lä màmä Ernèstä, envése, sum sté gliò tötä lä sätämànä. Önä ìrä acànsä fräncésä.
 
-Lä fonsiù én cézä l’é stàdä plötòst cùrtä. Poà lä prèdöcä dèl prèit, pèr förtünä, l’é stàdä cùrtä säcónt noàtre, sùrä töt pärché óm cäpì gna ’nä paròlä. Ma chèst èl m’à mìä empedì dé entràk cón òä: quànt i àtre i sgregnàä, sgregnàäm poà noàtre; quànt i bätìä lé ma, lé bätìäm poà noàtre. Ensömä és séräm entegré, almànk säcónt noàtre.
+Lä fonsiù én cézä l’é stàdä plötòst cùrtä. Poà lä prèdöcä dèl prèit, pèr förtünä, l’é stàdä cùrtä säcónt noàtre, sùrä töt pärché óm cäpìdä gna ’nä paròlä. Ma chèst èl m’à mìä empedì dé entràk cón òä: quànt i àtre i sgregnàä, sgregnàäm poà noàtre; quànt i bätìä lé ma, lé bätìäm poà noàtre. Ensömä és séräm entegré, almànk säcónt noàtre.
 
 Pó l’é reà dä mangià. E gliò, fenälmènt, lä lènguä l’é mìä stàdä plö ön problémä: sé sa che ’s gà mìä dä parlà cón lä bócä plìnä.
 
 Óm tacà cón l’äperetìf e dé segiür èl pögliä mìä mancà él Pästìs e él Ricàrd, töcc du äl sagùr caratärìstek dé ànes. Pó l’é reà él mängiäsìk töt dé quäletà bùnä fés. Ma önä paròlä pärtecolàr i lä märetä i vì, sùrä töt chèl che ’l compagnàä i formài ’nd’èl més dèl dösnà. L’érä ön Bordeaux dèl an dé nàsetä dé Françoise.
 
-Él so bobà, säcónt l’özànsä che ghé dä chèle bànde, äl l’àä fat emboteglià pròpe én chèl an egliò e èl l’àä tignì-ä cón cürä pèr ön’ocäziù speciàl. E chèlä, l’érä pròpe l’ocäziù giöstä.
+Él sò bobà, säcónt l’özànsä che ghé dä chèle bànde, äl l’àä fat emboteglià pròpe én chèl an egliò e èl l’àä tignì-ä cón cürä pèr ön’ocäziù speciàl. E chèlä, l’érä pròpe l’ocäziù giöstä.
 
 L’edèä lä mé pläzìdä sé tat che ò desidì dé copiàlä. Àgn dòpo, ò mätìde-ä poà mé dèle bòse dèl an dé nàsetä dèi mé fiöi, Filippo e Linda, cón l’entensiù dé destopàle ön dé, én önä grandä ocäziù.
 
@@ -46,7 +46,7 @@ Dò vetüre, önä spedesiù pesènä dèlä fämìä e önä destenasiù che p�
 
 ## Lé medùze
 
-Chèl dé gliò gh’érä lä bàsä märéä e ’s pögliä cämenà cón càlmä sö lä spiàgiä bagnàdä. L’é stà gliò ch’ò ìst pèr lä prömä òltä lé medùze. Su rästà encantà.
+Chèl dé gliò gh’érä lä bàsä märéä e ’s pögliä cämenà cón càlmä sö lä spiàgiä bagnàdä. L’é stà gliò ch’ò ìste pèr lä prömä òltä lé medùze. Su rästà encantà.
 
 N’àe mài viste e, l’é fàsel che, fìnä ä chèl momént, àe gna mài säì dé präsìs che lé esistìäs. Ghé n’érä tante fés, dé töte lé mezüre: pesène, mezàne e sùrä töt grande. E lé gàä dèi colùr bèi fés, amàbei, quazi dä somäà mìä ìrä: irt aquä dé mar, celèst cél, rözä sbläèt, viölèt. Ä ardàle lé sömäàä ròbe dä decoräsiù lägàde sö lä spiàgiä däl oceàno. E mé, nätöralmènt, ò pänsà che nàk äpé ä tocàle lä fös ’nä ròbä ämétä. Sére dré ä fal quànt lä miè ciögnàdä lä m’à fermà cónd’ön vèrs che ’l m’à fa fa ön sàlto ’ndré. Lé medùze i-érä velenùze. Pecà, ò pänsà. I-érä sé bèle.
 
@@ -66,10 +66,10 @@ E cozétä, dòpo tancc agn, poà lä màmä Ernesta l’àä fenälmènt costat
 
 ## I rèscc dé guèrä dèl sbark én Normändìä
 
-Lä bàsä märéä lä m’à ofrì poà ön’àträ emproezàdä, staòltä pròpe mank romàntekä. L’océano èl dà n’dré én contünio ä lä spiàgiä i rèscc dé önä guèrä che, pèr quàt dälùns ’nd’èl tép, lä sömäàä gh’èsär amó. Sö lä sàblä bagnàdä dèlä spiàgiä i compärìä tancc conzègn dé guèrä, ärgiü     s-ciopé e àtre amó tälequài, rèscc dèi combäteméncc e dèl sbàrk én Normändìä. Lé äotoretà fräncese lé gà ä che fa degnùrä cón chèstä emergènsä selensiùzä, e lé gà dä äfedàs ä repàrcc speciälezé pèr terài-sö. Mé, l’é nätöràl, gàe mìä edèä dé quàt èl fös päregolùs chèl che gàe denàcc dé mé. Cozétä, entàt che spasazàäm, ò troà önä bómbä dä mortàio. L’érä mìä tròp gròsä e gna tròp gréä e ò pänsà bé ch’èl pögliä èsär ön regòrd entäräsànt dé portà ä cä én Italiä. L’ò töt-sö e m’él su portà-dré, päcìfek comià iü che l’à äpénä troàdä önä conchìgliä ön pò pärtecolàr. Sö lä viè pèr na ä cä, lé nòse do guìde, Flavio e Françoise, lé m’à compagnà ä idì él “Camposànto e monomént ä lä memòriä ämäräcàno én Normändìä”. Chèlä destézä gràndä fés dé crus biànke l’é stàdä ön’emmàgene che lä m’à fat rästà stornì. Él pänsér che sótä chèle crus gh’érä sotré i còrp dé ’lgiài mòrcc quànt i gàä lä miè stèsä età lä m’àä straòlt.
+Lä bàsä märéä lä m’à ofrìdä poà ön’àträ emproezàdä, staòltä pròpe mank romàntekä. L’océano èl dà n’dré én contünio ä lä spiàgiä i rèscc dé önä guèrä che, pèr quàt dälùns ’nd’èl tép, lä sömäàä gh’èsär amó. Sö lä sàblä bagnàdä dèlä spiàgiä i compärìä tancc conzègn dé guèrä, ärgiü     s-ciopé e àtre amó tälequài, rèscc dèi combäteméncc e dèl sbàrk én Normändìä. Lé äotoretà fräncese lé gà ä che fa degnùrä cón chèstä emergènsä selensiùzä, e lé gà dä äfedàs ä repàrcc speciälezé pèr terài-sö. Mé, l’é nätöràl, gàe mìä edèä dé quàt èl fös päregolùs chèl che gàe denàcc dé mé. Cozétä, entàt che spasazàäm, ò troàdä önä bómbä dä mortàio. L’érä mìä tròp gròsä e gna tròp gréä e ò pänsà bé ch’èl pögliä èsär ön regòrd entäräsànt dé portà ä cä én Italiä. L’ò töt-sö e m’él su portà-dré, päcìfek comià iü che l’à äpénä troàdä önä conchìgliä ön pò pärtecolàr. Sö lä viè pèr na ä cä, lé nòse do guìde, Flavio e Françoise, lé m’à compagnà ä idì él “Camposànto e monomént ä lä memòriä ämäräcàno én Normändìä”. Chèlä destézä gràndä fés dé crus biànke l’é stàdä ön’emmàgene che lä m’à fat rästà stornì. Él pänsér che sótä chèle crus gh’érä sotré i còrp dé ’lgiài mòrcc quànt i gàä lä miè stèsä età lä m’àä straòlt.
 
 Entàt che scrif chèsti regòrcc, penso amó ä chèle crus, ä chèlä bombä tödä-sö trä säntenèr dé àtre sö lä spiàgiä e pöl mìä fa ä mank dé mätìi äpé ä lé guère che i-é dré ä combätì amó enciö én Rusiä, Ucräinä, Mediorient e domandàm comià èl sìäs posìbel ì mìä emparà gnént däi grancc dezàstri dèl pasà.
 
-Ém su lagà ciapà dä l’emosiù, ma vò defàt äl viàs. Él problémä dèlä bómbä l’é ignì-fó lä sìrä, quànt sum reé ä cä e óm anvià ä descargà lé nòse ròbe dä l’Ami 8 (òt). Él bobà dé Françoise quànt l’à ìst lä bómbä l’é deäntà sbläét. Èl l’à ardàdä, l’à ardà mé e, dä lä sò espresiù, penso ch’èl sé sìäs domandà seriämènt che ràsä dé fämìä lä ghé fös cäpetàdä én cä. Cón tàntä prödènsä l’à ciapàdä lä bombä, èl l’à portàdä dalùns dèlä cä e l’à ezàdä lä “gendarmerie”, che èl l’à portàdä-è. Mé, entàt, scomänsàe ä rändìm ciünt dä ìlä combenàdä däbù gròsä. Che fegürä dé… Dék gnént àtär.
+Ém su lagà ciapà dä l’emosiù, ma vò defàt äl viàs. Él problémä dèlä bómbä l’é ignì-fó lä sìrä, quànt sum reé ä cä e óm anvià ä descargà lé nòse ròbe dä l’Ami 8 (òt). Él bobà dé Françoise quànt l’à ìstä lä bómbä l’é deäntà sbläét. Èl l’à ardàdä, l’à ardà mé e, dä lä sò espresiù, penso ch’èl sé sìäs domandà seriämènt che ràsä dé fämìä lä ghé fös cäpetàdä én cä. Cón tàntä prödènsä l’à ciapàdä lä bombä, èl l’à portàdä dalùns dèlä cä e l’à ezàdä lä “gendarmerie”, che èl l’à portàdä-è. Mé, entàt, scomänsàe ä rändìm ciünt dä ìlä combenàdä däbù gròsä. Che fegürä dé… Dék gnént àtär.
 
 </div>
