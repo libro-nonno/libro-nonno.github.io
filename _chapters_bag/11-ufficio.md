@@ -33,7 +33,7 @@ Marco èl dääntàä mat. Noàtre óm sercà dä dà önä spiegäsiù siäntì
 
 É cozétä: “Sé té öl, té pöl cambià él quadrànt e mätìn iü biànk compàgn dèl nòs”, óm embocà.
 
-Marco l’é na ’ndré däl reloér che, dòpo ì controlà él leròi quàk dé, èl l’à segiörà ch’èl gàä mìä defécc.
+Marco l’é na ’ndré däl reloér che, dòpo ì controlà él leròi quàk dé, l’à segiörà ch’èl gàä mìä defécc.
 
 Dòpo ön pò, noàtre du góm confäsà él trük e lä comesiù l’à sequetà ä dì l’ùrä, töcc ensèmä, präsìs.
 

@@ -25,7 +25,7 @@ L’é ciàr che sé stofàäm e che séräm mìä quét. Parlàäm trä noàtre
 
 Èl pöl dàs ch’èl sìäs stàdä chèstä lä càözä che l’à portàdä lä profesorèsä ä revolgìs ä noàtre stödéncc én mäniérä screänsàdä e dèle òlte lä reàä äderetürä ä sfasà-zö. “Sif dèi sap. Fì sìto! Sif gròs!”. Chèstä önä dèle märäèe che lä droàä za dèle pröme lesiù.
 
-Önä òltä, do òlte fìnä che iü dé noàtre èl l’à reägì. Flaviano l’é leà-sö én pé e, cól tòno dé chèl che ’l gàä mìä plö entensiù dé soportà chèi sprès, èl gà dét én mäniérä derétä: “Sap lä sarà elè!”. Pó ghé stà ön scambio dé bätìde trä lä profesorèsä e Flaviano, curt, ma dür. Negiü dé noàtre äl fladàä.
+Önä òltä, do òlte fìnä che iü dé noàtre l’à reägì. Flaviano l’é leà-sö én pé e, cól tòno dé chèl che ’l gàä mìä plö entensiù dé soportà chèi sprès, èl gà dét én mäniérä derétä: “Sap lä sarà elè!”. Pó ghé stà ön scambio dé bätìde trä lä profesorèsä e Flaviano, curt, ma dür. Negiü dé noàtre äl fladàä.
 
 Lä profesorèsä l’é rästàdä dé prédä e l’é s-ciopàda-zö ä plànzär. L’é nàdä-fó dèlä s-ciölä e lé nàdä vèrs lä segreterìä. L’ocor mìä ciöntà-sö empèrte l’é stàdä ämenestràdä lä setöäsiù söl momént e dä chi.
 
@@ -37,13 +37,13 @@ Lä profesorèsä l’é rästàdä dé prédä e l’é s-ciopàda-zö ä plàn
 
 Ön bèl dé, l’ültemä ùrä prömä dèl entärvàl dèl dösnà, séräm mìä sté tròp quét. Séräm én prömäéra, äpé ä lä fì dèl an dèlä s-ciölä, è séräm töcc stöf e fàäm fädigä ä mäntignì lä consenträsiù.
 
-Él profesùr, dòpo ch’èl màä fat osärvasiù ön bèl pò dé òlte, èl l’à perdìdä lä päsiénsä e, poà sé lä cämpänèlä l’érä za sonàdä, èl l’àä stäbilì dé tignìm én clas dé plö däl l’oràrio normàl. “Ànsi”, èl m’à dét, “Gärì mìä dä möìf finä quànt v’él derö mé” e ’l sé anvià vèrs lä segretrìä pèr consegnà él regìstro dé clas. Óm obledì töcc e negiü dé noàtre èl s’é möì.
+Él profesùr, dòpo ch’èl màä fat osärvasiù ön bèl pò dé òlte, l’à perdìdä lä päsiénsä e, poà sé lä cämpänèlä l’érä za sonàdä, l’àä stäbilì dé tignìm én clas dé plö däl l’oràrio normàl. “Ànsi”, èl m’à dét, “Gärì mìä dä möìf finä quànt v’él derö mé” e ’l sé anvià vèrs lä segretrìä pèr consegnà él regìstro dé clas. Óm obledì töcc e negiü dé noàtre èl s’é möì.
 
 Päsé ärgiü mänücc, él profesùr èl dàä mìä sègn, egliùrä él capoclàs l’é na én segretériä ä idì chèl ch’èl cäpetàä. “’lgiai, lä segreterìä l’é saràdä-fó e ghé negiü”, èl gà dét él nòs compàgn”.
 
 Có góme dä fa? Én pòk säcóncc sum sté töcc entìs dé na ä cä ä doznà, tornà endré dé casàdä ä s-ciölä comià sé fodèsäm mài nä lä. Prömä dä tacà lä lesiù dèl dòpo mesdé, ognü l’érä säntà-zö äl sò pòst. Mài sté tat temporì.
 
-Quànt l’é ignì-tré én clas él profesùr che ’l gàä dä tignì lä lesiù, èl l’à mìä fat én tép ä reà ä lä càtedrä che óm comincià ä revolgìk i nòs spiàns: profesùr, noàtre sum che dä städomà e góm amó dä dösnà.
+Quànt l’é ignì-tré én clas él profesùr che ’l gàä dä tignì lä lesiù, l’à mìä fat én tép ä reà ä lä càtedrä che óm comincià ä revolgìk i nòs spiàns: profesùr, noàtre sum che dä städomà e góm amó dä dösnà.
 
 Söl momént él profesur l’érä defedét. Èl pänsàä che schersàäm. Però pó èl s’é pärsoàs che déziäm lä äretà.
 
