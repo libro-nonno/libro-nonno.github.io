@@ -6,7 +6,7 @@ order: 5
 
 <div lang="lmo" markdown="1">
 
-Quànt che gàe plö o mank trèdäs agn, ensämä ä dèi mé compàgn, óm pänsà dé fäbrecà önä bàitä picinìnä, o compèrte lä ciamàäm noàtre, lä “cäzìnä”, dré äl Càfär. Ezägero mìä ’nd’èl definìlä ön’oràcol dé fäntäzìä, enzègn, bräürä, näsì dèlä òä dé reläsiù e dé rìs-cio che äpènä dèi ’lgiài dé chèlä età i pöl ik. Séräm ön pò dé ’lgiai dèlä stèsä età e fàäm töcc lä s-ciölä mediä. Mé, Fernando, Giancarlo, Gianluigi, Gianstefano, Oliviero, Osvaldo, Renzo e Silvano. Ém regòrdo mìä compèrte l’é näsìdä l’edèä e empèrte l’é stà fegörà él progét, ma noàtre späregolé és sum mätì ensèmä én frèsä; töcc éziäm mìä l’ùrä dé scomänsà ä fa lä cäzìnä. Óm tacà ä fa pasà i sìt, ä fa contròi, ä parlà cói padrù dèi tärì. Ä lä fì, él pòst l’é stà desärnì: önä pläsètä sö lä spóndä dälè dèl Càfär, mìä tròp dälùns dèlä rìä, ma che lä egnìä mìä tócadä dé l’àcquä poà én càzo dèle sòlete plìne én sèrte stägiù.
+Quànt che gàe plö o mank trèdäs agn, ensèmä ä dèi mé compàgn, óm pänsà dé fäbrecà önä bàitä picinìnä, o compèrte lä ciamàäm noàtre, lä “cäzìnä”, dré äl Càfär. Ezägero mìä ’nd’èl definìlä ön’oràcol dé fäntäzìä, enzègn, bräürä, näsì dèlä òä dé reläsiù e dé rìs-cio che äpènä dèi ’lgiài dé chèlä età i pöl ìk. Séräm ön pò dé ’lgiai dèlä stèsä età e fàäm töcc lä s-ciölä mediä. Mé, Fernando, Giancarlo, Gianluigi, Gianstefano, Oliviero, Osvaldo, Renzo e Silvano. Ém regòrdo mìä compèrte l’é näsìdä l’edèä e empèrte l’é stà fegörà él progét, ma noàtre späregolé és sum mätì ensèmä én frèsä; töcc éziäm mìä l’ùrä dé scomänsà ä fa lä cäzìnä. Óm tacà ä fa pasà i sìt, ä fa contròi, ä parlà cói padrù dèi tärì. Ä lä fì, él pòst l’é stà desärnì: önä pläsètä sö lä spóndä dälè dèl Càfär, mìä tròp dälùns dèlä rìä, ma che lä egnìä mìä tócadä dé l’àcquä poà én càzo dèle sòlete plìne én sèrte stägiù.
 
 L’érä giöst poà sé ghérä dä träärsà él Càfär e tochè l’érä mìä lädì réak. Ma chèst l’àäm consedrà ön mèret pärché èl pögliä reàk dömè quàk pascädùr e ’l fàä cresì él nòs spìret dé na cùträ él rìs-cio. Óm tacà ä stäbilì i còmpiti dé ognü e dé töcc dé ma én ma che i vegnìä mätì-zö schis e dezègn, lìste dèi mäteriài che i-ocorìä. Giancarlo, dé segiür, l’à dàt él plö gròs contribùto pèr lä progetäsiù, vist che él sò bobà èl gàä önä emprézä dé morädür e tochè èl pögliä ìk consèi e èl pögliä ak troà dèl mäteriàl ’nd’èi sò cäntér.
 
@@ -34,11 +34,11 @@ Reé ä lä cäzìnä, i cäräbeniér i m’à domandà dä pödì na-tré ä c
 
 ## Pàsquätä ä lä cäzìnä
 
-Tö ön vistì nöf o ärgótä dä mätì-sö l’érä ön fat che cäpetàä iöstä äpé ä lé grande fèste, ä Pàsquä e ä Nadàl. Chèl an egliò, lä mé màmä lä m’àä crompà ön vistì nöf. M’él sére mätì-sö él dé dé Pàsquä e mé stemàe töt. M’él su mätì-sö poà él dé Pàsquätä. Ist che l’érä önä bèlä zornàdä, noàtre séräm mätì d’entìs dä fa önä märèndä ä lä cazìnä.
+Tö ön vistì nöf o ärgótä dä mätì-sö l’érä ön fat che cäpetàä iöstä äpé ä lé grande fèste, ä Pàsquä e ä Nadàl. Chèl an egliò, lä mé màmä lä m’àä crompà ön vistì nöf. M’èl sére mätì-sö él dé dé Pàsquä e mé stemàe töt. M’èl su mätì-sö poà él dé Pàsquätä. Ist che l’érä önä bèlä zornàdä, noàtre séräm mätì d’entìs dä fa önä märèndä ä lä cazìnä.
 
 Réä-zö denàcc äl Càfär, óm tacà ä saltà söi balòcc pèr träärsàl. Quànt l’é stàdä lä mé òltä, pròpe ä l’ültem sältärél, su biöscà e su dàt-zö ’nd’él put éndo l’àquä l’érä plö àltä e su ignì-fó cól vistì töt ensöpà. Óm empesà él fök sótä él cämì, ém su caà-fó i vistì e i-ò mätì äpé äl fök pèr fai sögà én frèsä.
 
-Ghé ölì ön bèl pò dé tép e, reàdä l’ùrä dé na ä cä, m’él su mätì-sö, poà sé l’érä mìä söt dèl töt. Lä gambä dèle bràghe e lé mänèghe dèlä zächètä lé s’érä scortàde dé önä spànä). Töcc i mé compagn éi à sgregnà mìä pòk. Mé, envése, sére mók e demorälezà, räsegnà ä ciapà önä bèlä rämänzìnä dèi mé genetùr e sàe za che, pèr ön àtär vistì nöf, ärés signì spetà l’an dòpo.
+Ghé ölì ön bèl pò dé tép e, reàdä l’ùrä dé na ä cä, m’èl su mätì-sö, poà sé l’érä mìä söt dèl töt. Lä gambä dèle bràghe e lé mänèghe dèlä zächètä lé s’érä scortàde dé önä spànä). Töcc i mé compagn éi à sgregnà mìä pòk. Mé, envése, sére mók e demorälezà, räsegnà ä ciapà önä bèlä rämänzìnä dèi mé genetùr e sàe za che, pèr ön àtär vistì nöf, ärés signì spetà l’an dòpo.
 
 ![Foto d’epoca: il gruppo di ragazzi davanti alla casina](/assets/img/07.png)
 

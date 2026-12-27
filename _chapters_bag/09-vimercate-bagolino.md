@@ -53,7 +53,7 @@ Lé nòse vetüre i-érä sotràde sótä du métär o plö dé nif e meàä sb�
 
 ![Un’auto sepolta dalla neve al Gaver](/assets/img/18.png)
 
-Ä lä fì, i m’à dét che ’s pögliä pärtì. Dòpo che séräm sbrasà-zö e sälödé, és sum congedé däi mäèstri dé schi e däl pärsonàl dèl vilàgio, che i-érä sté creänsé fés cón noàtre, cón l’empègn dä räidìs, ma…dömè ä lä fì dèl envèrän, dòpo él desglasà.
+Ä lä fì, i m’à dét che ’s pögliä pärtì. Dòpo che séräm sbrasé-zö e sälödé, és sum congedé däi mäèstri dé schi e däl pärsonàl dèl vilàgio, che i-érä sté creänsé fés cón noàtre, cón l’empègn dä räidìs, ma…dömè ä lä fì dèl envèrän, dòpo él desglasà.
 
 Cón tàntä prödènsä óm tacà él viàs vèrs cä. Reé äl pröm tranzét, scaà trä mür dé nif alcc comià ché, ä Colombo lä ghé sé sganciàdä lä cädìnä dä nif dälä rödä. Oh Signùr! Ma gh’érä mìä tép pèr lamantàs. Mé e Claudio óm sestemàdä lä cädìnä e és sum mätì amó én viàs.
 
@@ -83,7 +83,7 @@ Cón gròs empàs, él trio l’à ciapà él sò pòst e èl s’é säntà-zö
 
 Laoràe dä sìrcä du agn ä Vimercate. ’Nd’èi pröm sés mis àe ciapàdä ä fét önä càmärä én önä pensiù äpé ä lä stasiù dèi tram pèr Melà. Plö tàrde, ä càözä dèl träsferemènt dèl mé repàrto ä Vemodrù, ò desidì dé na-è dèlä pensiù e ò preferì na ä stà ä Brèsä poà sé chèst äl vögliä dì ìk dä fa él viàs én tréno ògne dé. Dòpo ön an, chèl viàs èl scomänsàä ä pezàm. Trìe ùre dé tréno ä quànt töt äl felàä lìsio; dòpo, però, meàä fa i ciüncc poà cói siòperi e cón bezögn dé fa dèle ùre dé laorà én plö én ocäziù dé scädènse dä respetà. Önä setöäsiù che ’s pögliä mìä sostegnì. Cozétä, lä mé morùzä, ädés lä miè fómlä, e lä miè ciögnàdä, i-érä reàde ä troà önä camerä ä fét, sémpär ä Vimercate. Mé sére contèt fés, ma quànt su na ä stàk, ò troà che lä camerä l’érä dä spärtì cón ön’àträ pärsùnä.
 
-L’é mìä stàdä pròpe ’nä bèlä empröezàdä. Mé àe za pagàdä lä capàrä, cozétä ém su adatà, entàt che sercàe dä troà ärgót dé mèi. Lä stànsä l’érä dä spärtì cón ön napoletàno, reà dä pòk ch’èl fàä él postì. Önä pärsùnä ciacolétä, grasiùzä, ma ò cäpì én frèsä che l’érä mèi tignì ön pò lé destànse. ’Nd’élä stànsä spärtìäm poà ’l vestàrio. Ön dé, öglie na ä cä dèlä miè moruzä e öglie präzäntàm én ùrdän; ò sercàdä lä cämizä dä stemäröl, chèlä dèle ocäziù speciài. Gnént, lä cämìzä l’érä spärìdä. L’érä ciàr che ’l l’àä tödä-sö él mé compàgn dé stànsä. Ò notà ’nd’èl vestàrio ön magliù colùr bordò cón dèi dezègn biànk, sestemà polìto, plegà, nöf, cól cärtilì dé ’ndo l’érä stà crompà amó tacà. Sénsä fam tròpe domànde, sénsä endesisiù, m’èl su mätì-sö. Èl mé rästàä dömè dä corì dä Piera è fak lä bèlä empröezàdä. Pò ä mé, che gàe mìä pròpe giöst ä istìm, che magliù èl mé sömäàä däbù “kitsch”, dä cafù, stras.
+L’é mìä stàdä pròpe ’nä bèlä empröezàdä. Mé àe za pagàdä lä capàrä, cozétä ém su adatà, entàt che sercàe dä troà ärgót dé mèi. Lä stànsä l’érä dä spärtì cón ön napoletàno, reà dä pòk ch’èl fàä él postì. Önä pärsùnä ciacolétä, grasiùzä, ma ò cäpì én frèsä che l’érä mèi tignì ön pò lé destànse. ’Nd’élä stànsä spärtìäm poà ’l vestàrio. Ön dé, öglie na ä cä dèlä miè moruzä e öglie präzäntàm én ùrdän; ò sercàdä lä cämizä dä stemäröl, chèlä dèle ocäziù speciài. Gnént, lä cämìzä l’érä spärìdä. L’érä ciàr che ’l l’àä tödä-sö él mé compàgn dé stànsä. Ò notà ’nd’èl vestàrio ön magliù colùr bordò cón dèi dezègn biànk, sestemà polìto, plegà, nöf, cól cärtilì dé ’ndo l’érä stà crompà amó tacà. Sénsä fam tròpe domànde, sénsä endesisiù, m’èl su mätì-sö. Èl mé rästàä dömè dä corì dä Piera e fak lä bèlä empröezàdä. Pò ä mé, che gàe mìä pròpe giöst ä istìm, che magliù èl mé sömäàä däbù “kitsch”, dä cafù, stras.
 Reà ä cä dé Piera, su ’gnì-zö dälä miè Dyane cón l’ àriä segiürä dé iü che ’l sà dé stà bé! Piera lä m’à resiì cón lä sòletä bèlä cérä, ma plö ék nae äpé e plö lä bèlä cérä lä sé smorsàä pèr lagà él pòst ä ön’espresiù dé defedénsä, sériä, quàzi dé bölàdä. L’à tacà ä fam domande ä ràfecä: ”éndo l’ét crompà? Quànt l’ét crompà? Quàt l’ét pagà? e vìä sé… Su segiür che lä domandä che lä gàä plö emportànsä, poà sé èl l’àä mìä détä, l’érä stàdä: “Empèrte èt fat ä olsà ä crompàl sénsä él mé pärmès?” Dòpo dé che, lä m’à dat ön ùrdän che pärmätìä mìä dä räspondìk: “Portèl endré defàt!”. Ò sircà dé spiegàk che l’érä stàdä ön’ocäziù, che él magliù l’érä mìä pó sé mal; ò sercà dä enventà  dèle scüze, ma lä ögliä mìä säntì räzù. Dòpo mänücc dé bàle emproezàde e dé bätìde trä mé e Piera che i finìä plö, gò spiegà comià i-érä nàde däbù lé ròbe e èl s’é sestemà töt. Quàt äl napoletàno, quànt gò dét che, ìst che troàe mìä lä miè cämizä, ém sére mätì-sö él sò magliù, äl m’à räspondì deärtì: “ Va-bbuono guaglió!”.
 
 ## Ma che bèlä zornàdä!...
@@ -104,7 +104,7 @@ Mé cognés bé lä viè e ’m su tignì pärècc äl sorpàs söl drét vèrs 
 
 Ò mìä fat én tép ä mätim dé fiànc äl càmion ch’èl mé empedìä dä idì denàcc e èco compärì önä pätügliä dèlä polesìä. Orämài l’érä tròp tàrde pèr pentìs. Ò finì dèl töt él sorpàs e ’m su preparà ä fermàm söl làto dèlä viè comià èl mé envedàä ä fa él polesiòt cón lä pälètä rósä én ma.
 
-Ém su fermà e sàe bé che l’àe combenàdä gròsä: l’érä proebì sorpasà, àe söperàdä lä rigä biànkä, fórse nàe poà tròp svèlt. L’älegrìä pèr lä bèlä mangiàdä e pèr lä bèlä zornàdä l’é svänìdä én ön àmen e ò pänsà ä lé consäguänse.
+Ém su fermà e sàe bé che l’àe combenàdä gròsä: l’érä proebì sorpasà, àe söperàdä lä rigä biànkä, fórse nàe poà tròp svèlt. L’älegrìä pèr lä bèlä mangiàdä e pèr lä bèlä zornàdä l’é svänìdä én ön àmen e ò pänsà ä lé consäguènse.
 
 “Löbärsì e pätènte!”. I-é stàde lé paròle dèl polesiòt. Entàt che spetàe él contròl dèle càrte, ò sercà dé giöstefecàm: òt chelòmetri dé viè, vint mänücc dedré äl càmion, tantä viè amó dä fa.
 
@@ -115,7 +115,7 @@ Credo dä ìlä fölmenàdä cón ön’öciàdä. Pó ò ardà él polesiòt, e
 
 Ghé sté dèi momèncc dé grant späént. Él polesiòt èl s’é revolgì amó ä mé e èl m’à dét: “Sal che lä sò pätènte l’é scädìdä?”.
 
-“Oh Signùr, èl ghé mancàä poà chèstä! È ädés có fóe?”, ò pänsà. Lä setöäsiù l’érä pròpe brötä.
+“Oh Signùr, èl ghé mancàä poà chèstä! E ädés có fóe?”, ò pänsà. Lä setöäsiù l’érä pròpe brötä.
 Dòpo ì spetà mänücc che i finìä plö, él polesiòt èl m’à fa idì él verbàl e ’l m’à domandà dä firmàl, sé sére d’entìs.
 
 L’é stàdä äsé ön’öciàdä ä lä svèltä: i mé contestàä dömè dä guedà cón lä patènte scädìdä. Lä m’érä nàdä bé!

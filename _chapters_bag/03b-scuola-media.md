@@ -19,7 +19,7 @@ Amó enciö, dòpo plö dé més sècol, rìo mìä ä spiegàm compèrte lä’
 
 Önä siùrä däl fòrte äcènto tarù, l’érä mìä bàsä, ma cón ön bèl pò dé chili én plö, és fa pèr dì, e töcc és domandàäm có lä c’entràä cón lä sò mäteriä, genàstecä. Pòk o gnént.
 
-Ä demostrasiù dé chèst, l’à olì ciärì defàt che lä m’äres mìä fat fa gnént defò dälä clas, ’ndèlä sò ùrä, almànk fì ä lä fì dèlä prömäérä; én pòke paròle, gnént córse, gnént moemènt, gnént pärtìde ä balù. Äl post dé chèste ròbe che lä m’ärés ensegnà edocasiù cìvicä, edocasiù stradàl. Pasàäm lä plö pàrt dèl tép ä dezegnà e ä colorà cärtèi strädài.
+Ä demostrasiù dé chèst, l’à olì ciärì defàt che lä m’ärés mìä fat fa gnént defò dälä clas, ’ndèlä sò ùrä, almànk fì ä lä fì dèlä prömäérä; én pòke paròle, gnént córse, gnént moemènt, gnént pärtìde ä balù. Äl post dé chèste ròbe che lä m’ärés ensegnà edocasiù cìvicä, edocasiù stradàl. Pasàäm lä plö pàrt dèl tép ä dezegnà e ä colorà cärtèi strädài.
 
 L’é ciàr che sé stofàäm e che séräm mìä quét. Parlàäm trä noàtre stödéncc cón lä gus àltä, ’ndèl nòs deälèt e lä profesorèsä lä cäpìä mìä gnént.
 
@@ -35,7 +35,7 @@ Lä profesorèsä l’é rästàdä dé prédä e l’é s-ciopàda-zö ä plàn
 
 Äle médie, él profesùr Tonoli l’érä él nòs profesùr dé äretmétecä. Ön pencänù màgär, màgär. L’érä brào ä ensegnà lä sò mäteriä. Äl gàä comprensiù vèrs dé noàtre e noàtre ék stàäm sempàtek ä èl. Però èl sàä èsär sevéro e l’érä bù dé fàs respetà.
 
-Ön bèl dé, l’ültemä ùrä prömä dèl entärvàl dèl dösnà, séräm mìä sté tròp quét. Séräm én prömäéra, äpé ä lä fì dèl an dèlä s-ciölä, è séräm töcc stöf e fàäm fädigä ä mäntignì lä consenträsiù.
+Ön bèl dé, l’ültemä ùrä prömä dèl entärvàl dèl dösnà, séräm mìä sté tròp quét. Séräm én prömäéra, äpé ä lä fì dèl an dèlä s-ciölä, e séräm töcc stöf e fàäm fädigä ä mäntignì lä consenträsiù.
 
 Él profesùr, dòpo ch’èl màä fat osärvasiù ön bèl pò dé òlte, l’à perdìdä lä päsiénsä e, poà sé lä cämpänèlä l’érä za sonàdä, l’àä stäbilì dé tignìm én clas dé plö däl l’oràrio normàl. “Ànsi”, èl m’à dét, “Gärì mìä dä möìf finä quànt v’él derö mé” e ’l sé anvià vèrs lä segretrìä pèr consegnà él regìstro dé clas. Óm obledì töcc e negiü dé noàtre èl s’é möì.
 
@@ -45,12 +45,12 @@ Có góme dä fa? Én pòk säcóncc sum sté töcc entìs dé na ä cä ä dozn
 
 Quànt l’é ignì-tré én clas él profesùr che ’l gàä dä tignì lä lesiù, l’à mìä fat én tép ä reà ä lä càtedrä che óm comincià ä revolgìk i nòs spiàns: profesùr, noàtre sum che dä städomà e góm amó dä dösnà.
 
-Söl momént él profesur l’érä defedét. Èl pänsàä che schersàäm. Però pó èl s’é pärsoàs che déziäm lä äretà.
+Söl momént él profesur l’érä defedét. Èl pänsàä che schersàäm. Però pó èl s’é pärsöàs che déziäm lä äretà.
 
 Él profesùr èl gà domandà ä lä segreterìä e äl prèsede e i gà dà ’l pärmès dé na ä cä ä dösnà. Noàtre però séräm za pli. Él profesùr èl m’à räcomandà dé na äbelàze, cón càlmä e dà fa tantä ätensiù che i cäpetàäs mìä encedéncc.
 
 I m’à dat ön pärmés speciàl e i m’à despensà dä presäntàs ä lé lesiù däl dòpo mesdé. Gàäm ì él dòpo mesdé töt entrék libär. Sum né äl cap dé balù dèl orätòrio e óm zögàdä önä dèle plö bèle pärtìde trä dé noàtre.
 
-L’é mallädì desmontägàs lä cérä dèl profesùr dé äretmétecä quànt, entàt che séräm né ä fa lä spasazàdä dèlä fì dèl an dé s-ciölä, óm ciöntà-sö i resvòlt dé chèl che àäm combenà. Él profesùr én ön pröm momént èl l’à mìä ciapàdä bé fés, pó però, poà èl l’à sgregnà deertì. È noàtre? És sum säntì plö legér, dòpo ì tö-è ön bèl pis dèlä cosiénsä.
+L’é mallädì desmontägàs lä cérä dèl profesùr dé äretmétecä quànt, entàt che séräm né ä fa lä spasazàdä dèlä fì dèl an dé s-ciölä, óm ciöntà-sö i resvòlt dé chèl che àäm combenà. Él profesùr én ön pröm momént èl l’à mìä ciapàdä bé fés, pó però, poà èl l’à sgregnà deertì. E noàtre? És sum säntì plö legér, dòpo ì tö-è ön bèl pis dèlä cosiénsä.
 
 </div>

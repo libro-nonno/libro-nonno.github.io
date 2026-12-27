@@ -31,7 +31,7 @@ Lä càözä? Mé e Ezio s’éräm mätì d’entìs pèr cambià l’ùrä sö
 
 Marco èl dääntàä mat. Noàtre óm sercà dä dà önä spiegäsiù siäntìfecä äl fat: él nòs quadrànt biànk èl riflätìä dé plö él spländùr dèl sul, envése él sò, colùr òr e tochè plö s-ciür, l’äsorbìä plö calùr e ’l sfalsàä lä dälatäsiù tèrmekä dèle sfére.
 
-É cozétä: “Sé té öl, té pöl cambià él quadrànt e mätìn iü biànk compàgn dèl nòs”, óm embocà.
+E cozétä: “Sé té öl, té pöl cambià él quadrànt e mätìn iü biànk compàgn dèl nòs”, óm embocà.
 
 Marco l’é na ’ndré däl reloér che, dòpo ì controlà él leròi quàk dé, l’à segiörà ch’èl gàä mìä defécc.
 
@@ -85,11 +85,11 @@ Söl cap du èl zögä él càpo, che dä töcc ä l’é antà.<br>
 Èl bàt iü, èl räspónd l’àtär, èl tìrä chèst, èl tirä chèl<br>
 e d’ön bòt äl rìä ’l bèl.<br>
 Èl tirä Enrico dä drét ä mànk e èl centrä ’l càpo äl fiànk.<br>
-Dòpo ì ciapà lä bòtä, èl ghe è dä rocolà:<br>
+Dòpo ì ciapà lä bòtä, èl ghé è dä rocolà:<br>
 Ma có fì! Ém tirì ädòs? Ä l’é mìä ortodòs!<br>
 E ’l fa idì lä só rächètä cón d’ön sègn dé vendètä<br>
 Èl stà féräm él sò compàr ch’èl vörés spärì ’nd’èl mar<br>
-Feräm è sték comià Penöcc, èco, pumm! Centrà ’nd’èl öcc!<br>
+Feräm e sték comià Penöcc, èco, pumm! Centrà ’nd’èl öcc!<br>
 Dòpo ön pò äl và poà ’n tèrä, pròpe comià ’l càpetä én guèrä.<br>
 I äversàri i sé pàrlä ön pò trä i dècc, és cäpés che i-é contécc.<br>
 E sé sa ch’èl ch’èi gà ’n mènt: pasóm él tùrno fenälmènt!<br>
