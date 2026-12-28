@@ -14,7 +14,7 @@ L’érä giöst poà sé ghérä dä träärsà él Càfär e tochè l’érä 
 
 ## Lä reälezasiù
 
-Óm laorà cón tàntä òä tötä ön’està pèr realezà él nòs progèt. Ön pò ä lä òltä lä cäzìnä lä ciapàä fùrmä: ön löcàl dé sèdäs métär quàdär plö o mank, fat-sö cón traf e as dé lègn, cón pòrte, balcù, él päemént dé ceménto e ön cämì pèr fa i móndoi ’nd’èi dé frècc dèl sanmärtì. Lä mobéliä l’érä fàdä dä ön scafàl tacà äl mür, ön tàol e quàk scagnä. Pèr dorvà lä cäzìnä l’érä mìä necesàrio che noàtre ék fodèsäm töcc. Ognü dé noàtre èl pögliä nak poà cón àtre compàgn. Pèr dà él sègn che séräm gliò, ä lä cäzìnä, e fa sé che àtre compàgn èi vegnìäs-zö, alsàäm-sö önä bändérä biànkä che és pögliä idì bé dä pòst dèl päìs che dömè noàtre cognisiäm.
+Óm laorà cón tàntä òä tötä ön’està pèr realezà él nòs progèt. Ön pò ä lä òltä lä cäzìnä lä ciapàä fùrmä: ön löcàl dé sèdäs métär quàdär plö o mank, fat-sö cón traf e as dé lègn, cón pòrte, balcù, él päemént dé ceménto e ön cämì pèr fa i móndoi ’nd’èi dé frècc dèl sanmärtì. Lä mobéliä l’érä fàdä dä ön scafàl tacà äl mür, ön tàol e quàk scagnä. Pèr dorvà lä cäzìnä l’érä mìä necesàrio che noàtre ék fodèsäm töcc. Ognü dé noàtre èl pögliä nak poà cón àtre compàgn. Pèr dà él sègn che séräm egliò, ä lä cäzìnä, e fa sé che àtre compàgn èi vegnìäs-zö, alsàäm-sö önä bändérä biànkä che és pögliä idì bé dä pòst dèl päìs che dömè noàtre cognisiäm.
 
 Él pòst l’érä dääntà ön put éndo troàs che èl pläzìä ä tancc, ma poà ciapà dé mìrä dèle ciàcole e lèngue-lùnghe dèlä zét. Én tacc i sé domandàä có fàäm zögliò, che segréti èl scondìäs chèl refùgio. Poà ’l preòst l’à détä lä sò én önä dèle sò prédöche, e l’àä petöràdä lä cäzìnä comià ön pòst dé pecà e, chèi che’g nàä-zö, comià dèi pecädùr, sénsä ì mài parlà cón ärgiü dé noàtre.
 
@@ -28,9 +28,9 @@ Dòpo ì pröà ä träsferì deärse òlte i mäteriài e costatà che lä còr
 
 ## L’espesiù dèi cäräbeniér
 
-Che gh’érä lä cäzìnä i lé sàä orämài töcc e töcc i gàä ön’edèä: chèi che i lä éziä dé bu öcc, chèi ch’érä cúträ, äl punt che poà él märesiàl dèi cäräbeniér èl à ölì cäpì ärgótä e ’l à desidì dä fam ìzetä. Én quàtär o sik dé noàtre és troàäm ä lä cäzìnä quànt óm vìst compärì dälè dèlä riä él märesiàl e du cäräbeniér. Éi m’à dét che i-érä gliò pèr fa ön contròl. Éi m’à ordänà dé mìä möìs, ma éi sàä mìä compèrte fa ä träärsà él Càfär e reà ä lä cäzìnä. Noàtre góm fat cäpì che séräm pärècc ä dak önä ma: iü dé noàtre èl à tacà ä saltà söi plòk e l’é na dä èi, pó èl gà fat idì lä viè pèr tornà ’ndré, cói cäräbeniér dedré dé èl.
+Che gh’érä lä cäzìnä i lé sàä orämài töcc e töcc i gàä ön’edèä: chèi che i lä éziä dé bu öcc, chèi ch’érä cùträ, äl punt che poà él märesiàl dèi cäräbeniér l’à ölì cäpì ärgótä e l’à desidì dä fam ìzetä. Én quàtär o sik dé noàtre és troàäm ä lä cäzìnä quànt óm vìst compärì dälè dèlä riä él märesiàl e du cäräbeniér. I m’à dét che i-érä gliò pèr fa ön contròl. I m’à ordänà dé mìä möìs, ma èi i sàä mìä compèrte fa ä träärsà él Càfär e reà ä lä cäzìnä. Noàtre góm fat cäpì che séräm pärècc ä dak önä ma: iü dé noàtre l’à tacà ä saltà söi plòk e l’é na dä èi, pó èl gà fat idì lä viè pèr tornà ’ndré, cói cäräbeniér dedré dé èl.
 
-Reé ä lä cäzìnä, i cäräbeniér i m’à domandà dä pödì na-tré ä controlà chèl che gh’érä detré. Pó éi m’à fa önä entärögäsiù: nóm, cognóm, fiöi dé chi, chèi che fàä part dèlä compägnìä, sé tignìäm fösìi o s-ciòp ecc. Ä lä fì, él märesiàl èl m’à facc i compleméncc; èl m’à räcomandà dé fa i bràe e pó èl m’à domandà dé èsär compagnà sö lä riä dälè. Lä notìsiä dèl contròl l’à tacà ä gerà én päìs e, empèrte ’l cäpeta spès, lé sérä  fàde dò defärénti corènti: lä zét lä s’érä spärtìdä én dò parcc: chèi che pänsàä che l’espesiù l’érä stàdä fàdä pärché, empèrte i-àä sémpär pänsà, gh’érä sótä ärgót dé sospét e chèi che envése i remarcàä che l’érä mìä stà troà gnént dé proebì o fó dé pòst e che, empèrte poà èi i-àä sémpär pänsà, séräm dömè dèi bràe ’lgiài, enzegnécc, cón ön spìret dé reläsiù e ris-cio gaàrt.
+Reé ä lä cäzìnä, i cäräbeniér i m’à domandà dä pödì na-tré ä controlà chèl che gh’érä detré. Pó i m’à fàdä önä entärögäsiù: nóm, cognóm, fiöi dé chi, chèi che fàä part dèlä compägnìä, sé tignìäm fösìi o s-ciòp ecc. Ä lä fì, él märesiàl èl m’à facc i compleméncc; èl m’à räcomandà dé fa i bràe e pó èl m’à domandà dé èsär compagnà sö lä riä dälè. Lä notìsiä dèl contròl l’à tacà ä gerà én päìs e, empèrte ’l cäpeta spès, lé sérä  fàde dò defärénti corènti: lä zét lä s’érä spärtìdä én dò parcc: chèi che pänsàä che l’espesiù l’érä stàdä fàdä pärché, empèrte i-àä sémpär pänsà, gh’érä sótä ärgót dé sospét e chèi che envése i remarcàä che l’érä mìä stà troà gnént dé proebì o fó dé pòst e che, empèrte poà èi i-àä sémpär pänsà, séräm dömè dèi bràe ’lgiài, enzegnécc, cón ön spìret dé reläsiù e ris-cio gaàrt.
 
 ## Pàsquätä ä lä cäzìnä
 
@@ -38,7 +38,7 @@ Tö ön vistì nöf o ärgótä dä mätì-sö l’érä ön fat che cäpetàä 
 
 Réä-zö denàcc äl Càfär, óm tacà ä saltà söi balòcc pèr träärsàl. Quànt l’é stàdä lä mé òltä, pròpe ä l’ültem sältärél, su biöscà e su dàt-zö ’nd’él put éndo l’àquä l’érä plö àltä e su ignì-fó cól vistì töt ensöpà. Óm empesà él fök sótä él cämì, ém su caà-fó i vistì e i-ò mätì äpé äl fök pèr fai sögà én frèsä.
 
-Ghé ölì ön bèl pò dé tép e, reàdä l’ùrä dé na ä cä, m’èl su mätì-sö, poà sé l’érä mìä söt dèl töt. Lä gambä dèle bràghe e lé mänèghe dèlä zächètä lé s’érä scortàde dé önä spànä). Töcc i mé compagn éi à sgregnà mìä pòk. Mé, envése, sére mók e demorälezà, räsegnà ä ciapà önä bèlä rämänzìnä dèi mé genetùr e sàe za che, pèr ön àtär vistì nöf, ärés signì spetà l’an dòpo.
+Ghé ölì ön bèl pò dé tép e, reàdä l’ùrä dé na ä cä, m’èl su mätì-sö, poà sé l’érä mìä söt dèl töt. Lä gambä dèle bràghe e lé mänèghe dèlä zächètä lé s’érä scortàde dé önä spànä). Töcc i mé compagn i-à sgregnà mìä pòk. Mé, envése, sére mók e demorälezà, räsegnà ä ciapà önä bèlä rämänzìnä dèi mé genetùr e sàe za che, pèr ön àtär vistì nöf, ärés signì spetà l’an dòpo.
 
 ![Foto d’epoca: il gruppo di ragazzi davanti alla casina](/assets/img/07.png)
 
@@ -60,7 +60,7 @@ Stó cäpìtol äl vé ä fa part dé chèst löbär dömè pèr önä grasiùz�
 
 End’èlä ocäziù, pöglie mìä fermàm ä sälödà él mé camaràdä e compàgn dé s-ciölä Giorgio che, ’nd’èi mis d’està, èl sé träsferés ’nd’èlä bèlä tézä che èl l’à mätì ä pòst pròpe bé e che lä sé troä sö lä viè. Sum sté töcc du contécc dä re-idìs, ìst che lé ocäziù dé encontràs i-é dääntàde pòche fés. ’Nd’èl parlà dèl plö e dèl mank, sum finì söl descórs dèlä cäzìnä e, én pärtecolàr, dèle gus che geràä én päìs sö “chèi dèlä cäzìnä”.
 
-Giorgio ’l à mài fa part dèlä combrìcolä, ma èl m’à dét che èl sé regordàä bé fés dé chèl tép e che lä questiù, én päìs, l’érä sö lä bócä dé töcc. Én plö èl sé regordàä ä lä perfesiú comià lä zét lä parlàä dé “chèi dèlä cäzìnä” che i-àä äderetürä fat reà dèi öciài pärtecolàr che i pärmätìä dé idì sótä i vistì dèle pärsùne. L’érä mìä ìrä. E, che mé ’m regòrde, chèi öciài speciài i-é mìä mài sté crompé.
+Giorgio l’à mài fat part dèlä combrìcolä, ma èl m’à dét che èl sé regordàä bé fés dé chèl tép e che lä questiù, én päìs, l’érä sö lä bócä dé töcc. Én plö èl sé regordàä ä lä perfesiú comià lä zét lä parlàä dé “chèi dèlä cäzìnä” che i-àä äderetürä fat reà dèi öciài pärtecolàr che i pärmätìä dé idì sótä i vistì dèle pärsùne. L’érä mìä ìrä. E, che mé ’m regòrde, chèi öciài speciài i-é mìä mài sté crompé.
 
 ![Una maschera da sub](/assets/img/09.png)
 

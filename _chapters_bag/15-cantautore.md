@@ -10,7 +10,7 @@ Chèi che l’ärés mài dét? Poà ä 65 (sesantäsik) agn és pöl dääntà 
 
 Linda e Paul i s’érä spozé dä pòk, én mas 2014 (dumeläquatòrdäs), ä Richmond, én Engheltèrä, cón rìto civìl e önä fonsiù resärvàdä äi pärèncc plö stricc. Lä fonsiù che gàä plö emportànsä, slargàdä äi tancc compàgn e äi pärèncc, lä sé särés tignìdä dòpo, én Italiä, ’nd’èlä césä dèl nòs päìs, Buràc, én ägóst, cól bänchèt dé spùzä ä Oreno.
 
-Entàt che séräm ciäpé ä orgänezà, Linda lä m’à détä önä ròbä che ’m spätàe mìä: “Só mìä sé ’t l’ò za dét, ma comià bobà dèlä spùzä, i englés i sé spètä che té té tegne él descórs äi envedé, säcónt lä trädesiù che i gà èi.
+Entàt che séräm ciäpé ä orgänezà, Linda lä m’à détä önä ròbä che ’m spätàe mìä: “Só mìä sé ’t l’ò za dét, ma comià bobà dèlä spùzä, i englés i sé spètä che té té tegne él descórs äi envedé, säcónt lä trädesiù che i gà èi”.
 
 No, lä m’àä dét gnént, ma orämài l’àä terà él balòt e ärés mìä pödì teràm endré. Ön descórs, én englés, denàcc ä presäpòk 250 (duzentsinquàntä) envedé! Sére ön pò pänsärùs. Dä ’ndo ’s tàcä ä paracià ön descórs dé spùzä?
 
@@ -32,7 +32,7 @@ Dòpo Ròss, frädél dé Paul, che l’à fat ön bèl descórs én englés, l�
 
 Ò ciapà él micròfono e ò dét äi envedé che, envése dä fa él descórs trädesionàl, àe fàdä önä cansù dé augùri äi spus che ärés cantàdä cón chèi che stàä äpé dé cä.
 
-Ò ardà Linda e Paul pèr idì che reäsiù ch’èi gàä: Paul e i só genetùr èl sömäàä ch’èi àäs ciapàdä bé l’empröezàdä, envése Linda, che l’érä äl s-ciür dé töt, lä gà ìdä ön’espresiù che pödrò mài desmontägà, ön mes-ciolòt, prömä trä empröezàdä e defedénsä, che pó i-é deänté embaràs e späént. Èl sömäàä che lä dezès: “ Ch’èl dré ä dì pó? Có m’àl combenà?”.
+Ò ardà Linda e Paul pèr idì che reäsiù ch’èi gàä: Paul e i só genetùr èl sömäàä ch’èi àäs ciapàdä bé l’empröezàdä, envése Linda, che l’érä äl s-ciür dé töt, lä gà ìdä ön’espresiù che pödrò mài desmontägà, ön mes-ciolòt, prömä trä empröezàdä e defedénsä, che pó i-é deänté embaràs e späént. Èl sömäàä che lä dezès: “Ch’èl dré ä dì pó? Có m’àl combenà?”.
 
 Dòpo ì fàdä chèlä pòkä entrodosiù, ò domandà äi sonädùr e äi cantùr dä ignì ä ciapà pòst. Lé nòte dèlä chetàrä i-à dat él vìä e él còro l’à tacà ä cantà: “Love is in the air, love is everywhere…” (l’amùr l’é ’nd’èl’àriä, l’amùr l’é däpärtöt…)
 

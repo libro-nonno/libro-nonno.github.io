@@ -14,7 +14,7 @@ Entàt che séräm én acànsä ä Lerici, ’nd’èl fa lä spasazàdä sö l�
 
 Lä siùrä l’à mesc-iàde lé càrte, lé i-à desponìde söl täolì e l’à anvià ä parlà, prömä cón fa genèrek, pó man mà sémpär plö präsezä. L’àä dét, pèr esempio, che ’m lä càäe bé ’nd’èi stüdi e che l’érä ön pacà che i-àäs entärompì; én efécc, ìst che laoràe, àe desidì dä empiantà-gliò dä na ä l’oniversità. L’à parlà dèl rapòrt trä mé e Piera: lä éziä önä relasiù bèlä fés destenàdä ä dörà, cón tante sodesfäsiù. L’à sequetà cozétä, cón deärse ròbe pozetìve, pó, töt énd’ön cólpo, l’à cambiàdä lä gùs; l’à ardà prömä mé e pó Piera e lä m’à dét, cón ön pò dé märäèä e, ’nd’èl stès tép, dé despiäzér: “Ma… ghé ön’àträ fómlä ’nd’èlä òsä étä…”.
 
-Mé e Piera és sum dàdä ön’öciàdä, óm fàdä bèlä cérä, ma ön pò teràdä, pó óm fesàdä amó lä siùrä che lä sequetàä ä oltà lé càrte e ä fa sègn cól cò pèr confermà chèl che l’àä äpénä dét. Ghé sté dèi moméncc dé silìsio, fìnä che ghé stàdä önä märäèä dé leberäsiù compagnàdä dä ’nä sgregnàdä:”Ah, töt ä pòst, l’é lä màmä dèlä tò morùzä!”.
+Mé e Piera és sum dàdä ön’öciàdä, óm fàdä bèlä cérä, ma ön pò teràdä, pó óm fesàdä amó lä siùrä che lä sequetàä ä oltà lé càrte e ä fa sègn cól cò pèr confermà chèl che l’àä äpénä dét. Ghé sté dèi moméncc dé silìsio, finä che ghé stàdä önä märäèä dé leberäsiù compagnàdä dä ’nä sgregnàdä: “Ah, töt ä pòst, l’é lä màmä dèlä tò morùzä!”.
 
 Ädés che l’é pasà tant tép, gò dé recognisì che l’àä ìst giöst. Lä miè suòcerä l’é stàdä önä pärsùnä che gà ìdä däbù emportànsä ’nd’èlä nòsä étä: önä fómlä sträordänàriä, reservàdä, descrétä, sémpär posetìvä e dé ciör. Finìdä lä ciacolàdä, ò rengrasiàdä e sälödàdä lä stròlägä, pó óm sequetà lä spasazàdä söl mar, mé e “lé mié dò fómle”.
 

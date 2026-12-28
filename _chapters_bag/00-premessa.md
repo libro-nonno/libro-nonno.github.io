@@ -11,6 +11,6 @@ Sti mìä ä spetàf önä stòriä dé lä miè étä, gna ön deàrio. Chèst,
 
 Ém su dét: “O elsèe o mài plö!”. Sèrt, èl särés ön pacà lagà che chèste stòrie lé biösche-ä fó dä lä memòriä e lé ègnes desmontägàde. Cozétä, ècom’ ché, cón lä pènä én ma, o mèi, cón i dì sö lä tästiérä ä corì-dré ä lé emmàgene dèl pasá e sercárò dé tignì ön ùrdän, ön pò plö ön pò mank, lögà äl tép dèi facc.
 
-Pänso che ’m deärterò ä scrìär chèste stòrie tat quat oátre, sperärés, éf deärtärì ä lezìle. Én fì dèi ciüncc, töte lé stòrie i-é ön viàs pesèn end’èl tép.
+Pänso che ’m deärterò ä scrìär chèste stòrie tat quat oátre, sperärés, év deärtärì ä lezìle. Én fì dèi ciüncc, töte lé stòrie i-é ön viàs pesèn end’èl tép.
 
 </div>

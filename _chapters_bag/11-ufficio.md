@@ -11,7 +11,7 @@ L’ufìcio éndo laoràe, gràsie ä lé pärsùne che gh’érä tré, töte z
 
 Mé gò conseglià dé parlaghèn, dä sercà él momént giöst, magàre dä dìk ch’èl vögliä controlà l’àriä dèl condesionadùr, che dèle òlte l’érä tròp frèdä e fästödiùsä. Äpé ä noàtre gh’érä poà Maurizio, enzegnér napoletàno, e Ezio l’à ölì domandà poà che èl, pèr ìk magàre ön pärér plö estrùs.
 
-Maurizio l’à sercà dä quetà Ezio e dä mìä dà tròpä emportànsä äl fat e èl gà dét ak che él càpo, ch’èl gàä gròs problémi dé vìstä, fórse èl l’àä gna ìst. Ezio ch’èl gàä pòrä dä pärdì l’aomènt dé pàgä ch’èl spetàä dä tat tép, l’à desidì dä parlà cól càpo. L’é na-tré ’nd’èl sò uficìo e l’óm vìst parlà e fa segnàcole sénsä però säntì  chèl che i sé déziä. Dòpo ärgiü mänücc, Ezio l’é ignì-fó cón àriä plö deständìdä. “Có t’àl dét?” èl gà domandà defàt Maurizio. Ezio cón önä sgregnadìnä, èl gà räspondì: “Speretùs chèsti napoletàni!”, e èl gà dàt d’entèndär ä Maurizio che l’àä confondìdä lä pärsùnä. Nätöràl, che l’érä mìä ìrä, ma Maurizio èl gà ìdä töt d’ön cólpo önä reäsiù: ” Eh no! Ék stò mìä! Vò ä dìk defàt che sére mìä mé!”. Maurizio l’é stà fermà én tép e lä stòriä l’é finìdä gliò, trä lé nòse sgregnàde dé deärtemént. Éh sé, ön fat és pöl cäpìl én mänierä defäréntä säcónt che…
+Maurizio l’à sercà dä quetà Ezio e dä mìä dà tròpä emportànsä äl fat e èl gà dét ak che él càpo, ch’èl gàä gròs problémi dé vìstä, fórse èl l’àä gna ìst. Ezio ch’èl gàä pòrä dä pärdì l’aomènt dé pàgä ch’èl spetàä dä tat tép, l’à desidì dä parlà cól càpo. L’é na-tré ’nd’èl sò uficìo e l’óm vìst parlà e fa segnàcole sénsä però säntì  chèl che i sé déziä. Dòpo ärgiü mänücc, Ezio l’é ignì-fó cón àriä plö deständìdä. “Có t’àl dét?” èl gà domandà defàt Maurizio. Ezio cón önä sgregnadìnä, èl gà räspondì: “Speretùs chèsti napoletàni!”, e èl gà dàt d’entèndär ä Maurizio che l’àä confondìdä lä pärsùnä. Nätöràl, che l’érä mìä ìrä, ma Maurizio èl gà ìdä töt d’ön cólpo önä reäsiù: “Eh no! Ék stò mìä! Vò ä dìk defàt che sére mìä mé!”. Maurizio l’é stà fermà én tép e lä stòriä l’é finìdä gliò, trä lé nòse sgregnàde dé deärtemént. Éh sé, ön fat és pöl cäpìl én mänierä defäréntä säcónt che…
 
 ## Lä comesiù dèl’ ùrä präcìsä
 
@@ -21,7 +21,7 @@ Mé e Ezio cón chèi läùr presiùs äl puls, sé stemàäm töcc cói sòci d
 
 I tri leròi i-érä pròpe bèi, räfenà e d’önä preceziù fenomenàl. Töcc i dé controlàäm l’ùrä trä dé noàtre, sodesfé dé ìi crompé.
 
-L’é stà cozétä che dòpo pòk tép és sum nomäné, dé pèr nòs ciünt: ”Comesiù dèl’ùrä präcìsä”. Lä comesiù lä gàä mìä negiünä fonsiù sé non chèlä dä stemàs e fa ignì ön pò d’envìdiä äi nòs sòci dé laorà.
+L’é stà cozétä che dòpo pòk tép és sum nomäné, dé pèr nòs ciünt: “Comesiù dèl’ùrä präcìsä”. Lä comesiù lä gàä mìä negiünä fonsiù sé non chèlä dä stemàs e fa ignì ön pò d’envìdiä äi nòs sòci dé laorà.
 
 Töcc i dé ä lé 12:00 (dudès) lä comesiù lä sé reönìä, lä bätìä él ciünt ä l’envèrs: 3, 2, 1 (tri, du, iü) e dàäm l’ùrä töcc ensèmä. Él seremoniàl l’é durà ön pò, finä che ön dé, él leròi dé Marco l’à tacà ä sbaglià, envése él mé e chèl dé Ezio i-érä sémpär ensèmä ä lä perfesiù.
 
@@ -55,7 +55,7 @@ Mé ém regòrdo mìä che ròbä gàä dä èsär scriìdä-sö, ma ä nöàtre
 
 Dòpo ì parlà trä dé noàtre, óm desidì  dä crompà dèi getù pèr lä màchenä dèl cäfé, sée che poà i àtre sòci i pödès godì dèlä ìnsetä.
 
-Óm mätì i getù én ön vas träspärént sö d’ön mòbel, én spàsio däèrt, äpé ä lä screvänìä dé Marco, cón ön begliét: “särvìf ak, l’ofrés Marco.”  Chèi che pasàä éi sé säntìä én doér dä rengräsià Marco e domandàk chèl che gh’érä dä fa fèstä.
+Óm mätì i getù én ön vas träspärént sö d’ön mòbel, én spàsio däèrt, äpé ä lä screvänìä dé Marco, cón ön begliét: “särvìf ak, l’ofrés Marco.”  Chèi che pasàä i sé säntìä én doér dä rengräsià Marco e domandàk chèl che gh’érä dä fa fèstä.
 
 L’é mìä él càzo dé reportà lé respòste dé Marco e gna i saracù ch’èl m’à revolgì ä noàtre.
 
@@ -76,7 +76,7 @@ Sum reé cozétä ä l’encóntro dèl càpo, dèl deretùr e èl pögliä mì�
 <p class="poesia-titolo">Lä pärtìdä dèl càpo</p>
 <blockquote>
 Én sprés dèi delfì e dèi tu s’é zögà söi cap iü e du<br>
-Dèle do pärtìde én àto dé önä sùla daróm paròlä<br>
+Dèle dò pärtìde én àto dé önä sùla daróm paròlä<br>
 Cioè dé chèlä cól Geròlä*<br>
 Lä pärtìdä l’é oregenàlä e pèr chèst ölóm ciöntàlä.<br>
 i nòs quatär moschätér i gà tàntä òä dé zögà<br>
