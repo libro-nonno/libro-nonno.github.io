@@ -29,13 +29,13 @@ Pòk dòpo, i ciàr dèl restorànt i s’é smorsé pärché l’érä nadä-z�
 
 Sum né ä dormì e óm sperà dä ìk plö bèle noetà lä domà dòpo. Pèr förtünä Colombo èl s’érä quetà ön pò.
 
-Él dé dòpo i-é reàde notìsie plö präcìse, pörtròp mìä tròp bune: äderetürä sèt ìlde lé entazàä lä viè trä Gàvre e lä Àl Dóris e s’ék vögliä deärse dé pèr lebäràlä.
+Él dé dòpo i-é reàde notìsie plö präcìse, pörtròp mìä tròp bùne: äderetürä sèt ìlde lé entazàä lä viè trä Gàvre e lä Àl Dóris e s’ék vögliä deärse dé pèr lebäràlä.
 
 Èl rästàä dömè dä ciapàlä cón felosofìä e pänsà comià pasà ’l tép.
 
 L’älbergadùr èl m’à segiörà: gh’érä scòrte dé mangià äsé fìn ä Pàsquä, lä comenegasiù cól päìs l’érä segiöràdä gràsie äl colegämènt dé radioamadùr e ìst che séräm äpé ä lä centràl elétrekä, èl gàä äfedämént dä pödì ìk amó lä corènte én pòk dé.
 
-Gràsie äl cél, él tép l’é ignì bèl e l’à desmätì dä flocà. I socoredùr i s’é dàcc dä fa ä lä svèltä e lé rùspe lé àä fat dèi trànzet én més äi moclù dé nif dèle ìlde pèr pödì träärsà i pucc plö crìtek ä pé o cón lä motoslìtä. Gràsie äl träspòrt cón  lä motoslìtä Graziella, Loredana, Mariangela e Piera i-é stàde én grado dä na-lè däl vilàgio e reà én Vàl Dóris. Dä gliò, sö önä dèi cäräbeniér, i-é nàde ä Bagolì e cón lä coriérä i-é nàde ’nnàcc vèrs lä cä ä Bürac. Mé, Colombo, Claudio cón lä sò fómlä e lä fiölä Lisa sum sté obläghé ä rästà e spetà ch’èi lebäràäs lä viè pèr pödì na-lè cón lé vetüre.
+Gràsie äl cél, él tép l’é ignì bèl e l’à desmätì dä flocà. I socoredùr i s’é dàcc dä fa ä lä svèltä e lé rùspe lé àä facc dèi trànzet én més äi moclù dé nif dèle ìlde pèr pödì träärsà i pucc plö crìtek ä pé o cón lä motoslìtä. Gràsie äl träspòrt cón  lä motoslìtä Graziella, Loredana, Mariangela e Piera i-é stàde én grado dä na-lè däl vilàgio e reà én Vàl Dóris. Dä gliò, sö önä dèi cäräbeniér, i-é nàde ä Bagolì e cón lä coriérä i-é nàde ’nnàcc vèrs lä cä ä Bürac. Mé, Colombo, Claudio cón lä sò fómlä e lä fiölä Lisa sum sté obläghé ä rästà e spetà ch’èi lebäràäs lä viè pèr pödì na-lè cón lé vetüre.
 
 Lä domìnicä, ön elicòtero dèi cäräbeniér l’é pasà sùrä l’àreä e, dòpo quàk pirlo, l’à tràt-zö ön sak sciür ’nd’èlä nif frèskä. L’óm töt-sö cón fädìgä e óm troà-tré dèl pà frèsk, önä empröezàdä ciapàdä tat ontérä quàt mìä spetàdä!
 

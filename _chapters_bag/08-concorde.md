@@ -14,7 +14,7 @@ Trì regòrcc i mé lögä ä chèst reoplàno.
 
 ## Él pröm modél
 
-’Ndèl 1972 (melenöfsentsetantädù) gò ìdä lä förtünä dé idì iü dèi pröm modèi dé pröä dé chèst reoplàno endèlä bàze aeronàotecä meletàr dé Farnborough, én Gran Bretagnä. Él mé frädél Flavio èl fàä part dé önä squàdrä dé tènici che gàä dä fa lé pröe e i contròi ä tèrä: sfòrs mecànici, sbàls dé temperädürä, fa därvì e särà parcc, controlà i segnài dé rotüre e ròbe compàgne. L’érä reà, sò mìä compèrte l’àä fat, ä fam ì ön pärmès pèr na-tré ’nd’èl cäpänù grant fés éndo gh’érä tré él Concorde. L’é stàdä ön’emosiù che ’s pöl mìä ciöntà-sö. Denàcc ä mé gh’érä ön läùr ünek äl mónt che s’én parlàä tant, ma che pòk fés i gàä ì él pödì dä idì. Önä càözä bunä pèr stemàm.
+’Ndèl 1972 (melenöfsentsetantädù) gò ìdä lä förtünä dé idì iü dèi pröm modèi dé pröä dé chèst reoplàno endèlä bàze aeronàotecä meletàr dé Farnborough, én Gran Bretagnä. Él mé frädél Flavio èl fàä part dé önä squàdrä dé tènici che gàä dä fa lé pröe e i contròi ä tèrä: sfòrs mecànici, sbàls dé temperädürä, fa därvì e särà parcc, controlà i segnài dé rotüre e ròbe compàgne. L’érä reà, sò mìä compèrte l’àä fat, ä fam ì ön pärmès pèr na-tré ’nd’èl cäpänù grant fés éndo gh’érä tré él Concorde. L’é stàdä ön’emosiù che ’s pöl mìä ciöntà-sö. Denàcc ä mé gh’érä ön läùr ünek äl mónt che s’én parlàä tant, ma che pòk fés i gàä ì él pödì dä idì. Önä càözä bùnä pèr stemàm.
 
 ## Él dezàstro
 

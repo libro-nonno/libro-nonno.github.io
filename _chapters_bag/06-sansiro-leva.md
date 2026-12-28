@@ -61,7 +61,7 @@ I-érä laorà fädegùs, dälùns dä cä e lä pàgä l’érä bàsä. Embé,
 
 ## Äl cìnemä
 
-Èn päìs gh’érä mìä tant podì e él cìnemä l’érä önä dèle pòche ocäziù dé pasätép e dé deärtemént. D’està lä sàlä l’érä sémpär plìnä plenèntä, lé ghé nàä lé pärsùne dèl päìs e poà i tancc forästér che i pasàä lé acànse. Önä sìrä, cón i mé compàgn, óm desidì dä nàä ä idì él film che i proietàä. Séräm énd’ön bèl rösöl e óm ciapà i pòscc centrài dèle pröme fìle.
+Èn päìs gh’érä mìä tant podì e él cìnemä l’érä önä dèle pòche ocäziù dé pasätép e dé deärtemént. D’està lä sàlä l’érä sémpär plìnä plenèntä, lé ghé nàä lé pärsùne dèl päìs e poà i tancc forästér che i pasàä lé acànse. Önä sìrä, cón i mé compàgn, óm desidì dä nàä ä idì él film che i proietàä. Séräm énd’ön bèl rösöl e óm ciapé i pòscc centrài dèle pröme fìle.
 
 Töt end’ön momént, él sìto che gh’érä én sàlä pèr önä sénä dé tensiù l’é stà rót dä ön ciàs fòrte e lunk: “Prrrrrrrrrrrr……!”
 

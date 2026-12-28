@@ -28,7 +28,7 @@ Dòpo ì pröà ä träsferì deärse òlte i mäteriài e costatà che lä còr
 
 ## L’espesiù dèi cäräbeniér
 
-Che gh’érä lä cäzìnä i lé sàä orämài töcc e töcc i gàä ön’edèä: chèi che i lä éziä dé bu öcc, chèi ch’érä cùträ, äl punt che poà él märesiàl dèi cäräbeniér l’à ölì cäpì ärgótä e l’à desidì dä fam ìzetä. Én quàtär o sik dé noàtre és troàäm ä lä cäzìnä quànt óm vìst compärì dälè dèlä riä él märesiàl e du cäräbeniér. I m’à dét che i-érä gliò pèr fa ön contròl. I m’à ordänà dé mìä möìs, ma èi i sàä mìä compèrte fa ä träärsà él Càfär e reà ä lä cäzìnä. Noàtre góm fat cäpì che séräm pärècc ä dak önä ma: iü dé noàtre l’à tacà ä saltà söi plòk e l’é na dä èi, pó èl gà fat idì lä viè pèr tornà ’ndré, cói cäräbeniér dedré dé èl.
+Che gh’érä lä cäzìnä i lé sàä orämài töcc e töcc i gàä ön’edèä: chèi che i lä éziä dé bu öcc, chèi ch’érä cùträ, äl punt che poà él märesiàl dèi cäräbeniér l’à ölì cäpì ärgótä e l’à desidì dä fam ìzetä. Én quàtär o sik dé noàtre és troàäm ä lä cäzìnä quànt óm vìst compärì dälè dèlä riä él märesiàl e du cäräbeniér. I m’à dét che i-érä gliò pèr fa ön contròl. I m’à ordänà dé mìä möìs, ma èi i sàä mìä compèrte fa ä träärsà él Càfär e reà ä lä cäzìnä. Noàtre góm fat cäpì che séräm pärècc ä dak önä ma: iü dé noàtre l’à tacà ä saltà söi plòk e l’é na dä èi, pó l’à fàdä idì lä viè pèr tornà ’ndré, cói cäräbeniér dedré dé èl.
 
 Reé ä lä cäzìnä, i cäräbeniér i m’à domandà dä pödì na-tré ä controlà chèl che gh’érä detré. Pó i m’à fàdä önä entärögäsiù: nóm, cognóm, fiöi dé chi, chèi che fàä part dèlä compägnìä, sé tignìäm fösìi o s-ciòp ecc. Ä lä fì, él märesiàl èl m’à facc i compleméncc; èl m’à räcomandà dé fa i bràe e pó èl m’à domandà dé èsär compagnà sö lä riä dälè. Lä notìsiä dèl contròl l’à tacà ä gerà én päìs e, empèrte ’l cäpeta spès, lé sérä  fàde dò defärénti corènti: lä zét lä s’érä spärtìdä én dò parcc: chèi che pänsàä che l’espesiù l’érä stàdä fàdä pärché, empèrte i-àä sémpär pänsà, gh’érä sótä ärgót dé sospét e chèi che envése i remarcàä che l’érä mìä stà troà gnént dé proebì o fó dé pòst e che, empèrte poà èi i-àä sémpär pänsà, séräm dömè dèi bràe ’lgiài, enzegnécc, cón ön spìret dé reläsiù e ris-cio gaàrt.
 
@@ -38,7 +38,7 @@ Tö ön vistì nöf o ärgótä dä mätì-sö l’érä ön fat che cäpetàä 
 
 Réä-zö denàcc äl Càfär, óm tacà ä saltà söi balòcc pèr träärsàl. Quànt l’é stàdä lä mé òltä, pròpe ä l’ültem sältärél, su biöscà e su dàt-zö ’nd’él put éndo l’àquä l’érä plö àltä e su ignì-fó cól vistì töt ensöpà. Óm empesà él fök sótä él cämì, ém su caà-fó i vistì e i-ò mätì äpé äl fök pèr fai sögà én frèsä.
 
-Ghé ölì ön bèl pò dé tép e, reàdä l’ùrä dé na ä cä, m’èl su mätì-sö, poà sé l’érä mìä söt dèl töt. Lä gambä dèle bràghe e lé mänèghe dèlä zächètä lé s’érä scortàde dé önä spànä). Töcc i mé compagn i-à sgregnà mìä pòk. Mé, envése, sére mók e demorälezà, räsegnà ä ciapà önä bèlä rämänzìnä dèi mé genetùr e sàe za che, pèr ön àtär vistì nöf, ärés signì spetà l’an dòpo.
+Ghé ölì ön bèl pò dé tép e, reàdä l’ùrä dé na ä cä, m’èl su mätì-sö, poà sé l’érä mìä söt dèl töt. Lä gambä dèle bràghe e lé mänèghe dèlä zächètä lé s’érä scortàde dé önä spànä). Töcc i mé compàgn i-à sgregnà mìä pòk. Mé, envése, sére mók e demorälezà, räsegnà ä ciapà önä bèlä rämänzìnä dèi mé genetùr e sàe za che, pèr ön àtär vistì nöf, ärés signì spetà l’an dòpo.
 
 ![Foto d’epoca: il gruppo di ragazzi davanti alla casina](/assets/img/07.png)
 
@@ -48,7 +48,7 @@ Lä cäzìnä l’érä mìä plö ön segréto pèr negiü. Él sò nóm èl ge
 
 Él profesùr dé tènicä, fìsek spòrtif, l’é stà él pröm. Äl ghé nà-dré él profesùr dé fräncés, dé äretmétecä, dé dezègn. Lä profesorèsä dé italiàno, che lä gàä önä sèrtä età, l’àä renöncià.
 
-Reé ä lä cäzìnä i profesùr i m’à fat idì totä lä sò märäèä. I-érä resté dé stök. L’érä ciàr che i sé spetàä mìä dä troàs denàcc argótä dé fat sé bé e cörà. Én pòke paròle i l’àä troàdä bèlä fés. I m’à fat ön sak dé domande, compèrte àäm fat ä fàlä e comià pänsàäm dé dorvàlä ecc. Óm empesà él cämì pèr fa él tè, g’óm dat ärgót dä bìär e cón i compleméncc dé töcc l’é finìdä lä ìzetä. Óm träärsà amó él Càfär e óm compagnà i profesùr én päìs. Dòpo ön pò dé tép ghé sté i ezàm dé III médiä e, quànt i-é sté mätì-fó i vóti, noàtre dèlä cäzìnä, góm ì ön bèl DÉS én tènicä. Önä recompènsä che lä gàä él sagùr dé önä vitòriä cùträ chèi che i mé cretecàä.
+Reé ä lä cäzìnä i profesùr i m’à fàdä idì tötä lä sò märäèä. I-érä resté dé stök. L’érä ciàr che i sé spetàä mìä dä troàs denàcc argótä dé fat sé bé e cörà. Én pòke paròle i l’àä troàdä bèlä fés. I m’à fat ön sak dé domande, compèrte àäm fat ä fàlä e comià pänsàäm dé dorvàlä ecc. Óm empesà él cämì pèr fa él tè, g’óm dat ärgót dä bìär e cón i compleméncc dé töcc l’é finìdä lä ìzetä. Óm träärsà amó él Càfär e óm compagnà i profesùr én päìs. Dòpo ön pò dé tép ghé sté i ezàm dé III médiä e, quànt i-é sté mätì-fó i vóti, noàtre dèlä cäzìnä, góm ì ön bèl DÉS én tènicä. Önä recompènsä che lä gàä él sagùr dé önä vitòriä cùträ chèi che i mé cretecàä.
 
 Chèl DÉS l’érä lä  pröä dèl NÖF dé quàt l’érä bù él nòs progét. Gràsie fés, profesùr!
 
@@ -58,9 +58,9 @@ Chèl DÉS l’érä lä  pröä dèl NÖF dé quàt l’érä bù él nòs prog
 
 Stó cäpìtol äl vé ä fa part dé chèst löbär dömè pèr önä grasiùzä coensedènsä. Él 6 (sés) dé setèmbär 2025 (dumeläventesìk), mé, él mé fiöl Filippo, lä mé nörä Silvia, e i du nägùcc Camilla e Giacomo, óm stäbilì dé fa önä scävräzàdä ä lä cezìnä dé San Gervàs, rämpagàdä söl mut denàcc äl päìs, Bagolì, e che lä dà önä vìstä söl päìs bèlä fés. Önä òltä ì ardà polìto él panoràmä e i pröàdä lä sodesfäsiù dé sunà quàk botì dèlä campànä dèlä cezìnä és sum anvié pèr na ä ignì.
 
-End’èlä ocäziù, pöglie mìä fermàm ä sälödà él mé camaràdä e compàgn dé s-ciölä Giorgio che, ’nd’èi mis d’està, èl sé träsferés ’nd’èlä bèlä tézä che èl l’à mätì ä pòst pròpe bé e che lä sé troä sö lä viè. Sum sté töcc du contécc dä re-idìs, ìst che lé ocäziù dé encontràs i-é dääntàde pòche fés. ’Nd’èl parlà dèl plö e dèl mank, sum finì söl descórs dèlä cäzìnä e, én pärtecolàr, dèle gus che geràä én päìs sö “chèi dèlä cäzìnä”.
+’Nd’èl’ocäziù, pöglie mìä fa ä mank dä fermàm ä sälödà él mé camaràdä e compàgn dé s-ciölä Giorgio che, ’nd’èi mis d’està, èl sé träsferés ’nd’èlä bèlä tézä che l’à mätìdä ä pòst pròpe bé e che lä sé troä sö lä viè. Sum sté töcc du contécc dä re-idìs, ìst che lé ocäziù dé encontràs i-é dääntàde pòche fés. ’Nd’èl parlà dèl plö e dèl mank, sum finì söl descórs dèlä cäzìnä e, én pärtecolàr, dèle gus che geràä én päìs sö “chèi dèlä cäzìnä”.
 
-Giorgio l’à mài fat part dèlä combrìcolä, ma èl m’à dét che èl sé regordàä bé fés dé chèl tép e che lä questiù, én päìs, l’érä sö lä bócä dé töcc. Én plö èl sé regordàä ä lä perfesiú comià lä zét lä parlàä dé “chèi dèlä cäzìnä” che i-àä äderetürä fat reà dèi öciài pärtecolàr che i pärmätìä dé idì sótä i vistì dèle pärsùne. L’érä mìä ìrä. E, che mé ’m regòrde, chèi öciài speciài i-é mìä mài sté crompé.
+Giorgio l’à mài fat part dèlä combrìcolä, ma èl m’à dét che èl sé regordàä bé fés dé chèl tép e che lä questiù, én päìs, l’érä sö lä bócä dé töcc. Én plö èl sé regordàä ä lä perfesiú comià lä zét lä parlàä dé “chèi dèlä cäzìnä” che i-àä äderetürä facc reé dèi öciài pärtecolàr che i pärmätìä dé idì sótä i vistì dèle pärsùne. L’érä mìä ìrä. E, che mé ’m regòrde, chèi öciài speciài i-é mìä mài sté crompé.
 
 ![Una maschera da sub](/assets/img/09.png)
 
@@ -69,7 +69,7 @@ L’é ìrä plötòst che, cón él sfòi dèlä Postal Market, óm crompàde d
 Ä pänsàk bé, quàt séräm ennàcc, noàtre dèlä cäzìnä? Gh’érä mìä INTERNET, gh’érä mìä AMAZON, ma séräm reé ä ìk lä ròbä consegnàdä ’nd’èl nòs päìs, despärdì trä i mucc. Ön meràcol picinì che ’m stémo amó äl dé d’enciö.
 
 <div class="note" markdown="1">
-Lä äretà sö chèi öciài, che i-àä fat parlà tat, l’é che l’érä stàdä önä gròsä embroàdä. Pèr bunä pas dé chèi che i-àä ceciarà-sö “chèi dèlä cäzìnä”.
+Lä äretà sö chèi öciài, che i-àä fat parlà tat, l’é che l’érä stàdä önä gròsä embroàdä. Pèr bùnä pas dé chèi che i-àä parlà mal dé “chèi dèlä cäzìnä”.
 </div>
 
 ![Occhiali giocattolo con la scritta “X-ray vision”](/assets/img/10.png)

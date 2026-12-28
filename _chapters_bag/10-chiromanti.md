@@ -34,7 +34,7 @@ Quàck an dòpo però, él mé fiöl, i mé du ciögné e ön capomàistär i-é
 
 Enciö él cortìl l’é deäntà ön condomìnio dä siòr, ciamà “Cùrt di Gambìtt”, fat dé dùdäs ché che ’m su ciapà él còmpito dé mänästrà dé pärsùnä.
 
-Egliùrä lä siùrä dèle càrte l’àä ìst giöst? Mé örés robatì che su defedét vèrs stròlek, oròscopi e maghi, ma ògne tat lé mé ègn én mènt lé sò paròle, él sö sequetà, lä sò fränchèsä ’nd’èl ciöntà-sö ärgót ch’èl sömaàä emposìbel dä reälezà. Èl gà mìä emportànsä pödì dà önä respòstä; chèl che ciüntä l’é ì ìst i mé fiöi e ädés i mé nagùcc corì contécc ’nd’èl nòs cortìl e chèst èl mé ’mplenés dé contäntèsä e sodesfäsiù.
+Egliùrä lä siùrä dèle càrte l’àä ìst giöst? Mé örés robatì che su defedét vèrs stròlek, oròscopi e maghi, ma ògne tat lé mé ègn én mènt lé sò paròle, él sö sequetà, lä sò fränchèsä ’nd’èl ciöntà-sö ärgót ch’èl sömaàä emposìbel dä reälezà. Èl gà mìä emportànsä pödì dà önä respòstä; chèl che ciüntä l’é ì iscc i mé fiöi e ädés i mé nagùcc corì contécc ’nd’èl nòs cortìl e chèst èl mé ’mplenés dé contäntèsä e sodesfäsiù.
 
 ![Acquerello del vecchio cortile, la Curt di Gambitt](/assets/img/19.png)
 

@@ -39,7 +39,7 @@ Entàt che sére dré ä scrìär stó fat ché, ò pröà ä sercà én Interne
 
 ## Él balù
 
-Ön dé, él nòs bobà l’érä stà ä Brèsä e èl m’àä portà du regài, pròpe bèi: du balù rós ä fùrmä dé òk. Iü pèr mé, l’àtär pèr Angiolino. Mé gàe sés agn, èl quàtär. Äpénä gh’iòm vi én ma, sum corì-fó dé cä ä zögà.
+Ön dé, él nòs bobà l’érä stà ä Brèsä e èl m’àä porté du regài, pròpe bèi: du balù rós ä fùrmä dé òk. Iü pèr mé, l’àtär pèr Angiolino. Mé gàe sés agn, èl quàtär. Äpénä gh’iòm vi én ma, sum corì-fó dé cä ä zögà.
 
 Él mé balù èl balàä legér trä i dì, ma enchèlä cón ön bòt, sénsä spetàslä, l’é s-ciopà. Él bòt l’é stà fòrte. Mé su stà ciapà dä önä mälenconìä profóndä. E l’envìdiä l’à fat él rèst.
 
