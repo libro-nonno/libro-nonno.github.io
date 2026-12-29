@@ -19,15 +19,15 @@ Amó enciö, dòpo plö dé més sècol, rìo mìä ä spiegàm compèrte lä’
 
 Önä siùrä däl fòrte äcènto tarù, l’érä mìä bàsä, ma cón ön bèl pò dé chili én plö, és fa pèr dì, e töcc és domandàäm có lä c’entràä cón lä sò mäteriä, genàstecä. Pòk o gnént.
 
-Ä demostrasiù dé chèst, l’à olì ciärì defàt che lä m’ärés mìä fat fa gnént defò dälä clas, ’ndèlä sò ùrä, almànk fì ä lä fì dèlä prömäérä; én pòke paròle, gnént córse, gnént moemènt, gnént pärtìde ä balù. Äl pòst dé chèste ròbe che lä m’ärés ensegnà edocasiù cìvicä e edocasiù stradàl. Pasàäm lä plö pàrt dèl tép ä dezegnà e ä colorà cärtèi strädài.
+Ä demostrasiù dé chèst, l’à olì ciärì defàt che lä m’ärés mìä fat fa gnént defò dälä clas, ’nd’èlä sò ùrä, almànk fì ä lä fì dèlä prömäérä; én pòke paròle, gnént córse, gnént moemènt, gnént pärtìde ä balù. Äl pòst dé chèste ròbe che lä m’ärés ensegnà edocasiù cìvicä e edocasiù stradàl. Pasàäm lä plö pàrt dèl tép ä dezegnà e ä colorà cärtèi strädài.
 
-L’é ciàr che sé stofàäm e che séräm mìä quét. Parlàäm trä noàtre stödéncc cón lä gus àltä, ’ndèl nòs deälèt e lä profesorèsä lä cäpìä mìä gnént.
+L’é ciàr che sé stofàäm e che séräm mìä quét. Parlàäm trä noàtre stödéncc cón lä gus àltä, ’nd’èl nòs deälèt e lä profesorèsä lä cäpìä mìä gnént.
 
 Èl pöl dàs ch’èl sìäs stàdä chèstä lä càözä che l’à portàdä lä profesorèsä ä revolgìs ä noàtre stödéncc én mäniérä screänsàdä e dèle òlte lä reàä äderetürä ä sfasà-zö. “Sif dèi sap. Fì sìto! Sif gròs!”. Chèstä önä dèle märäèe che lä droàä za dèle pröme lesiù.
 
 Önä òltä, dò òlte finä che iü dé noàtre l’à reägì. Flaviano l’é leà-sö én pé e, cól tòno dé chèl che ’l gàä mìä plö entensiù dé soportà chèi sprès, èl gà dét én mäniérä derétä: “Sap lä sarà elè!”. Pó ghé stà ön scambio dé bätìde trä lä profesorèsä e Flaviano, curt, ma dür. Negiü dé noàtre äl fladàä.
 
-Lä profesorèsä l’é rästàdä dé prédä e l’é s-ciopàda-zö ä plànzär. L’é nàdä-fó dèlä s-ciölä e lé nàdä vèrs lä segreterìä. L’ocor mìä ciöntà-sö empèrte l’é stàdä ämenestràdä lä setöäsiù söl momént e dä chi.
+Lä profesorèsä l’é rästàdä dé prédä e l’é s-ciopàdä-zö ä plànzär. L’é nàdä-fó dèlä s-ciölä e lé nàdä vèrs lä segreterìä. L’ocor mìä ciöntà-sö empèrte l’é stàdä ämenestràdä lä setöäsiù söl momént e dä chi.
 
 Él prèsede, ’nd’èle ùre dòpo, l’é egnì én clas e èl gà dét  che lä profesorèsä lä sé scözàä cón lä clàs. Scüze ciapàde e encedént sarà. Lé lesiù dé edocasiù cìvicä e stradàl i-é nàde ennàcc regolarmènt.
 

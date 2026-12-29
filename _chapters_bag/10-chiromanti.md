@@ -10,13 +10,13 @@ Mé su mìä pasionà dé stròleghe che lé té lés lä ma, che lé ’t fa l�
 
 ## Lé dò fòmle
 
-Entàt che séräm én acànsä ä Lerici, ’nd’èl fa lä spasazàdä sö lä viè äpè äl mar cón Piera, lä mé morùzä, e cón lä sò màmä, che pèr lä prömä òltä ’nd’èlä sò ètä lä sé concedìä önä acànsä äl mar, spasazàäm e tastàäm ön gelàto quànt, trä i defäréncc bänchècc, önä siùrä èciä, cón ön grant fäsöl vistùs én cò, l’à teràdä lä nòsä ätensiù. L’érä önä stròlegä che lä léziä lé càrte, che cón önä sgregnàdä äpénä segnàdä, lä mé envedàä ä fam lézär lé càrte. Mé öglie mìä, ma Piera l’é nadä-dré finä che ä lä fì ò dét dé sé.
+Entàt che séräm én acànsä ä Lerici, ’nd’èl fa lä spasazàdä sö lä viè äpè äl mar cón Piera, lä mé morùzä, e cón lä sò màmä, che pèr lä prömä òltä ’nd’èlä sò ètä lä sé concedìä önä acànsä äl mar, spasazàäm e tastàäm ön gelàto quànt, trä i defäréncc bänchècc, önä siùrä èciä, cón ön grant fäsöl vistùs én cò, l’à teràdä lä nòsä ätensiù. L’érä önä stròlegä che lä léziä lé càrte, che cón önä sgregnàdä äpénä segnàdä, lä mé envedàä ä fam lézär lé càrte. Mé öglie mìä, ma Piera l’é nàdä-dré finä che ä lä fì ò dét dé sé.
 
-Lä siùrä l’à mesc-iàde lé càrte, lé i-à desponìde söl täolì e l’à anvià ä parlà, prömä cón fa genèrek, pó man mà sémpär plö präsezä. L’àä dét, pèr esempio, che ’m lä càäe bé ’nd’èi stüdi e che l’érä ön pacà che i-àäs entärompì; én efécc, ìst che laoràe, àe desidì dä empiantà-gliò dä na ä l’oniversità. L’à parlà dèl rapòrt trä mé e Piera: lä éziä önä relasiù bèlä fés destenàdä ä dörà, cón tante sodesfäsiù. L’à sequetà cozétä, cón deärse ròbe pozetìve, pó, töt énd’ön cólpo, l’à cambiàdä lä gùs; l’à ardà prömä mé e pó Piera e lä m’à dét, cón ön pò dé märäèä e, ’nd’èl stès tép, dé despiäzér: “Ma… ghé ön’àträ fómlä ’nd’èlä òsä étä…”.
+Lä siùrä l’à mesc-iàde lé càrte, lé i-à desponìde söl täolì e l’à anvià ä parlà, prömä cón fa genèrek, pó man mà sémpär plö präsezä. L’àä dét, pèr esempio, che ’m lä càäe bé ’nd’èi stüdi e che l’érä ön pacà che i-àäs entärompì; én efécc, ìst che laoràe, àe desidì dä empiantà-gliò dä na ä l’oniversità. L’à parlà dèl rapòrt trä mé e Piera: lä éziä önä relasiù bèlä fés destenàdä ä dörà, cón tante sodesfäsiù. L’à sequetà cozétä, cón deärse ròbe pozetìve, pó, töt énd’ön cólpo, l’à cambiàdä lä gus; l’à ardà prömä mé e pó Piera e lä m’à dét, cón ön pò dé märäèä e, ’nd’èl stès tép, dé despiäzér: “Ma… ghé ön’àträ fómlä ’nd’èlä òsä étä…”.
 
 Mé e Piera és sum dàdä ön’öciàdä, óm fàdä bèlä cérä, ma ön pò teràdä, pó óm fesàdä amó lä siùrä che lä sequetàä ä oltà lé càrte e ä fa sègn cól cò pèr confermà chèl che l’àä äpénä dét. Ghé sté dèi moméncc dé silìsio, finä che ghé stàdä önä märäèä dé leberäsiù compagnàdä dä ’nä sgregnàdä: “Ah, töt ä pòst, l’é lä màmä dèlä tò morùzä!”.
 
-Ädés che l’é pasà tant tép, gò dé recognisì che l’àä ìst giöst. Lä miè suòcerä l’é stàdä önä pärsùnä che gà ìdä däbù emportànsä ’nd’èlä nòsä étä: önä fómlä sträordänàriä, reservàdä, descrétä, sémpär posetìvä e dé ciör. Finìdä lä ciacolàdä, ò rengrasiàdä e sälödàdä lä stròlägä, pó óm sequetà lä spasazàdä söl mar, mé e “lé mié dò fómle”.
+Ädés che l’é pasà tant tép, gò dä recognisì che l’àä ìst giöst. Lä miè suòcerä l’é stàdä önä pärsùnä che gà ìdä däbù emportànsä ’nd’èlä nòsä étä: önä fómlä sträordänàriä, resärvàdä, descrétä, sémpär posetìvä e dé ciör. Finìdä lä ciacolàdä, ò rengrasiàdä e sälödàdä lä stròlägä, pó óm sequetà lä spasazàdä söl mar, mé e “lé mié dò fómle”.
 
 ## Él cortìl
 
@@ -34,7 +34,7 @@ Quàck an dòpo però, él mé fiöl, i mé du ciögné e ön capomàistär i-é
 
 Enciö él cortìl l’é deäntà ön condomìnio dä siòr, ciamà “Cùrt di Gambìtt”, fat dé dùdäs ché che ’m su ciapà él còmpito dé mänästrà dé pärsùnä.
 
-Egliùrä lä siùrä dèle càrte l’àä ìst giöst? Mé örés robatì che su defedét vèrs stròlek, oròscopi e maghi, ma ògne tat lé mé ègn én mènt lé sò paròle, él sö sequetà, lä sò fränchèsä ’nd’èl ciöntà-sö ärgót ch’èl sömaàä emposìbel dä reälezà. Èl gà mìä emportànsä pödì dà önä respòstä; chèl che ciüntä l’é ì iscc i mé fiöi e ädés i mé nagùcc corì contécc ’nd’èl nòs cortìl e chèst èl mé ’mplenés dé contäntèsä e sodesfäsiù.
+Egliùrä lä siùrä dèle càrte l’àä ìst giöst? Mé örés robatì che su defedét vèrs stròlek, oròscopi e maghi, ma ògne tat lé mé ègn én mènt lé sò paròle, él sö sequetà, lä sò fränchèsä ’nd’èl ciöntà-sö ärgót ch’èl sömaàä emposìbel dä reälezà. Èl gà mìä emportànsä pödì dà önä respòstä; chèl che ciüntä l’é ì iscc i mé fiöi e ädés i mé nägùcc corì contécc ’nd’èl nòs cortìl e chèst èl mé ’mplenés dé contäntèsä e sodesfäsiù.
 
 ![Acquerello del vecchio cortile, la Curt di Gambitt](/assets/img/19.png)
 

@@ -15,7 +15,7 @@ Pörtròp ék sarà mìä Adelmina, lä prömä, che l’é mortä quànt lä g�
 
 Mé gò mìä memóriä derètä dé chèl che ciöntarò-sö. I mé n’à parlà déärse òlte, cón chèl fa ön pò sério e ön pò deertì dé quànt és ciöntä-sö lé stòrie dèlä fämiä tramandàde ’nd’èi tép. Gàe dömè pòk mis, ön fagotì fat-sö ’nd ’èle fàse comiä dé özànsä ä chèi tép. Sére stà äfedà pèr quàk momént äl mé frädél Flavio, ch’èl gàä dömè sés agn, e ch’èl gàä dé ardam-dré.
 
-Dé segiür, Flavio èl mé ölíä bé ma l’érä ön pò stràmbo. Èl gàä él vésio, fórse pèr zögà, fórse pèr säntis grant, dé tràm én ariä. ’Nä òltä, ön’àträ e pó amó. Sospändì pèr ariä, sgrégnae, fórse. Ma él zök l’é finì end’èlä mäniérä che ’spögliä spetàs. Ön momént dé dezätensiù e…su finì én tèrä. So mìä sé s’é säntì ön bòt, sé ’m su mätì ä plànzär o sé ò dét gnént pärché èl mé ignìä mìä él fla pèr él späènt.
+Dé segiür, Flavio èl mé ögliä bé ma l’érä ön pò stràmbo. Èl gàä él vésio, fórse pèr zögà, fórse pèr säntis grant, dé tràm én ariä. ’Nä òltä, ön’àträ e pó amó. Sospändì pèr ariä, sgrégnae, fórse. Ma él zök l’é finì end’èlä mäniérä che ’spögliä spetàs. Ön momént dé dezätensiù e…su finì én tèrä. So mìä sé s’é säntì ön bòt, sé ’m su mätì ä plànzär o sé ò dét gnént pärché èl mé ignìä mìä él fla pèr él späènt.
 
 Ä òlte ’m domando: saràl mìä stà chèl él momént ch’èl m’à segnà pèr tötä lä étä?
 
@@ -29,7 +29,7 @@ Chèl dé gliò però, quànt i-é turné ’ndré dòpo mesdé, lä màmä l’
 
 Flavio l’é reà ä cä dòpo pòk, stöf e mòrt dä lä fam. Lä màmä èl l’à ardà cón i öcc dé chèi che sa za lä äretà. “Éndo sit stà?”.
 
-Dòpo ön pò dé endeceziù, Flavio l’à confäsà: l’érä mìä na ä l’äzìlo. L’àä decidì dé ciapàs ön dé dé acànsä, äterà dä chèlä bèlä zornàdä dé sul. Ensèmä äl sò compàgn Aldo, l’érä na ’ndön prà gliò äpè e gliò l’érä stà bötà-zö ’ndél’èrbä empezolà sótä él cél.
+Dòpo ön pò dé endeceziù, Flavio l’à confäsà: l’érä mìä na ä l’äzìlo. L’àä decidì dé ciapàs ön dé dé acànsä, äterà dä chèlä bèlä zornàdä dé sul. Ensèmä äl sò compàgn Aldo, l’érä na ’ndön prà gliò äpè e gliò l’érä stà bötà-zö ’nd’èl’èrbä empezolà sótä él cél.
 
 “E dä mangià?” lä gà domandà lä màmä. Flavio l’à sbasà i öcc e cón ön fil dé gus, quàzi én cùlpä, èl gà räspondì: “ò mangiàde lé …märghärite”.
 
@@ -43,13 +43,13 @@ Entàt che sére dré ä scrìär stó fat ché, ò pröà ä sercà én Interne
 
 Él mé balù èl balàä legér trä i dì, ma enchèlä cón ön bòt, sénsä spetàslä, l’é s-ciopà. Él bòt l’é stà fòrte. Mé su stà ciapà dä önä mälenconìä profóndä. E l’envìdiä l’à fat él rèst.
 
-Mé ò ardà Angiolino ch’èl strinzìä él sò balù tälequàl. Ön pänsér velenùs malfedét èl mé compärì endèlä mènt. Ék su na äpé e ò fat pärì dé èsär ezältà dèlä contäntèsä: “Èt säntì che bòt che l’à fàt él mé balù? Dài, fóm s-ciopà poà ’l tò!”.
+Mé ò ardà Angiolino ch’èl strinzìä él sò balù tälequàl. Ön pänsér velenùs malfedét èl mé compärì end’èlä mènt. Ék su na äpé e ò fat pärì dé èsär ezältà dèlä contäntèsä: “Èt säntì che bòt che l’à fàt él mé balù? Dài, fóm s-ciopà poà ’l tò!”.
 
 Èl l’é rästà ön pò endesìs, Ma mé ò sequetà e ò sercà dé persoädìl. Ä lä fì, Angiolino èl s’é convinsì. Mé ò ciapà ön bastunsì, su na äpé äl balù e… BUUM!
 
 “Che bòt, eh?”. Gò dét cón önä bèlä cérä sforsàdä.
 
-Ma Angiolino èl sgregnàä mìä. I öcc i ghé s’é emplenì dé làgreme e l’é s-ciopà-zö ä plànzär despärà. Lä màmä l’é reàdä pòk dòpo späentàdä dälé gus. Ém regòrdo mìä bé comià l’é nàdä ä finì lä zornàdä. Ma önä ròbä lä sò: chèl fat egliò, sée pesèn, èl mé brüsä-tré amó enciö. Elsée rìo enfínä ä sgregnàk-sùrä, ma cón ön vél dé remòrso che l’é mài spärì dèl töt.
+Ma Angiolino èl sgregnàä mìä. I öcc i ghé s’é emplenì dé làgreme e l’é s-ciopà-zö ä plànzär despärà. Lä màmä l’é reàdä pòk dòpo späentàdä dälé gus. Ém regòrdo mìä bé comià l’é nàdä ä finì lä zornàdä. Ma önä ròbä lä sò: chèl fat egliò, sée pesèn, èl mé brüsä-tré amó enciö. Elsée rìo enfìnä ä sgregnàk-sùrä, ma cón ön vél dé remòrso che l’é mài spärì dèl töt.
 
 ![Illustrazione: un bambino ride mentre il fratellino piange accanto al palloncino rosso](/assets/img/01.png)
 
@@ -57,7 +57,7 @@ Ma Angiolino èl sgregnàä mìä. I öcc i ghé s’é emplenì dé làgreme e 
 
 Annamaria lä fàä lé elementàri e l’àä fàt ön concórs orgänezä dèlä socetà Càffaro, éndo èl laoràä él bobà Sandro, pèr i fiöi dèi depändäncc. Ém regòrdo mìä che pröä l’érä, ön témä, fórse o ön desègn. Lä bèlä notìsiä l’é stàdä che l’àä insì e tochè i gàä spedì ä cä ön pak cón tré tancc ärtìcoi pèr lä s-ciölä: mätite, pène, göme pèr scäncelà, quädèrni, colùr. Pròpe töcc bèi. Che sodesfäsiù pèr lä nòsä fämiä, pèr Annamaria, pärché lä egnìä premiàdä l’ünecä fèmenä dèlä fämiä, pèr él bobà Sandro che l’àä resiì i compleméncc dèi sò sòci dé laorà. Poà mé, Angiolino, Graziano e Flavio séräm tant contécc dé chèl prémio che lä gàä ì Annamaria.
 
-Ma… él dé dòpo él bobà Sandro èl gà ìdä önä lèträ dèlä socetà. Endèlä lèträ i ghé spiegàä che, pörtròp, gh’érä stà ön erùr ’ndèl fa lä cläsìfecä dèi vinsidùr e dé consäguènsä l’àä mìä insì él prémio. Lä socetà l’érä despläzìdä, rencresìdä i sé scözàä tant, ma i-érä öbläghé ä domandà endré él prémio pèr dàl ä ’lgiàl o lä ’lgiàlä che l’àä insì. Ef dék mìä lä reäsiù ch’èl gà ìdä él bobà. Ém regòrdo plö o mank chèste paròle: “compèrte ’s fa ä domandà ’n dré él regàl ä önä fänzìnä? L’é mìä posìbel! Plötòst ch’èi mé domandès dé pagàl, che i mé tegnès zó dä lä büstä pàgä, ma i pöl mìä domandàm dé fàgäl dà ’ndré ä lä mé fiölä! Ém farò säntì  dèl mé càpo e parlarò poà cól deretùr! L’é önä robä orèndä!” Lä màmä Ernestinä l’àä mìä détä önä paròlä pèr mìä rändì l’ariä amó plö gréä. Mé e Angiolino fàäm sito. E Graziano e Flavio? I-é reé-tré dèl’aträ stànsä e i s’é mätì ä guzà: “L’é stà ön schèrs! ’V’lóm fàdä. Lä lèträ l’óm scriìdä noàtre”. Pó i-é scämpé-fó dé cä defelàdä pèr lä pòrä dé ciapàle däl bobà. Ghé ölì ön bèl pò dé tép prömä che i mätiäs i pé én cä.
+Ma… él dé dòpo él bobà Sandro èl gà ìdä önä lèträ dèlä socetà. End’èlä lèträ i ghé spiegàä che, pörtròp, gh’érä stà ön erùr ’nd’èl fa lä cläsìfecä dèi vinsidùr e dé consäguènsä l’àä mìä insì él prémio. Lä socetà l’érä despläzìdä, rencresìdä i sé scözàä tant, ma i-érä öbläghé ä domandà endré él prémio pèr dàl ä ’lgiàl o lä ’lgiàlä che l’àä insì. Év dék mìä lä reäsiù ch’èl gà ìdä él bobà. Ém regòrdo plö o mank chèste paròle: “compèrte ’s fa ä domandà ’n dré él regàl ä önä fänzìnä? L’é mìä posìbel! Plötòst ch’èi mé domandès dé pagàl, che i mé tegnès zó dä lä büstä pàgä, ma i pöl mìä domandàm dé fàgäl dà ’ndré ä lä mé fiölä! Ém farò säntì  dèl mé càpo e parlarò poà cól deretùr! L’é önä robä orèndä!” Lä màmä Ernestinä l’àä mìä détä önä paròlä pèr mìä rändì l’ariä amó plö gréä. Mé e Angiolino fàäm sito. E Graziano e Flavio? I-é reé-tré dèl’aträ stànsä e i s’é mätì ä guzà: “L’é stà ön schèrs! ’V’lóm fàdä. Lä lèträ l’óm scriìdä noàtre”. Pó i-é scämpé-fó dé cä defelàdä pèr lä pòrä dé ciapàle däl bobà. Ghé ölì ön bèl pò dé tép prömä che i mätiäs i pé én cä.
 
 ## Él giornàl ràdio
 

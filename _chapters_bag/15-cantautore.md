@@ -16,11 +16,11 @@ No, lä m’àä dét gnént, ma orämài l’àä terà él balòt e ärés mì
 
 Ö desidì dä pröà ä troà ’nä quàk edèä én internet, ma ò troà gnént che pödès fa äl mé cazo. L’érä plì dé spécc dé frasi fàde, sgionfàde, ezägerasiù. Plö sercàe e plö èl cresìä él mé silìsio.
 
-Töt énd’ön cólpo, lä mé ignìdä ’n mènt ön’edéä: pärché nó mìä droà chèl’àriä che àe emproezàdä e träsformàdä én önä cänsunsìnä pèr fa endormäntà lä nägudìnä Camilla? L’edèä lä m’érä pläzìdä e gh’érä ak lé condisiù: pöglie ciöntà söl mé fiöl Filippo e söl mé nagùt Riccardo, enzegnér dé äcüstekä, che i sonàä za cón àtre compàgn.
+Töt énd’ön cólpo, lä mé ignìdä ’n mènt ön’edéä: pärché nó mìä droà chèl’àriä che àe emproezàdä e träsformàdä én önä cänsunsìnä pèr fa endormäntà lä nägudìnä Camilla? L’edèä lä m’érä pläzìdä e gh’érä ak lé condisiù: pöglie ciöntà söl mé fiöl Filippo e söl mé nägùt Riccardo, enzegnér dé äcüstekä, che i sonàä za cón àtre compàgn.
 
 Ò ciapà l’àriä e ò tacà ä mätìk lé paròle, én englés. Ön pò ä lä òltä lä cansù lä ciapàä fùrmä.
 
-Lä cantàe ä altä gùs poà quànt nae äl golf “cón lä miè Vèspä Spécial che lä töl-iè i problémi…” (C. Cremonini), tat sótä él casko i mé säntìä negiü.
+Lä cantàe ä àltä gus poà quànt nae äl golf “cón lä miè Vèspä Spécial che lä töl-iè i problémi…” (C. Cremonini), tat sótä él casko i mé säntìä negiü.
 
 Fenälmènt lä cänsù lä mé sömäàä prontä. Filippo e Riccardo i-à cöràdä lä müzecä e i ströméncc e i mé compàgn äpè dé cä, che i stà ’nd’èl mé cortìl, i-é sté contécc dä fa part dèl còro e dé cantàlä ensèmä.
 
