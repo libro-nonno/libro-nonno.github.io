@@ -42,7 +42,7 @@ La vocale su cui cade la voce porta l'accento, quando serve a leggere bene la pa
 | **g** davanti ad *a, ä, o, u* | dura, come *gh* | <span lang="lmo">gàä</span> (aveva) |
 | **gn** | come in italiano (*ragno*), anche in fine di parola | <span lang="lmo">agn</span> (anni), <span lang="lmo">sègn</span> (segno) |
 | **k** in fine di parola | dura, come in *portico* | <span lang="lmo">pòk</span> (poco) |
-| **s** | sempre aspra, come in *sentiero* | <span lang="lmo">sàl</span> (sale), <span lang="lmo">späènt</span> (spavento) |
+| **s** | sempre aspra, come in *sentiero* | <span lang="lmo">sàl</span> (sale), <span lang="lmo">späént</span> (spavento) |
 | **z** | la *s* dolce dell'italiano *rosa* | <span lang="lmo">cäzìnä</span> (casina), <span lang="lmo">ocäziù</span> (occasione) |
 | **s-c** | *s* aspra e poi *c* dolce, staccate: *s-ci* non si legge come *sci* | <span lang="lmo">s-ciölä</span> (scuola), <span lang="lmo">s-ciopà</span> (scoppiare), <span lang="lmo">s-cét</span> (schietto) |
 
