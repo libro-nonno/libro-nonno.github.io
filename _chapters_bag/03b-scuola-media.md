@@ -23,7 +23,7 @@ Amó enciö, dòpo plö dé més sècol, rìo mìä ä spiegàm compèrte lä �
 
 L’é ciàr che sé stofàäm e che séräm mìä quét. Parlàäm trä noàtre stödéncc cón lä gus àltä, ’nd’èl nòs deälèt e lä profesorèsä lä cäpìä mìä gnént.
 
-Èl pöl das ch’èl sìäs stàdä chèstä lä càözä che l’à portàdä lä profesorèsä ä revolgìs ä noàtre stödéncc én mäniérä screänsàdä e dèle òlte lä reàä äderetürä ä sfasà-zö. “Sif dèi sap. Fì sìto! Sif gròs!”. Chèstä önä dèle märäèe che lä droàä za dèle pröme lesiù.
+Èl pöl das ch’èl sìäs stàdä chèstä lä càözä che l’à portàdä lä profesorèsä ä revolgìs ä noàtre stödéncc én mäniérä screänsàdä e dèle òlte lä reàä äderetürä ä sfasà-zö. “Sif dèi sap. Fì sìto! Sif gròs!”. Chèstä l’érä önä dèle märäèe che lä droàä za dèle pröme lesiù.
 
 Önä òltä, dò òlte finä che iü dé noàtre l’à reägì. Flaviano l’é leà-sö én pé e, cól tòno dé chèl che ’l gàä mìä plö entensiù dé soportà chèi sprès, èl gà dét én mäniérä derétä: “Sap lä sarà elè!”. Pó ghé stà ön scambio dé bätìde trä lä profesorèsä e Flaviano, curt, ma dür. Negiü dé noàtre èl fladàä.
 

@@ -180,7 +180,7 @@ aspettavano di trovarsi di fronte a una costruzione così ben
 fatta e ben curata nei particolari. Riassumendo in una parola, la
 trovarono stupenda. Ci fecero un sacco di domande su come
 eravamo riusciti a realizzarla e come intendevamo utilizzarla e
-così via. Accendemmo il camino per fare il the, offrimmo loro
+così via. Accendemmo il camino per fare il tè, offrimmo loro
 qualche bibita, e, tra numerosi complimenti, terminammo la
 visita. Attraversammo nuovamente il fiume e
 accompagnammo i prof. al paese. Seguirono gli esami della
@@ -194,7 +194,7 @@ nostro progetto. Grazie prof.!
 
 ![Foto d’epoca: ragazzi nel bosco attorno alla casina](/assets/img/08.png)
 
-## Occhiali ai raggi X
+## Occhiali a raggi X
 
 Questo capitolo entra a far parte di questo libro solo per una
 pura, piacevole coincidenza. Il 6 settembre 2025, io, mio figlio
@@ -229,14 +229,14 @@ occhiali speciali.
 acquistammo delle maschere da sub e alcune paia di pinne da
 usare per i bagni nel fiume. Come spesso accade, la fantasia
 supera la realtà: quelle maschere da sub si trasformarono, nelle
-voci, in occhiali per la visione ai raggi X che, “quelli della
+voci, in occhiali per la visione a raggi X che, “quelli della
 casina”, utilizzavano per guardare sotto i vestiti delle ragazze!
 Se anche Giorgio, che non faceva parte del clan, ha ancora un
 ricordo così vivido di questo fatto, vuol dire che fu importante
 e quindi che merita di essere ricordato.
 
 A pensarci bene, quanto eravamo avanti, noi della casina? Non
-c’era INTERNET, non c’era AMAZON, ma riuscimmo ad avere i
+c’era internet, non c’era Amazon, ma riuscimmo ad avere i
 prodotti consegnati nel nostro borgo, sperduto tra i monti. Un
 piccolo miracolo di cui ancora oggi vado fiero.
 

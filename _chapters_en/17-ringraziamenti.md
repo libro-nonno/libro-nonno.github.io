@@ -3,7 +3,7 @@ title: "Acknowledgments"
 order: 19
 ---
 
-My deepest thanks go to all the people mentioned in this book, who – directly or indirectly, willingly or not – played a part in the events I have recounted. Without them, many of these memories would never have come to life.
+My deepest thanks go to all the people mentioned in this book, who — directly or indirectly, willingly or not — played a part in the events I have recounted. Without them, many of these memories would never have come to life.
 
 A special thanks goes to my wife Piera. This year, 2025, we celebrated our fiftieth wedding anniversary: an important milestone, made up of highs and lows and many rewards. With her I have shared the most beautiful and meaningful memories of these fifty years: our wedding, our children and their academic and professional achievements, and the grandchildren who fill our lives with joy.
 
@@ -21,7 +21,7 @@ Pierluigi
 
 ![Drawn portrait of a poet crowned with laurel](/assets/img/28.png)
 
-We, your children, Linda and Filippo, allowed ourselves a small liberty: before printing, we wanted to add this thank you to the author. He is an exemplary father to us, and judging by the grandchildren’s enthusiasm, he is surpassing himself as a grandfather.
+We, his children, Linda and Filippo, allowed ourselves a small liberty: before printing, we wanted to add this thank you to the author. He is an exemplary father to us, and judging by the grandchildren’s enthusiasm, he is surpassing himself as a grandfather.
 
 Thank you, Dad. With all our love.
 

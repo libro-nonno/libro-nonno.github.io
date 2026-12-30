@@ -22,7 +22,7 @@ buoni rapporti. Fu così che Fernando ci raccontò che lui, quasi
 tutte le domeniche, riusciva ad assistere alle partite del Milan e
 dell’Inter, senza pagare il biglietto. “Se volete venire a trovarmi,
 posso fare entrare anche voi allo stadio e ci guardiamo insieme
-la partita dal settore posti distinti.” La cosa ci intrigava. Dopo
+la partita dal settore posti distinti”. La cosa ci intrigava. Dopo
 alcune discussioni, solo io e Flaviano ci trovammo d’accordo e
 decidemmo che saremmo andati a vedere la partita. Non fu per
 niente semplice. Bisognava innanzitutto ottenere il permesso
@@ -83,7 +83,7 @@ avventura, per ragazzi di 14 anni!
 
 Camilla, ora che hai appena compiuto 14 anni, proprio come il
 nonno quando ha fatto questa piccola pazzia, voglio darti un
-consiglio da nonno, (diventato più saggio o quasi). Quella corsa
+consiglio da nonno (diventato più saggio o quasi). Quella corsa
 a Milano, con tutte le sue emozioni e un po’ di incoscienza, non la
 rifarei più, anche se la passione per il Milan era vera e forte.
 Quindi, Camillina goditi la tua età, segui i tuoi sogni, ma sii
@@ -92,12 +92,12 @@ te.
 
 </div>
 
-## Incidente in vespa
+## Incidente in Vespa
 
 Io e il mio compagno Giuseppe frequentavamo la quarta superiore.
 Era un giovedì di maggio, l’unico giorno di scuola con il
 pomeriggio libero così decidemmo di concederci una breve gita
-al lago. In sella alla bella vespa 125 bianca di Giuseppe
+al lago. In sella alla bella Vespa 125 bianca di Giuseppe
 percorrevamo le strade di Brescia in direzione di Iseo. Io,
 seduto dietro, cercai di accendere una sigaretta. Non era
 semplice e, durante quel tentativo, un pensiero mi salì alla
@@ -128,7 +128,7 @@ Il conducente e il passeggero dell’auto che ci aveva investiti,
 avendomi visto volare davanti a loro, scesero immediatamente
 e corsero verso di me per sincerarsi che non mi fossi fatto male,
 trascurando il povero Giuseppe che giaceva a terra, vicino alla
-sua vespa e che aveva avuto la peggio e dovette poi andare al
+sua Vespa e che aveva avuto la peggio e dovette poi andare al
 pronto soccorso. A cose finite, mi trovai a riflettere su alcune
 cose da cui ero rimasto molto impressionato: il presentimento
 che un’auto avrebbe invaso l’incrocio senza rispettare lo stop;
@@ -221,7 +221,7 @@ ma ci sembrò interessante. Eravamo un bel gruppetto e
 occupammo i posti centrali delle prime file.
 
 Ad un tratto, il silenzio determinato dalla suspense di una
-scena, fu rotto da un rumore forte e prolungato, nella sala:
+scena fu rotto da un rumore forte e prolungato, nella sala:
 “Prrrrrrrrrrrrr….!”.
 
 Sì, una forte scorreggia aveva improvvisamente spezzato tutta
@@ -269,7 +269,7 @@ vidi avvicinarsi un uomo alto in toga nera. Pensai fosse un prete
 e gli chiesi: “Mi scusi, padre, mi potrebbe indicare come
 raggiungere l’aula magna?”. Lui sorrise divertito e con
 gentilezza mi indicò la strada. Mi resi conto un po’ in ritardo
-che, sebbene mi trovassi all’università Cattolica, quell’uomo
+che, sebbene mi trovassi all’Università Cattolica, quell’uomo
 non era un religioso, bensì un docente.
 
 Finalmente, raggiunsi l’aula e riuscii ad assistere alla
@@ -297,7 +297,7 @@ anche Mario Capanna, che già allora si faceva notare per le sue
 accese contestazioni, tanto da essere espulso dall’Ateneo e
 costretto a lasciare il collegio. Graziano preferì intraprendere la
 via dell’insegnamento nel liceo classico; fu assistente di lingua
-latina all’università Cattolica e autore di varie pubblicazioni,
+latina all’Università Cattolica e autore di varie pubblicazioni,
 soprattutto in latino, ed anche sul dialetto di Bagolino. Per 15
 anni fu preside dell’Istituto V. Gambara, a Brescia, che, negli anni
 della sua dirigenza, diventò la scuola più grande della
@@ -308,7 +308,7 @@ Lombardia per numero di studenti.
 ## Il raccomandato
 
 La raccomandazione non può mai essere una cosa lusinghiera
-di cui vantarsi. Chi ne abbia fruito, cerca di tenerlo per sé e non
+di cui vantarsi. Chi ne abbia fruito cerca di tenerlo per sé e non
 vuole parlarne con nessuno, a meno che…
 
 Durante il servizio militare a Cecchignola, Roma, arrivò il

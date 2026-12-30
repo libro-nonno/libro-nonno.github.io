@@ -12,7 +12,7 @@ Flavio si occupava della parte elettrica dell’impianto e, a quanto pareva, que
 
 Durante la sua permanenza in Francia, Flavio conobbe Françoise, una bella ragazza del posto. I due si fidanzarono e, senza perdere troppo tempo, decisero di sposarsi.
 
-La data fu fissata per agosto del 1968 e il matrimonio si sarebbe celebrato nel paese di lei, Bully-les-Mines, dipartimento del Passo di Calais, nella regione dell’alta Francia. A quel punto, a noi non rimase che fare le valigie e trasferire temporaneamente tutta la famiglia nel nord della Francia.
+La data fu fissata per agosto del 1968 e il matrimonio si sarebbe celebrato nel paese di lei, Bully-les-Mines, dipartimento del Passo di Calais, nella regione dell’Alta Francia. A quel punto, a noi non rimase che fare le valigie e trasferire temporaneamente tutta la famiglia nel nord della Francia.
 
 Papà e Graziano si fermarono soltanto due o tre giorni, giusto il tempo della cerimonia e del pranzo di nozze. Io, Angiolino, Annamaria e mamma Ernesta, invece, ci concedemmo una settimana intera. Una vera vacanza francese.
 

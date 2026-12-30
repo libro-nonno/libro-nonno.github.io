@@ -39,7 +39,7 @@ Durante la cena, si rideva e scherzava, ma c’era anche
 preoccupazione. Francesco Colombo, ragazzo brillante ma noto
 per scarso autocontrollo, cominciò ad agitarsi e lo fece a modo
 suo, da vero intrattenitore, suscitando le risate del gruppo.
-Graziella che lo conosceva bene, chiese alla cameriera di venire
+Graziella, che lo conosceva bene, chiese alla cameriera di venire
 al nostro tavolo e di comunicare, per scherzo, che la strada per
 Bagolino era interrotta per la caduta di una valanga e
 difficilmente saremmo riusciti a partire il giorno seguente. La
@@ -86,7 +86,7 @@ varchi in mezzo agli ammassi di neve delle valanghe così da
 rendere possibile attraversare i punti più critici a piedi o con la
 motoslitta. Grazie al trasporto con la motoslitta, Graziella,
 Loredana, Mariangela e Piera furono in grado di lasciare il
-villaggio e raggiungere Valle Dorizzo. Da li, su una camionetta
+villaggio e raggiungere Valle Dorizzo. Da lì, su una camionetta
 dei carabinieri, raggiunsero Bagolino e con i mezzi pubblici
 proseguirono verso casa a Burago. Io, Colombo, Claudio con la
 moglie Bambi e la figlioletta Lisa fummo costretti a restare, in
@@ -206,7 +206,7 @@ Non proprio una piacevole sorpresa. Avevo già versato un
 anticipo, così mi adattai, in attesa di trovare di meglio. La
 stanza era da spartire con un napoletano, trasferitosi da poco,
 che faceva il postino. Una persona gioviale, piacevole ma capii
-in fretta, che era meglio mantenere un po’ le distanze. Nella
+in fretta che era meglio mantenere un po’ le distanze. Nella
 stanza, condividevamo anche l’armadio dei vestiti. Un giorno,
 volendo andare a casa della mia fidanzata, e volendomi
 presentare in ordine, cercai la camicia elegante, quella delle
@@ -222,10 +222,10 @@ Arrivato a casa di Piera, scesi dalla mia Dyane con l’aria sicura
 di chi sa di star bene! Piera mi accolse col suo solito bel sorriso,
 ma più mi avvicinavo a lei e più il sorriso si spegneva per lasciar
 posto via via ad un’espressione di incredulità, di serietà quasi
-minacciosa. Seguì una raffica di domande: “dove l’hai
-comprato?”; “quando l’hai comprato?”; “quanto l’hai pagato?” e
+minacciosa. Seguì una raffica di domande: “Dove l’hai
+comprato?”; “Quando l’hai comprato?”; “Quanto l’hai pagato?” e
 così via… Sono certo che la domanda più importante, anche se
-non pronunciata fu: “come hai osato, senza il mio permesso?”.
+non pronunciata, fu: “Come hai osato, senza il mio permesso?”.
 Al termine, un ordine netto che non ammetteva repliche:
 “Portalo subito indietro!”. Cercai di spiegarle che era stata
 un’occasione, che il maglione non era poi così male, inventai
@@ -284,7 +284,7 @@ poliziotto con la paletta rossa in mano.
 Mi fermai, consapevole di averla combinata grossa: divieto di
 sorpasso, superamento della linea continua, forse anche
 eccesso di velocità. L’euforia per l’ottimo pranzo e per la bella
-giornata, svanì in un istante e pensai alle inevitabili
+giornata svanì in un istante e pensai alle inevitabili
 conseguenze.
 
 “Libretto e patente, prego” furono le parole del poliziotto.

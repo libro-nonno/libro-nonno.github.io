@@ -13,7 +13,7 @@ volare può significare molte cose diverse. Eccone due esempi.
 
 Mia moglie Piera scoprì casualmente, forse alla macchina del
 caffè, durante una pausa di lavoro, che un collega che lavorava
-nell’ ufficio vicino al suo era un pilota di aerei e di tanto in tanto,
+nell’ufficio vicino al suo era un pilota di aerei e di tanto in tanto,
 per mantenere attivo il brevetto che richiede un numero
 minimo di ore di volo annuali, offriva ad amici e colleghi la
 possibilità di volare con lui a costi contenuti. Piera me ne parlò
@@ -33,7 +33,7 @@ Salimmo a bordo: io accanto al pilota, la famiglia dietro.
 Partimmo. Notai un trattore che tagliava l’erba vicino alla pista
 e, per alleggerire la tensione, feci una battuta al pilota sul fatto
 che il trattore sembrava più veloce dell’aereo. Lui mi spiegò che
-quell’ultraleggero decollava a circa ottanta km orari.
+quell’ultraleggero decollava a circa ottanta chilometri orari.
 Effettivamente, dopo poco, l’aereo si alzò ondeggiando e ci
 trovammo proprio sopra il cimitero di Bresso! “Speriamo di
 allontanarci in fretta” pensai tra me. Presto raggiungemmo la
@@ -71,7 +71,7 @@ un po’ di apprensione.
 
 ![Un piccolo aereo acrobatico bianco e rosso sulla pista](/assets/img/15.png)
 
-Il pilota mi diede alcune indicazioni e informazioni sul volo; Da
+Il pilota mi diede alcune indicazioni e informazioni sul volo; da
 quel momento, saremmo stati collegati solo via radio. Mi
 chiese se fossi pronto e, ottenuta la mia risposta affermativa
 partimmo. L’aereo prese velocità e in pochi secondi decollò.
@@ -83,12 +83,12 @@ acrobazie, rotazioni, perdite di quota improvvise, risalite
 verticali, picchiate, giri della morte. Lo stress fisico era enorme
 e avvertii anche un senso di nausea. Di tanto in tanto il pilota
 mi chiedeva come stavo; io cercavo di resistere, ma non vedevo
-l’ora di tornare con i piedi per terra. Alla fine il pilota, mi
-comunicò che il nostro giro era terminato ma che, essendoci
+l’ora di tornare con i piedi per terra. Alla fine il pilota mi comunicò
+che il nostro giro era terminato ma, essendoci
 pochi partecipanti dopo di me, mi chiese se volessi proseguire
 ancora un altro po’. Non so se volesse scherzare. “No, no, no!
 Grazie. È stato bello ma a me basta così. Lascio volentieri il
 posto ad altri…” Ci volle un po’ di tempo prima che lo stomaco,
 messo sottosopra, tornasse a posto e che potessi tornare a
 sorridere. Se dovessi riassumere quell’esperienza in due parole
-direi: “sono sopravvissuto!”.
+direi: “Sono sopravvissuto!”.

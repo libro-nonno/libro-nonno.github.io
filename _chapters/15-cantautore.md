@@ -42,7 +42,7 @@ Rispolverai il motivetto e provai ad associare le parole, in
 inglese. Pian piano la canzone prese forma.
 
 La cantavo ad alta voce anche quando andavo al golf “con la mia
-vespa special che toglie i problemi…” (C. Cremonini), tanto
+Vespa special che toglie i problemi…” (C. Cremonini), tanto
 sotto il casco non mi sentiva nessuno!
 
 Finalmente la canzone mi sembrò pronta. Filippo e Riccardo
@@ -52,7 +52,7 @@ cantarla insieme.
 
 Due volte la settimana ci trovavamo tutti insieme per le prove.
 A chi conosceva un po’ l’inglese venne consegnato il testo
-originale, agli altri quella tradotta foneticamente in italiano.
+originale, agli altri quello tradotto foneticamente in italiano.
 Mia nuora Silvia dirigeva il coro. Le prove andarono bene, il
 brano risultava gradevole.
 

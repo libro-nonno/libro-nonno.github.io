@@ -37,7 +37,7 @@ Infatti volle chiarire subito che non si sarebbe fatta attività
 fisica all’esterno durante la sua ora, almeno fino a primavera
 inoltrata; cioè niente corse, niente movimento, niente partite a
 calcio, niente ginnastica. Tutte queste attività sarebbero state
-sostituite da educazione civica e educazione stradale.
+sostituite da educazione civica ed educazione stradale.
 Passammo la maggior parte del tempo a disegnare e colorare
 cartelli stradali.
 
@@ -48,7 +48,7 @@ professoressa.
 
 Forse fu questo elemento che portò l’insegnante a rivolgersi a
 noi studenti con frasi spesso poco cortesi e addirittura
-all’insulto. “Siete, dei rospi. State zitti. Incivili” Questa una delle
+all’insulto. “Siete dei rospi. State zitti. Incivili”. Questa era una delle
 frasi con cui si rivolse alla classe sin dalle prime lezioni.
 
 Una

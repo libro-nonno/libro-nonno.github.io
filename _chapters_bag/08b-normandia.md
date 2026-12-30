@@ -28,7 +28,7 @@ Pó l’é reà dä mangià. E gliò, fenälmént, lä lènguä l’é mìä st�
 
 L’edèä lä mé pläzìdä sé tat che ò desidì dé copiàlä. Agn dòpo, ò mätìde-è poà mé dèle bòse dèl an dé nàsetä dèi mé fiöi, Filippo e Linda, cón l’entensiù dé destopàle ön dé, én önä gràndä ocäziù.
 
-Pecà -o pèr fortünä- lé ocäziù speciài i-é stàde sé tate che enciö chèle bòse lé ghé plö. Pèr bùnä pas dèi entändedùr.
+Pecà – o pèr fortünä – lé ocäziù speciài i-é stàde sé tate che enciö chèle bòse lé ghé plö. Pèr bùnä pas dèi entändedùr.
 
 Ensömä, l’é stàdä ’nä bèlä zornàdä che l’é defìsel dä desmontägà.
 

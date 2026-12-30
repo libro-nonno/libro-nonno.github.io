@@ -21,7 +21,7 @@ capo?
 Gli consigliai di parlarne, cercando il momento giusto, magari
 dicendo che voleva controllare il flusso d’aria del
 condizionatore, che a volte era troppo freddo e fastidioso.
-Vicino a noi c’era anche Maurizio, ingegnere napoletano, e Ezio
+Vicino a noi c’era anche Maurizio, ingegnere napoletano, ed Ezio
 volle consultarsi anche con lui, sperando in un consiglio più
 fantasioso.
 
@@ -31,7 +31,7 @@ forse non l’aveva nemmeno notato. Ezio, temendo di perdere
 l’aumento che aspettava da parecchio tempo, decise di parlare
 col capo. Entrò nel suo ufficio e lo vedemmo parlare e
 gesticolare senza però sentire cosa si dicessero. Dopo alcuni
-minuti, Ezio uscì con aria più rilassata. “Che t’ha detto”, chiese
+minuti, Ezio uscì con aria più rilassata. “Che t’ha detto?”, chiese
 subito Maurizio. Ezio, con un sorriso appena accennato,
 rispose: “Esuberanti questi napoletani!”, lasciando intendere a
 Maurizio che ci fosse stato uno scambio di persona. Non era
@@ -154,7 +154,7 @@ La formula potrebbe suscitare qualche perplessità in chi veda
 acquisti e vendite come parti con interessi contrapposti ma in
 realtà, la formula era nata dall’idea di migliorare i rapporti con
 i fornitori creando un clima di reciproco vantaggio. Questa
-breve premessa spiega, il bel clima che si respirava
+breve premessa spiega il bel clima che si respirava
 nell’ambiente di lavoro. Il tennis mi piaceva e il torneo
 rappresentava l’occasione per riprendere a giocare. Entrai a far
 parte del comitato organizzativo desideroso di contribuire al
@@ -183,7 +183,7 @@ Batte l’un, risponde l’altro; tira questo e poi quello<br>
 e ad un tratto arriva il bello.<br>
 Tira Enrico da dritto a manco e colpisce il capo al fianco.<br>
 Sotto shock per la gran botta, questi subito borbotta:<br>
-Ma che fà! Mi tira addosso? Non è mica ortodosso!<br>
+Ma che fa! Mi tira addosso? Non è mica ortodosso!<br>
 E brandisce la racchetta in chiaro segno di vendetta.<br>
 Resta fermo il suo compare che non sa più cosa fare.<br>
 Fermo e rigido come pinocchio; ecco, pumm! Colpito all’occhio!<br>
@@ -225,7 +225,7 @@ di cui riporto solo i versi iniziali:
 <blockquote>
 “Anche quest’oggi non è sereno e<br>
 e anche stavolta commenteremo.<br>
-Si, perché l’arte ha da seguir le sue tracce,<br>
+Sì, perché l’arte ha da seguir le sue tracce,<br>
 anche in presenza di velate minacce!…”
 </blockquote>
 </section>

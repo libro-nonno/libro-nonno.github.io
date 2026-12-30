@@ -5,7 +5,7 @@ order: 18
 
 <div lang="lmo" markdown="1">
 
-Cón chèsto cäpìtol mé fenés él mé löbär, ma l’é mìä dé chèst che öl parlà. L’é ön fat tròp frèsk pèr fa part dèi regòrcc. Magàre trä sik, dés… vint agn èl pöl das, chèi ch’èl sa?...
+Cón chèsto cäpìtol mé fenés él mé löbär, ma l’é mìä dé chèst che öl parlà. L’é ön fat tròp frèsk pèr fa part dèi regòrcc. Magàre trä sik, dés… vint agn èl pöl das, chèi ch’èl sa?…
 
 Pèr ädés öl ciöntà-sö lä miè espäriènsä dä äotùr: él löbär che ò scriì pèr lä miè “stréä picinìnä”, bèlä fés, Camilla, quànt lä gàä tri agn. L’é stàdä elè ä esperà töte lé stòrie dé chèl löbär. Él titól: “Giacomilla & la Strega Burlona” (Giacomilla e lä Stréä Matòlä).
 

@@ -3,7 +3,7 @@ title: "Into the Guinness World Records"
 order: 14
 ---
 
-One of those things you never imagine could happen to you and yet, here I am telling the story. In 2002 I was working for Cisco Systems, a company founded in 1984 in San Francisco, the city from which it takes its name and which also inspired its logo, a stylized representation of the Golden Gate Bridge. The company is a world leader in internet networking technologies and, at that time, the Italian branch employed around 700 people.
+One of those things you never imagine could happen to you and yet, here I am telling the story. In 2002 I was working for Cisco Systems, a company founded in 1984 in San Francisco, the city from which it takes its name and which also inspired its logo, a stylized representation of the Golden Gate Bridge.
 
 In September of that year, the annual company meeting was held to present the results and the plans for the new fiscal year. The meeting took place in Riccione. Among the various activities on the agenda, one stood out: something called “Operation Logo.” It was a team-building exercise involving all employees. The goal was ambitious: to attempt something that, if successful, would be entered into the Guinness World Records. The challenge required us to recreate the company logo using the physical participation of all employees, who would position themselves in an orderly pattern to reproduce the Cisco logo from above.
 

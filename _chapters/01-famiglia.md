@@ -30,8 +30,8 @@ un ottimismo forse eccessivo, alle cure di mio fratello Flavio,
 che di anni ne aveva appena sei.
 
 Flavio mi voleva bene, questo è certo. Ma la sua affidabilità
-lasciava decisamente a desiderare. Aveva l’abitudine — forse
-per gioco, forse per sentirsi grande — di lanciarmi in aria. Una
+lasciava decisamente a desiderare. Aveva l’abitudine – forse
+per gioco, forse per sentirsi grande – di lanciarmi in aria. Una
 volta, poi un’altra, e un’altra ancora. Sospeso nel vuoto per
 pochi attimi, ridevo, forse. Ma il gioco finì nel modo più
 prevedibile: un attimo di distrazione e… atterrai. Non so se con
@@ -56,7 +56,7 @@ del paese.
 Quel giorno, però, al ritorno pomeridiano, mamma notò
 qualcosa di strano: uno dei due cestini era ancora intatto.
 Chiese spiegazioni. Graziano si difese subito: lui la sua merenda
-l’aveva mangiata. E Flavio? “Non lo so, non l’ho visto all’asilo.”
+l’aveva mangiata. E Flavio? “Non lo so, non l’ho visto all’asilo”.
 Strano, molto strano.
 
 Flavio tornò a casa poco dopo, stanco e affamato. Mamma lo
@@ -70,7 +70,7 @@ nell’erba, a sonnecchiare sotto il cielo.
 
 “E da mangiare?” domandò mamma, perplessa. Flavio abbassò
 gli occhi e, con voce fievole, quasi colpevole, rispose: “Ho
-mangiato… le margherite.”
+mangiato… le margherite”.
 
 <div class="note" markdown="1">
 Mentre scrivevo questo episodio, cercando in internet
@@ -110,7 +110,7 @@ Ma Angiolino non rideva. Gli occhi gli si riempirono di lacrime
 e scoppiò in un pianto disperato. Mamma arrivò poco dopo,
 richiamata dalle sue urla. Non ricordo bene come finì la
 giornata. Ma una cosa la so: quel gesto, così meschino, ancora
-oggi mi brucia dentro. E sì, oggi riesco persino a sorriderne —
+oggi mi brucia dentro. E sì, oggi riesco persino a sorriderne –
 ma con un velo di rimorso che non mi ha mai lasciato davvero.
 
 ![Illustrazione: un bambino ride mentre il fratellino piange accanto al palloncino rosso](/assets/img/01.png)
@@ -120,7 +120,7 @@ ma con un velo di rimorso che non mi ha mai lasciato davvero.
 Annamaria frequentava le elementari ed aveva partecipato ad
 un concorso indetto internamente alla società Caffaro, per la
 quale lavorava il papà Sandro, riservato ai figli dei dipendenti.
-Non ricordo in cosa consistesse la prova, un tema, forse o un
+Non ricordo in cosa consistesse la prova, un tema, forse, o un
 disegno. La bella notizia fu che Annamaria era risultata
 vincitrice e quindi le era stato recapitato un pacco contenente
 molti articoli di cancelleria: matite, penne, gomme per
@@ -140,7 +140,7 @@ dichiaravano dispiaciuti, costernati, si scusavano tanto ma
 erano costretti a chiedere la restituzione del premio per
 consegnarlo alla vera vincitrice. Non sto a descrivere la
 reazione che ebbe il papà. Ricordo però che la sua esternazione
-si concluse più o meno con queste parole: “come si fa a chiedere
+si concluse più o meno con queste parole: “Come si fa a chiedere
 indietro il regalo ad una piccola bambina? Non è possibile!
 Piuttosto mi chiedano di pagarlo, mi trattengano i soldi dalla
 busta paga ma non possono chiedermi di farlo restituire a mia
@@ -174,7 +174,7 @@ servizio per interventi sulla linea elettrica. Alla fine, radio e
 telefono erano collegati. Graziano si occupò della parte
 “letteraria” dello scherzo.
 
-Il papà rientrato, dal lavoro, accese la radio. Ad un tratto, il
+Il papà, rientrato dal lavoro, accese la radio. Ad un tratto, il
 radiocronista richiamò l’attenzione degli ascoltatori: “Gentili
 radioascoltatori, interrompiamo la trasmissione per dare
 un’importante comunicazione: quest’oggi l’onorevole Pietro

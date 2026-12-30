@@ -32,7 +32,7 @@ mia mamma dover cambiare casa dopo tanti anni,
 rappresentava un evento decisamente traumatico ed
 evidentemente la professoressa Ginevra se ne rese conto
 quando ebbe occasione di parlare con lei. Fu così che la
-professoressa Ginevra, nell’ attesa di risposte, ebbe l’idea di
+professoressa Ginevra, nell’attesa di risposte, ebbe l’idea di
 recitare una novena per ottenere la grazia. Per nove giorni
 consecutivi, si presentò in casa nostra, di pomeriggio, per
 recitare preghiere scelte da lei, coinvolgendo tutti coloro che si
@@ -115,7 +115,7 @@ vide noi tre fratelli, in piedi e vestiti e chiese: “Siete già pronti?”.
 Quella domanda segnò la sua condanna a vittima sacrificale.
 
 Noi tre rispondemmo quasi contemporaneamente di sì, anzi, lo
-sollecitammo a sbrigarsi ad alzarsi aggiungendo: “sai che oltre
+sollecitammo a sbrigarsi ad alzarsi aggiungendo: “Sai che oltre
 una certa ora le trote non abboccano più!”. Angiolino si alzò in
 fretta e andò in bagno. Nel frattempo noi ci svestimmo e ci
 infilammo velocemente ciascuno nel proprio letto. Il povero

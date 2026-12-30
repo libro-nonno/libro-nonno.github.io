@@ -20,13 +20,13 @@ i professori potesse essere così traumatico.
 
 ## Geografia
 
-Cominciamo con geografia. La professoressa, (S. Mariarosa),
+Cominciamo con geografia. La professoressa (S. Mariarosa),
 alla fine dell’ora, ci disse che avrebbe interrogato già a partire
 dalla lezione successiva utilizzando le “cartine mute”
 dell’atlante. Io e Gianluigi ci rivolgemmo timidamente alla
 professoressa facendole presente che non avevamo con noi
 l’atlante. Ritenendo che non fosse richiesto, l’avevamo lasciato
-al nostro paese, Bagolino e ci sarebbero voluti alcuni giorni
+al nostro paese, Bagolino, e ci sarebbero voluti alcuni giorni
 affinché i nostri genitori ce lo potessero recapitare al convitto
 dove soggiornavamo. La professoressa prese nota, e ci disse
 che ci considerava giustificati. Tutto sembrava a posto.
@@ -113,8 +113,8 @@ Lo stesso prof. invece, con Marino, fu un po’ più generoso ma
 la situazione era diversa. Marino era stato chiamato alla
 lavagna per essere interrogato e fece sostanzialmente scena
 muta. Il prof. scrisse il voto sul registro e, rivolto a Marino,
-disse: ti ho dato due, 1 all’ andata (verso la lavagna) e 1 al
-ritorno (verso il banco). Qualcuno di noi rise, Marino no!
+disse: “Ti ho dato due, 1 all’andata (verso la lavagna) e 1 al
+ritorno (verso il banco)”. Qualcuno di noi rise, Marino no!
 
 ## Esame orale di maturità
 
@@ -125,7 +125,7 @@ quindi ero abbastanza tranquillo, per quanto si possa esserlo la
 
 Quel giorno resterà indelebile nella mia memoria anche perché
 coincise con un evento storico straordinario: l’allunaggio del
-modulo Eagle avvenuto alle 04.57, ora italiana. Ritenevo
+modulo Eagle avvenuto alle 04:57, ora italiana. Ritenevo
 quell’evento di enorme importanza e decisi di non perderlo. Mi
 alzai quindi alle quattro del mattino per seguire la diretta
 televisiva. Certo, l’orario non era dei più indicati per chi doveva

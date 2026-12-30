@@ -11,9 +11,9 @@ It was perfect; being reachable only by crossing the river made it even better, 
 
 ## The construction
 
-We worked with great enthusiasm the whole summer to bring our project to life. Little by little the casina took shape: a studio of about sixteen square meters built with beams and boards, with doors, windows, a concrete floor and a fireplace that would warm us and allow us to roast chestnuts in the cool autumn days. The furniture consisted of a wall shelf, a table and some chairs. You didn’t need the whole gang present to use the casina — anyone could go there with a friend. To signal our presence and be reached, we raised a white flag on a pole visible from certain points in town.
+We worked with great enthusiasm the whole summer to bring our project to life. Little by little the casina took shape: a studio of about sixteen square metres built with beams and boards, with doors, windows, a concrete floor and a fireplace that would warm us and allow us to roast chestnuts in the cool autumn days. The furniture consisted of a wall shelf, a table and some chairs. You didn’t need the whole gang present to use the casina — anyone could go there with a friend. To signal our presence and be reached, we raised a white flag on a pole visible from certain points in town.
 
-The place became a much-desired gathering spot, but also the subject of gossip. Many wondered what we did there and what secrets the refuge might hide. Even the parish priest spoke about the casina in one of his sermons, portraying it as a den of sin and its regulars as sinners – without ever having spoken to us directly.
+The place became a much-desired gathering spot, but also the subject of gossip. Many wondered what we did there and what secrets the refuge might hide. Even the parish priest spoke about the casina in one of his sermons, portraying it as a den of sin and its regulars as sinners — without ever having spoken to us directly.
 
 ## The cableway
 
@@ -23,7 +23,7 @@ After a few test runs the system passed inspection and we decided it could also 
 
 ![Vintage photo: a boy crosses the stream hanging from the cableway rope](/assets/img/06.png)
 
-## The carabinieri inspection
+## The Carabinieri inspection
 
 Word about the casina had spread and everyone had an opinion: some for it, some against it — so the local marshal of the Carabinieri decided to investigate and came to visit. Four or five of us were at the casina when the marshal and two officers appeared on the opposite bank. They said they were there to carry out an inspection and asked us not to move — but they didn’t know how to cross the river. We immediately helped: one of us hopped over the stones and showed them the way, then they crossed.
 
@@ -41,9 +41,9 @@ It took a long time, and when it was time to go home, I put it on even though it
 
 ## The teachers’ visit
 
-The casina was no longer a secret. Its name circulated in town and even our teachers were curious. Some third-year teachers were so interested by our description that we invited them to visit. They gladly accepted. On the agreed day we were all excited and ready to receive such important guests. The cableway had been checked in every detail and worked perfectly. From the riverbank you could barely make out the casina, hidden by willows, and the teachers were impressed. We ferried them one by one in the cabin hung on the cable; though initially hesitant, no one refused the crossing — perhaps that adventurous trip made the teachers feel a bit like kids again.
+The casina was no longer a secret. Its name circulated in town and even our teachers were curious. Some third-year teachers were so interested in our description that we invited them to visit. They gladly accepted. On the agreed day we were all excited and ready to receive such important guests. The cableway had been checked in every detail and worked perfectly. From the riverbank you could barely make out the casina, hidden by willows, and the teachers were impressed. We ferried them one by one in the cabin hung on the cable; though initially hesitant, no one refused the crossing — perhaps that adventurous trip made the teachers feel a bit like kids again.
 
-The Handicrafts/Technical Studies teacher went first, followed by the French, math and art teachers. The literature teacher, an older woman, declined the invitation.
+The Technical Application teacher went first, followed by the French, math and art teachers. The literature teacher, an older woman, declined the invitation.
 
 Once at the casina, the teachers were clearly astonished; they hadn’t expected such a well-made and well-finished structure. They asked many questions about how we had built it and how we intended to use it. We lit the fireplace to make tea, offered some drinks, and the visit ended amid compliments. We then escorted the teachers back to town. When third-year exam results were posted, the casina crew proudly found a straight TEN in Technical Application — a sweet vindication against many detractors.
 

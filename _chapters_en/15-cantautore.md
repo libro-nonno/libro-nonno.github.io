@@ -3,7 +3,7 @@ title: "Singer-songwriter"
 order: 17
 ---
 
-Who would have thought it? Even at the age of 65, one can become a singer-song writer.
+Who would have thought it? Even at the age of 65, one can become a singer-songwriter.
 
 Linda and Paul had just gotten married in May 2014 in Richmond, England, with a civil ceremony reserved for close relatives. The main celebration, with many friends and extended family, would be held later in Italy — in the church of our village, in August — followed by the wedding lunch in Oreno.
 
@@ -35,10 +35,10 @@ After that brief introduction, I invited the musicians and singers to join me. A
 
 Linda couldn’t hold back a few tears of emotion. The song ended with the words: “… All together we wish you happiness,” followed by a warm round of applause from all the guests.
 
-It’s truly the case to say: A perfect first take! Which also remained the only one…
+It really must be said: a perfect first take! Which also remained the only one…
 
 <div class="note" markdown="1">
-My heartfelt thanks to everyone who contributed to the performance of the song: Riccardo and Filippo for the musical arrangement; and for the choir. — Anna, Chiara, Marco, Mario, Paola, Martina, Penny, Graziella, Riccardo, Antonio, Mariangela, Piera, Silvia, Filippo, Camilla and Giacomo.
+My heartfelt thanks to everyone who contributed to the performance of the song: Riccardo and Filippo for the musical arrangement; and for the choir, Anna, Chiara, Marco, Mario, Paola, Martina, Penny, Graziella, Riccardo, Antonio, Mariangela, Piera, Silvia, Filippo, Camilla and Giacomo.
 </div>
 
 ![Grandpa singing into the microphone next to the guitarist at the wedding reception](/assets/img/25.png)

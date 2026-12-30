@@ -24,19 +24,19 @@ eravamo recati al lavoro. A fine giornata, sarebbe bastato
 caricare il tutto sulla nostra Dyane e partire per la montagna.
 
 In tarda mattinata, squillò il telefono sulla mia scrivania: “Ciao,
-sono Piera; come stai? Volevo farti una proposta: Cosa ne dici
+sono Piera; come stai? Volevo farti una proposta: cosa ne dici
 se invece di andare a Bagolino andassimo a Parigi?” Neanche il
 tempo di capire cosa mi stesse dicendo e proseguì senza
 nemmeno darmi il tempo di reagire. “Sono stata all’ufficio
 viaggi. Ci sarebbe un treno diretto, Milano-Parigi, con partenza
-alle 23 e arrivo domani mattina.” “Ma…” è tutto ciò che riuscii a
+alle 23 e arrivo domani mattina”. “Ma…” è tutto ciò che riuscii a
 obiettare perché Piera continuò a raffica: “Ho già parlato con
 Mariangela (la sorella) e ci può accompagnare in stazione. Può
 anche procurarci dei franchi francesi nella banca vicino al suo
 ufficio”. Non riuscii proprio a parlare, in evidente stato di
 shock. Piera proseguì: “Possiamo alloggiare all’Hotel
-Chévreuse, poco distante dalla Tour Eiffel. Rosaria, -una nostra
-amica- mi ha detto che l’hotel è molto carino ed economico.
+Chevreuse, poco distante dalla Tour Eiffel. Rosaria – una nostra
+amica – mi ha detto che l’hotel è molto carino ed economico.
 L’ufficio viaggi ha già verificato e ci sono camere disponibili,
 però bisogna prenotare in fretta”.
 
@@ -82,7 +82,7 @@ imbarazzo, decisi di confessare lo scambio di cappotti
 buttandola sul ridere. Infatti ottenne l’effetto desiderato: i
 colleghi risero divertiti e mi rivolsero una serie di battute:
 “Monsieur, quel manteau! C’est très chic sur vous! La coupe
-italienne! (Monsieur, che cappotto! Ti sta davvero bene! Che
+italienne! (Monsieur, che cappotto! Le sta davvero bene! Che
 bel taglio italiano!)” e così via, per tutta la serata e nei giorni
 successivi.
 

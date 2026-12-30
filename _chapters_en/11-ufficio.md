@@ -9,13 +9,13 @@ In the office where I worked, thanks to the fact that everyone was young, the at
 
 I advised him to talk about it, choosing the right moment, perhaps by saying that he had wanted to check the airflow from the air conditioner, which was sometimes too cold and annoying. Nearby was Maurizio, a Neapolitan engineer, and Ezio asked him too, hoping for a more imaginative suggestion.
 
-Maurizio tried to reassure him by downplaying the whole thing and adding that our boss—who had serious eyesight problems—might not even have noticed. Still worried about losing the salary raise he had been expecting for quite some time, Ezio decided to talk to the boss. He walked into his office, and we could see him talking and gesturing, though we couldn’t hear what was being said. A few minutes later, Ezio came out looking more relaxed. “What did he say?” Maurizio asked immediately. Ezio, with a faint smile, replied: “These Neapolitans are so exuberant!” — implying that the boss had mistaken Maurizio for the culprit. Of course, it wasn’t true, but Maurizio reacted instantly: “Eh no! I won’t have it! I’m going straight in there to say it wasn’t me!” We stopped him just in time, and that was the end of it — amid our loud laughter. Yes, perceptions can change depending on who…
+Maurizio tried to reassure him by downplaying the whole thing and adding that our boss — who had serious eyesight problems — might not even have noticed. Still worried about losing the salary raise he had been expecting for quite some time, Ezio decided to talk to the boss. He walked into his office, and we could see him talking and gesturing, though we couldn’t hear what was being said. A few minutes later, Ezio came out looking more relaxed. “What did he say?” Maurizio asked immediately. Ezio, with a faint smile, replied: “These Neapolitans are so exuberant!” — implying that the boss had mistaken Maurizio for the culprit. Of course, it wasn’t true, but Maurizio reacted instantly: “Eh no! I won’t have it! I’m going straight in there to say it wasn’t me!” We stopped him just in time, and that was the end of it — amid our loud laughter. Yes, perceptions can change depending on who…
 
 ## The exact time committee
 
 At the time, the first quartz watches had just appeared on the market. Ezio was the first in our office to buy one, a Seiko from the renowned Japanese brand. I have two passions I can hardly resist: watches and fountain pens. I liked Ezio’s watch a lot and, with my wife’s permission and my mother-in-law’s help, I bought the same model for my birthday.
 
-Ezio and I, proudly wearing those precious timepieces on our wrists, showed them off no small amount to our colleagues. Our friend Marco didn’t want to be left behind and bought the same model, but with a gold-coloured dial, just to stand out.
+Ezio and I, proudly wearing those precious timepieces on our wrists, showed them off quite a bit to our colleagues. Our friend Marco didn’t want to be left behind and bought the same model, but with a gold-coloured dial, just to stand out.
 
 The three watches were beautiful, elegant, and extraordinarily precise. Every day we checked the time together, delighted with our purchase.
 
@@ -88,7 +88,7 @@ His partner stands there, stiff and stuck, not knowing what to do — poor luck.
 Like Pinocchio, frozen tight… then whack! he’s hit right in the sight!<br>
 Down he falls, upon the ground, just like soldiers battle-bound.<br>
 The rivals laugh in sheer delight, thinking, ‘We’ll win this match tonight!’<br>
-Then raindrops fall from heaven’s door<br>
+Then raindrops fall from heaven’s door,<br>
 our heroes hit the showers once more.”*
 </blockquote>
 </section>
