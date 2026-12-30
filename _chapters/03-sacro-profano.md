@@ -31,14 +31,18 @@ perché la corrispondenza avveniva solo attraverso la posta. Per
 mia mamma dover cambiare casa dopo tanti anni,
 rappresentava un evento decisamente traumatico ed
 evidentemente la professoressa Ginevra se ne rese conto
-quando ebbe occasione di parlare con lei. Fu così che la
+quando ebbe occasione di parlare con lei.
+
+Fu così che la
 professoressa Ginevra, nell’attesa di risposte, ebbe l’idea di
 recitare una novena per ottenere la grazia. Per nove giorni
 consecutivi, si presentò in casa nostra, di pomeriggio, per
 recitare preghiere scelte da lei, coinvolgendo tutti coloro che si
 trovavano in casa a quell’ora. Io cercai di essere sempre
 puntuale e alla fine le preghiere furono esaudite: di lì a poco si
-poteva cominciare a organizzare il trasloco. Terminate le
+poteva cominciare a organizzare il trasloco.
+
+Terminate le
 preghiere, la professoressa Ginevra si intratteneva volentieri a
 scambiare quattro chiacchiere con noi e fu l’inizio di una
 piacevole relazione con la nostra famiglia. Se non fosse stata

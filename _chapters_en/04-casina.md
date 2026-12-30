@@ -19,7 +19,11 @@ The place became a much-desired gathering spot, but also the subject of gossip. 
 
 Crossing the river was a huge obstacle. The place we had chosen could only be reached on foot by a long path. Transporting all the materials along that trail would have been unthinkable, so we decided to string a metal cable between the two banks. The cable was laid and secured and could be used to haul materials for the casina.
 
-After a few test runs the system passed inspection and we decided it could also be used to carry people. Initially we used a simple but effective system: a crossbar attached to the pulley hook that you gripped with both hands, and in a few seconds you were on the other side. What a thrill! No harness, the water flowing beneath us. Even though Gianluigi had watched many crossings, he was fearful and very hesitant to try it. We pressured him a lot and finally convinced him to try. Bent at the knees, he closed his eyes and — instead of letting himself glide along the cable — he gave an upward push so the pulley came off the wire and he fell straight down like a stone. Splash! We heard the loud slap of a belly-flop and burst out laughing. It was nothing serious — Gianluigi simply had to let his clothes dry. It didn’t take long before the cableway was completed, equipped with a crate sturdy enough to carry people too.
+After a few test runs the system passed inspection and we decided it could also be used to carry people. Initially we used a simple but effective system: a crossbar attached to the pulley hook that you gripped with both hands, and in a few seconds you were on the other side. What a thrill! No harness, the water flowing beneath us.
+
+Even though Gianluigi had watched many crossings, he was fearful and very hesitant to try it. We pressured him a lot and finally convinced him to try. Bent at the knees, he closed his eyes and — instead of letting himself glide along the cable — he gave an upward push so the pulley came off the wire and he fell straight down like a stone. Splash! We heard the loud slap of a belly-flop and burst out laughing.
+
+It was nothing serious — Gianluigi simply had to let his clothes dry. It didn’t take long before the cableway was completed, equipped with a crate sturdy enough to carry people too.
 
 ![Vintage photo: a boy crosses the stream hanging from the cableway rope](/assets/img/06.png)
 

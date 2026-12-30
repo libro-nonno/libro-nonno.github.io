@@ -83,7 +83,9 @@ acrobazie, rotazioni, perdite di quota improvvise, risalite
 verticali, picchiate, giri della morte. Lo stress fisico era enorme
 e avvertii anche un senso di nausea. Di tanto in tanto il pilota
 mi chiedeva come stavo; io cercavo di resistere, ma non vedevo
-l’ora di tornare con i piedi per terra. Alla fine il pilota mi comunicò
+l’ora di tornare con i piedi per terra.
+
+Alla fine il pilota mi comunicò
 che il nostro giro era terminato ma, essendoci
 pochi partecipanti dopo di me, mi chiese se volessi proseguire
 ancora un altro po’. Non so se volesse scherzare. “No, no, no!

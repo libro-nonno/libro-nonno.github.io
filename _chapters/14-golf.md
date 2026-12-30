@@ -97,7 +97,9 @@ Eravamo io, Luciano, Gianpiero e Giorgio. Capitava spesso di
 giocare insieme ed eravamo tutti, più o meno, allo stesso livello
 di gioco. La buona compagnia migliora la prestazione di tutti.
 Giocammo discretamente bene e arrivammo alla buca 5, la più
-lunga, dove si usa il driver o il legno 3. Sentendomi in forma,
+lunga, dove si usa il driver o il legno 3.
+
+Sentendomi in forma,
 optai per il legno 3. Feci due movimenti di prova e tirai un colpo
 che sembrava ben riuscito. La pallina volò, atterrò sul green,
 cominciò a rotolare ed eccola scomparire. “È in buca, è in buca!”
@@ -105,6 +107,7 @@ esclamarono i compagni complimentandosi. Anch’io avevo
 seguito il volo e avevo la convinzione che fosse entrata. Esultai
 e non riuscii a trattenere l’urlo di gioia. Battei cinque con tutti
 e mi affrettai a raccogliere quella benedetta pallina!
+
 Straordinariamente, avevo fatto hole in one anche l’anno
 precedente, sulla stessa buca. Incredibile ma vero. Con il
 cellulare scattai una foto ai miei “testimoni”. Uno di loro la

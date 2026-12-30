@@ -76,7 +76,9 @@ anche per il passaggio delle persone. Inizialmente utilizzammo
 un sistema rudimentale ma efficace: un bastone trasversale al
 gancio della carrucola, impugnato con entrambe le mani e in
 pochi secondi eri dall’altra parte del fiume. Una figata! Nessuna
-imbragatura e l’acqua che scorreva sotto di noi. Nonostante
+imbragatura e l’acqua che scorreva sotto di noi.
+
+Nonostante
 avesse assistito a numerosi attraversamenti da parte nostra,
 Gianluigi era timoroso e molto titubante ad usare quel mezzo
 di trasporto. Insistemmo molto e alla fine si lasciò convincere a
@@ -85,7 +87,9 @@ lasciarsi scivolare appeso alla fune, diede una spinta verso
 l’alto col risultato che la carrucola si staccò dalla corda
 metallica e lui cadde dritto, a piombo, come un sasso. Splash!…
 Udimmo il rumore di un tuffo con “spanciata” e tutti noi
-presenti a… spanciarci dalle risate. Non fu niente di grave.
+presenti a… spanciarci dalle risate.
+
+Non fu niente di grave.
 Gianluigi dovette solo lasciare asciugare i vestiti. In poco tempo
 riuscimmo a completare la teleferica dotandola di un cassone
 con cui trasportare agevolmente anche le persone oltre che

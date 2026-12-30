@@ -207,7 +207,9 @@ anticipo, così mi adattai, in attesa di trovare di meglio. La
 stanza era da spartire con un napoletano, trasferitosi da poco,
 che faceva il postino. Una persona gioviale, piacevole ma capii
 in fretta che era meglio mantenere un po’ le distanze. Nella
-stanza, condividevamo anche l’armadio dei vestiti. Un giorno,
+stanza, condividevamo anche l’armadio dei vestiti.
+
+Un giorno,
 volendo andare a casa della mia fidanzata, e volendomi
 presentare in ordine, cercai la camicia elegante, quella delle
 occasioni speciali. Nulla, la camicia era sparita. Evidentemente
@@ -218,6 +220,7 @@ Senza pormi troppe domande, senza esitazioni, lo indossai.
 Non mi rimaneva che correre da Piera e farle la bella sorpresa.
 Anche a me che non avevo proprio gusto nel vestire, quel
 maglione appariva davvero kitsch, pacchiano, dozzinale.
+
 Arrivato a casa di Piera, scesi dalla mia Dyane con l’aria sicura
 di chi sa di star bene! Piera mi accolse col suo solito bel sorriso,
 ma più mi avvicinavo a lei e più il sorriso si spegneva per lasciar
@@ -231,7 +234,9 @@ Al termine, un ordine netto che non ammetteva repliche:
 un’occasione, che il maglione non era poi così male, inventai
 delle scuse ma lei non voleva sentir ragione. Dopo interminabili
 minuti di finzione e di scambio di battute tra me e Piera, spiegai
-come erano andate davvero le cose e si risolse tutto. Quanto al
+come erano andate davvero le cose e si risolse tutto.
+
+Quanto al
 napoletano, quando gli dissi che, non trovando la mia camicia,
 avevo preso il suo maglione, mi rispose divertito: “Va-bbuono
 guagliò!..”.

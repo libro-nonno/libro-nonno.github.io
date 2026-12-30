@@ -138,14 +138,18 @@ graduatoria dei premiati e di conseguenza Annamaria non era
 risultata vincitrice del concorso. I funzionari della società si
 dichiaravano dispiaciuti, costernati, si scusavano tanto ma
 erano costretti a chiedere la restituzione del premio per
-consegnarlo alla vera vincitrice. Non sto a descrivere la
+consegnarlo alla vera vincitrice.
+
+Non sto a descrivere la
 reazione che ebbe il papà. Ricordo però che la sua esternazione
 si concluse più o meno con queste parole: “Come si fa a chiedere
 indietro il regalo ad una piccola bambina? Non è possibile!
 Piuttosto mi chiedano di pagarlo, mi trattengano i soldi dalla
 busta paga ma non possono chiedermi di farlo restituire a mia
 figlia! Sentirò il mio capo e sentirò anche il direttore! È una
-crudeltà! È orribile!”. La mamma Ernestina non proferì parola
+crudeltà! È orribile!”.
+
+La mamma Ernestina non proferì parola
 per non rendere il clima ancor più pesante. Io e Angiolino in
 silenzio. Graziano e Flavio? Irruppero all’improvviso dalla
 stanza attigua, al grido: “È stato uno scherzo! Ci siete cascati!
@@ -190,7 +194,9 @@ Finalmente! Era ora! Adesso sì, le cose cambieranno! E via
 dicendo”. Era in uno stato di eccitazione tale che la mamma
 Ernesta non riuscì a impedirgli di uscire di casa. Doveva andare
 immediatamente al bar a riportare e condividere la notizia con
-gli amici. Gli amici però erano increduli, scettici, dubbiosi.
+gli amici.
+
+Gli amici però erano increduli, scettici, dubbiosi.
 Nessuno di loro aveva sentito la notizia e quindi lo
 tempestarono di domande: “Sandro, sei sicuro? Chi ti ha dato la
 notizia? Sembra inverosimile”. E il papà: “Ve lo assicuro! Hanno
@@ -198,7 +204,9 @@ appena dato la notizia alla radio! L’ho sentita di persona!
 Credetemi!”. Alla fine, anche i più increduli presero per buona
 la notizia. Dopotutto, il papà era ben conosciuto ed aveva una
 buona reputazione. Reputazione che però rischiò di vacillare
-dopo quella incredibile “fake news”. Solo qualche ora dopo, tra
+dopo quella incredibile “fake news”.
+
+Solo qualche ora dopo, tra
 le risate di Graziano e Flavio, papà scoprì la verità. Sandro
 impiegò qualche giorno ad incassare il colpo ma un sorriso di
 compiacimento gli riaffiorava sul volto ogni volta che ripensava

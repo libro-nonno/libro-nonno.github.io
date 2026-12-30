@@ -30,6 +30,7 @@ al nostro paese, Bagolino, e ci sarebbero voluti alcuni giorni
 affinché i nostri genitori ce lo potessero recapitare al convitto
 dove soggiornavamo. La professoressa prese nota, e ci disse
 che ci considerava giustificati. Tutto sembrava a posto.
+
 Tuttavia alla lezione successiva, come ci aveva anticipato, iniziò
 ad interrogare e chi chiamò per primo? Quando sentii
 pronunciare il mio cognome, mi sentii completamente

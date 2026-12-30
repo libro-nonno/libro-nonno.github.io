@@ -12,6 +12,7 @@ L’Istituto Tecnico Industriale Statale dé Brèsä èl gàä lä fàmä dé è
 ## Geogräfìä
 
 Tacóm cón geogräfìä. Lä profesorèsä (S. Mariarosa), ä lä fì dèl’ùrä, lä m’àä dét che l’ärés entärögà za ä pärtì dèlä lesiù dòpo e che l’ärés dorvà lé “cärtìne möte” dèl atlànte. Mé e Gianluigi és sum revolgì tìmecc e góm fat präzént che àäm mìä portà l’atlànte cón noàtre. Àäm pänsà che ’l fös mìä necesàrio e l’àäm lagà äl nòs päìs, Bagolì, e ék särés ölì quàk dé pèr fàsäl spedì dèi nòs genetùr e fàsäl consegnà én colégio ’ndo stàäm. Lä profesorèsä l’àä ciapà nòtä, e lä m’àä dét dä consedràm giöstefeché. Èl sömäàä töt ä pòst.
+
 Lä lesiù dòpo, empèrte l’àä dét, l’à tacà ä entärögà e ch’àlä camà pèr pröm? Quànt ò säntì dì él mé cognóm, ém su säntì pèrs, confondì. Ò pröà ä fak ’gnì ’n mént chèl che lä m’àä dét, ma l’é mìä särvì. Ghé stà gnént dä fa. Mé àe mìä stödià pèr gnént geogräfìä, segiür dèlä sclüzä che lä m’àä dàdä e àe pänsà che l’érä mèi droà él tép pèr àtre mätérie. Consäguènsä: 4! (Quàtär!) Él säcónt entärögà l’é stà Gianluigi. Poà èl ön vóto scars.
 
 Töcc du sum rästé mal fés dé chèlä setöäsiù pròpe malfà dä degerì. Però, cón empègn, sum reé ä remedià.
